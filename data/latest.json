@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T14:01:20+00:00",
+  "generated": "2026-11-28T16:01:38+00:00",
   "picks": [
     {
       "time": "13:25",
@@ -40,8 +40,8 @@
       "stars": 5,
       "odds": "11/10",
       "dec": 2.1,
-      "res": null,
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 3,
       "score1": 79.22,
       "score2": 36.33,
       "trainer": "G Elliott",
@@ -95,16 +95,16 @@
           "meeting": "Fairyhouse",
           "horse": "Uncle Pad",
           "odds": "11/10",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "G Elliott",
           "jockey": "Mr H C Swan"
         }
       ],
       "dec": 2.1,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.08,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.66
     },
     {
       "size": 2,
@@ -151,16 +151,16 @@
           "meeting": "Fairyhouse",
           "horse": "Uncle Pad",
           "odds": "11/10",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "G Elliott",
           "jockey": "Mr H C Swan"
         }
       ],
       "dec": 13.65,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.08,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.58
     },
     {
       "size": 2,
@@ -179,16 +179,16 @@
           "meeting": "Fairyhouse",
           "horse": "Uncle Pad",
           "odds": "11/10",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "G Elliott",
           "jockey": "Mr H C Swan"
         }
       ],
       "dec": 3.78,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.08,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.5
     },
     {
       "size": 3,
@@ -216,45 +216,52 @@
           "meeting": "Fairyhouse",
           "horse": "Uncle Pad",
           "odds": "11/10",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "G Elliott",
           "jockey": "Mr H C Swan"
         }
       ],
       "dec": 24.57,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.08,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.42
     }
   ],
   "score": {
     "picks": 3,
     "lines": 7,
     "won": 1,
-    "lost": 2,
-    "pending": 4,
+    "lost": 6,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0.24,
+  "staked": 0.56,
   "returned": 0.14,
-  "profit": -0.1,
+  "profit": -0.42,
   "bank": {
     "start": 56.84,
-    "end": 56.74,
-    "next_stake": 0.57,
+    "end": 56.42,
+    "next_stake": 0.56,
     "season_start": 10.0,
-    "season_end": 56.74
+    "season_end": 56.42
   },
   "by_size": {
     "1": {
-      "n": 2,
+      "n": 3,
       "won": 1,
-      "lines": 2,
-      "staked": 0.16,
+      "lines": 3,
+      "staked": 0.24,
       "returned": 0.14
     },
     "2": {
+      "n": 3,
+      "won": 0,
+      "lines": 3,
+      "staked": 0.24,
+      "returned": 0.0
+    },
+    "3": {
       "n": 1,
       "won": 0,
       "lines": 1,
