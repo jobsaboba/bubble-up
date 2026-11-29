@@ -1,51 +1,66 @@
 {
-  "date": "2026-11-28",
-  "generated": "2026-11-28T16:01:38+00:00",
+  "date": "2026-11-29",
+  "generated": "2026-11-29T05:45:02+00:00",
   "picks": [
     {
-      "time": "13:25",
-      "meeting": "Newcastle",
-      "race": "SES Engineering Powering Past The Rehearsal Handicap Chase (Premier Handicap) (GBB Race)",
-      "horse": "Il Est Francais",
+      "time": "12:30",
+      "meeting": "Fairyhouse",
+      "race": "BAR 1 Betting Juvenile Hurdle (Grade 3)",
+      "horse": "Interstellar",
       "stars": 4,
-      "odds": "11/2",
-      "dec": 6.5,
-      "res": "LOSE",
-      "pos": 8,
-      "score1": 286.05,
-      "score2": 124.22,
+      "odds": "7/4",
+      "dec": 2.75,
+      "res": null,
+      "pos": 0,
+      "score1": 216.06,
+      "score2": 75.46,
+      "trainer": "W P Mullins",
+      "jockey": "Paul Townend"
+    },
+    {
+      "time": "13:10",
+      "meeting": "Carlisle",
+      "race": "Army Benevolent Fund British EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "horse": "Keops Des Bordes",
+      "stars": 4,
+      "odds": "1/1",
+      "dec": 2.0,
+      "res": null,
+      "pos": 0,
+      "score1": 159.6,
+      "score2": 66.57,
       "trainer": "D Skelton",
       "jockey": "Harry Skelton"
     },
     {
-      "time": "13:33",
-      "meeting": "Bangor-on-Dee",
-      "race": "Paul Ferguson Jumpers To Follow Novices' Hurdle (GBB Race) (Div 1)",
-      "horse": "Scott's Legacy",
+      "time": "13:20",
+      "meeting": "Ffos Las",
+      "race": "Paned At 3As Novices' Handicap Chase (GBB Race)",
+      "horse": "Up To Trix",
       "stars": 5,
-      "odds": "4/5",
-      "dec": 1.8,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 65.14,
-      "score2": 24.41,
-      "trainer": "N & W Twiston-Davies",
-      "jockey": "Toby McCain-Mitchell"
+      "odds": "4/1",
+      "dec": 5.0,
+      "res": null,
+      "pos": 0,
+      "score1": 173.83,
+      "score2": 82.73,
+      "trainer": "O Murphy",
+      "jockey": "S Bowen"
     },
     {
-      "time": "15:43",
+      "time": "15:41",
       "meeting": "Fairyhouse",
-      "race": "Willie Elliott Memorial (Pro/Am) Flat Race",
-      "horse": "Uncle Pad",
-      "stars": 5,
-      "odds": "11/10",
-      "dec": 2.1,
-      "res": "PLACE",
-      "pos": 3,
-      "score1": 79.22,
-      "score2": 36.33,
-      "trainer": "G Elliott",
-      "jockey": "Mr H C Swan"
+      "race": "BAR 1 Casino (Pro/Am) Flat Race",
+      "horse": "Monzon Sport",
+      "stars": 4,
+      "odds": "11/4",
+      "dec": 3.75,
+      "res": null,
+      "pos": 0,
+      "score1": 186.2,
+      "score2": 60.0,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
     }
   ],
   "combos": [
@@ -53,220 +68,458 @@
       "size": 1,
       "legs": [
         {
-          "time": "13:25",
-          "meeting": "Newcastle",
-          "horse": "Il Est Francais",
-          "odds": "11/2",
-          "res": "LOSE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
         }
       ],
-      "dec": 6.5,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.76
+      "dec": 2.75,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "13:33",
-          "meeting": "Bangor-on-Dee",
-          "horse": "Scott's Legacy",
-          "odds": "4/5",
-          "res": "WIN",
-          "trainer": "N & W Twiston-Davies",
-          "jockey": "Toby McCain-Mitchell"
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
         }
       ],
-      "dec": 1.8,
-      "res": "WIN",
-      "stake": 0.08,
-      "pay": 0.14,
-      "bank": 56.82
+      "dec": 2.0,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "15:43",
-          "meeting": "Fairyhouse",
-          "horse": "Uncle Pad",
-          "odds": "11/10",
-          "res": "PLACE",
-          "trainer": "G Elliott",
-          "jockey": "Mr H C Swan"
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
         }
       ],
-      "dec": 2.1,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.66
+      "dec": 5.0,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 3.75,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:25",
-          "meeting": "Newcastle",
-          "horse": "Il Est Francais",
-          "odds": "11/2",
-          "res": "LOSE",
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 5.5,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
+        }
+      ],
+      "dec": 13.75,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 10.31,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
         {
-          "time": "13:33",
-          "meeting": "Bangor-on-Dee",
-          "horse": "Scott's Legacy",
-          "odds": "4/5",
-          "res": "WIN",
-          "trainer": "N & W Twiston-Davies",
-          "jockey": "Toby McCain-Mitchell"
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
         }
       ],
-      "dec": 11.7,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.74
+      "dec": 10.0,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:25",
-          "meeting": "Newcastle",
-          "horse": "Il Est Francais",
-          "odds": "11/2",
-          "res": "LOSE",
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
         {
-          "time": "15:43",
+          "time": "15:41",
           "meeting": "Fairyhouse",
-          "horse": "Uncle Pad",
-          "odds": "11/10",
-          "res": "PLACE",
-          "trainer": "G Elliott",
-          "jockey": "Mr H C Swan"
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
         }
       ],
-      "dec": 13.65,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.58
+      "dec": 7.5,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:33",
-          "meeting": "Bangor-on-Dee",
-          "horse": "Scott's Legacy",
-          "odds": "4/5",
-          "res": "WIN",
-          "trainer": "N & W Twiston-Davies",
-          "jockey": "Toby McCain-Mitchell"
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
         },
         {
-          "time": "15:43",
+          "time": "15:41",
           "meeting": "Fairyhouse",
-          "horse": "Uncle Pad",
-          "odds": "11/10",
-          "res": "PLACE",
-          "trainer": "G Elliott",
-          "jockey": "Mr H C Swan"
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
         }
       ],
-      "dec": 3.78,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.5
+      "dec": 18.75,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "13:25",
-          "meeting": "Newcastle",
-          "horse": "Il Est Francais",
-          "odds": "11/2",
-          "res": "LOSE",
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
         {
-          "time": "13:33",
-          "meeting": "Bangor-on-Dee",
-          "horse": "Scott's Legacy",
-          "odds": "4/5",
-          "res": "WIN",
-          "trainer": "N & W Twiston-Davies",
-          "jockey": "Toby McCain-Mitchell"
-        },
-        {
-          "time": "15:43",
-          "meeting": "Fairyhouse",
-          "horse": "Uncle Pad",
-          "odds": "11/10",
-          "res": "PLACE",
-          "trainer": "G Elliott",
-          "jockey": "Mr H C Swan"
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
         }
       ],
-      "dec": 24.57,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.42
+      "dec": 27.5,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 20.62,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
+        },
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 51.56,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
+        },
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 37.5,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "Interstellar",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Carlisle",
+          "horse": "Keops Des Bordes",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Ffos Las",
+          "horse": "Up To Trix",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "O Murphy",
+          "jockey": "S Bowen"
+        },
+        {
+          "time": "15:41",
+          "meeting": "Fairyhouse",
+          "horse": "Monzon Sport",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 103.12,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
     }
   ],
   "score": {
-    "picks": 3,
-    "lines": 7,
-    "won": 1,
-    "lost": 6,
-    "pending": 0,
+    "picks": 4,
+    "lines": 15,
+    "won": 0,
+    "lost": 0,
+    "pending": 15,
     "nr": 0
   },
-  "staked": 0.56,
-  "returned": 0.14,
-  "profit": -0.42,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 56.84,
+    "start": 56.42,
     "end": 56.42,
     "next_stake": 0.56,
     "season_start": 10.0,
     "season_end": 56.42
   },
-  "by_size": {
-    "1": {
-      "n": 3,
-      "won": 1,
-      "lines": 3,
-      "staked": 0.24,
-      "returned": 0.14
-    },
-    "2": {
-      "n": 3,
-      "won": 0,
-      "lines": 3,
-      "staked": 0.24,
-      "returned": 0.0
-    },
-    "3": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.08,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
