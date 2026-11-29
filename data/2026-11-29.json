@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T05:45:02+00:00",
+  "generated": "2026-11-29T13:00:45+00:00",
   "picks": [
     {
       "time": "12:30",
@@ -10,8 +10,8 @@
       "stars": 4,
       "odds": "7/4",
       "dec": 2.75,
-      "res": null,
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 2,
       "score1": 216.06,
       "score2": 75.46,
       "trainer": "W P Mullins",
@@ -40,7 +40,7 @@
       "stars": 5,
       "odds": "4/1",
       "dec": 5.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 173.83,
       "score2": 82.73,
@@ -55,7 +55,7 @@
       "stars": 4,
       "odds": "11/4",
       "dec": 3.75,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 186.2,
       "score2": 60.0,
@@ -72,16 +72,16 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 2.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.04,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.38
     },
     {
       "size": 1,
@@ -110,16 +110,16 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         }
       ],
       "dec": 5.0,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 1,
@@ -129,16 +129,16 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 3.75,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 2,
@@ -148,7 +148,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -176,7 +176,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -185,16 +185,16 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         }
       ],
       "dec": 13.75,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 2,
@@ -204,7 +204,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -213,16 +213,16 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 10.31,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 2,
@@ -241,7 +241,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         }
@@ -269,7 +269,7 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -288,7 +288,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         },
@@ -297,16 +297,16 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 18.75,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 3,
@@ -316,7 +316,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -334,7 +334,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         }
@@ -353,7 +353,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -371,7 +371,7 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -390,7 +390,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -399,7 +399,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         },
@@ -408,16 +408,16 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 51.56,
-      "res": "PENDING",
-      "stake": 0.04,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.38
     },
     {
       "size": 3,
@@ -436,7 +436,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         },
@@ -445,7 +445,7 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -464,7 +464,7 @@
           "meeting": "Fairyhouse",
           "horse": "Interstellar",
           "odds": "7/4",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -482,7 +482,7 @@
           "meeting": "Ffos Las",
           "horse": "Up To Trix",
           "odds": "4/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "O Murphy",
           "jockey": "S Bowen"
         },
@@ -491,7 +491,7 @@
           "meeting": "Fairyhouse",
           "horse": "Monzon Sport",
           "odds": "11/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -507,19 +507,27 @@
     "picks": 4,
     "lines": 15,
     "won": 0,
-    "lost": 0,
-    "pending": 15,
-    "nr": 0
+    "lost": 1,
+    "pending": 8,
+    "nr": 6
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.04,
+  "returned": 0.0,
+  "profit": -0.04,
   "bank": {
     "start": 56.42,
-    "end": 56.42,
+    "end": 56.38,
     "next_stake": 0.56,
     "season_start": 10.0,
-    "season_end": 56.42
+    "season_end": 56.38
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.04,
+      "returned": 0.0
+    }
+  }
 }
