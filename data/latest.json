@@ -1,66 +1,21 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29T16:01:04+00:00",
+  "date": "2026-11-30",
+  "generated": "2026-11-30T05:45:01+00:00",
   "picks": [
     {
-      "time": "12:30",
-      "meeting": "Fairyhouse",
-      "race": "BAR 1 Betting Juvenile Hurdle (Grade 3)",
-      "horse": "Interstellar",
+      "time": "12:00",
+      "meeting": "Ayr",
+      "race": "2027 Ayr Racecourse Memberships Now Available Novices' Handicap Chase",
+      "horse": "Stay Hopeful",
       "stars": 4,
-      "odds": "7/4",
-      "dec": 2.75,
-      "res": "PLACE",
-      "pos": 2,
-      "score1": 216.06,
-      "score2": 75.46,
-      "trainer": "W P Mullins",
-      "jockey": "Paul Townend"
-    },
-    {
-      "time": "13:10",
-      "meeting": "Carlisle",
-      "race": "Army Benevolent Fund British EBF 'National Hunt' Novices' Hurdle (GBB Race)",
-      "horse": "Keops Des Bordes",
-      "stars": 4,
-      "odds": "1/1",
-      "dec": 2.0,
-      "res": "PLACE",
-      "pos": 2,
-      "score1": 159.6,
-      "score2": 66.57,
-      "trainer": "D Skelton",
-      "jockey": "Harry Skelton"
-    },
-    {
-      "time": "13:20",
-      "meeting": "Ffos Las",
-      "race": "Paned At 3As Novices' Handicap Chase (GBB Race)",
-      "horse": "Up To Trix",
-      "stars": 5,
-      "odds": "4/1",
-      "dec": 5.0,
-      "res": "LOSE",
-      "pos": 7,
-      "score1": 173.83,
-      "score2": 82.73,
-      "trainer": "O Murphy",
+      "odds": "5/2",
+      "dec": 3.5,
+      "res": null,
+      "pos": 0,
+      "score1": 106.18,
+      "score2": 49.18,
+      "trainer": "C Collins",
       "jockey": "S Bowen"
-    },
-    {
-      "time": "15:41",
-      "meeting": "Fairyhouse",
-      "race": "BAR 1 Casino (Pro/Am) Flat Race",
-      "horse": "Monzon Sport",
-      "stars": 4,
-      "odds": "11/4",
-      "dec": 3.75,
-      "res": "PLACE",
-      "pos": 2,
-      "score1": 186.2,
-      "score2": 60.0,
-      "trainer": "W P Mullins",
-      "jockey": "Mr P W Mullins"
     }
   ],
   "combos": [
@@ -68,487 +23,39 @@
       "size": 1,
       "legs": [
         {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        }
-      ],
-      "dec": 2.75,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.38
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        }
-      ],
-      "dec": 2.0,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.34
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
+          "time": "12:00",
+          "meeting": "Ayr",
+          "horse": "Stay Hopeful",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "C Collins",
           "jockey": "S Bowen"
         }
       ],
-      "dec": 5.0,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.26
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 3.75,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.1
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        }
-      ],
-      "dec": 5.5,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.3
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        }
-      ],
-      "dec": 13.75,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.22
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 10.31,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.06
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        }
-      ],
-      "dec": 10.0,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.18
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 7.5,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.02
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 18.75,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 55.98
-    },
-    {
-      "size": 3,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        }
-      ],
-      "dec": 27.5,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 56.14
-    },
-    {
-      "size": 3,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 20.62,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 55.94
-    },
-    {
-      "size": 3,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 51.56,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 55.9
-    },
-    {
-      "size": 3,
-      "legs": [
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 37.5,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 55.86
-    },
-    {
-      "size": 4,
-      "legs": [
-        {
-          "time": "12:30",
-          "meeting": "Fairyhouse",
-          "horse": "Interstellar",
-          "odds": "7/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "13:10",
-          "meeting": "Carlisle",
-          "horse": "Keops Des Bordes",
-          "odds": "1/1",
-          "res": "PLACE",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "13:20",
-          "meeting": "Ffos Las",
-          "horse": "Up To Trix",
-          "odds": "4/1",
-          "res": "LOSE",
-          "trainer": "O Murphy",
-          "jockey": "S Bowen"
-        },
-        {
-          "time": "15:41",
-          "meeting": "Fairyhouse",
-          "horse": "Monzon Sport",
-          "odds": "11/4",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
-        }
-      ],
-      "dec": 103.12,
-      "res": "LOSE",
-      "stake": 0.04,
-      "pay": 0.0,
-      "bank": 55.82
+      "dec": 3.5,
+      "res": "PENDING",
+      "stake": 0.56,
+      "pay": null,
+      "bank": null
     }
   ],
   "score": {
-    "picks": 4,
-    "lines": 15,
+    "picks": 1,
+    "lines": 1,
     "won": 0,
-    "lost": 15,
-    "pending": 0,
+    "lost": 0,
+    "pending": 1,
     "nr": 0
   },
-  "staked": 0.6,
-  "returned": 0.0,
-  "profit": -0.6,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 56.42,
+    "start": 55.82,
     "end": 55.82,
     "next_stake": 0.56,
     "season_start": 10.0,
     "season_end": 55.82
   },
-  "by_size": {
-    "1": {
-      "n": 4,
-      "won": 0,
-      "lines": 4,
-      "staked": 0.16,
-      "returned": 0.0
-    },
-    "2": {
-      "n": 6,
-      "won": 0,
-      "lines": 6,
-      "staked": 0.24,
-      "returned": 0.0
-    },
-    "3": {
-      "n": 4,
-      "won": 0,
-      "lines": 4,
-      "staked": 0.16,
-      "returned": 0.0
-    },
-    "4": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.04,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
