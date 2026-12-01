@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T17:31:12+00:00",
+  "generated": "2026-12-01T19:01:34+00:00",
   "picks": [
     {
       "time": "13:20",
@@ -40,8 +40,8 @@
       "stars": 3,
       "odds": "25/1",
       "dec": 26.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 247.0,
       "score2": 122.51,
       "trainer": "J Mackie",
@@ -95,16 +95,16 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 26.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.94
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 56.86
     },
     {
       "size": 2,
@@ -151,16 +151,16 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 91.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.94
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 56.78
     },
     {
       "size": 2,
@@ -179,16 +179,16 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 78.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.94
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 56.7
     },
     {
       "size": 3,
@@ -216,50 +216,57 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 273.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.94
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 56.62
     }
   ],
   "score": {
     "picks": 3,
     "lines": 7,
     "won": 3,
-    "lost": 0,
+    "lost": 4,
     "pending": 0,
-    "nr": 4
+    "nr": 0
   },
-  "staked": 0.24,
+  "staked": 0.56,
   "returned": 1.36,
-  "profit": 1.12,
+  "profit": 0.8,
   "bank": {
     "start": 55.82,
-    "end": 56.94,
+    "end": 56.62,
     "next_stake": 0.57,
     "season_start": 10.0,
-    "season_end": 56.94
+    "season_end": 56.62
   },
   "by_size": {
     "1": {
-      "n": 2,
+      "n": 3,
       "won": 2,
-      "lines": 2,
-      "staked": 0.16,
+      "lines": 3,
+      "staked": 0.24,
       "returned": 0.52
     },
     "2": {
-      "n": 1,
+      "n": 3,
       "won": 1,
+      "lines": 3,
+      "staked": 0.24,
+      "returned": 0.84
+    },
+    "3": {
+      "n": 1,
+      "won": 0,
       "lines": 1,
       "staked": 0.08,
-      "returned": 0.84
+      "returned": 0.0
     }
   }
 }

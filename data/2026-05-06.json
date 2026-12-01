@@ -1,6 +1,6 @@
 {
   "date": "2026-05-06",
-  "generated": "2026-12-01T17:31:12+00:00",
+  "generated": "2026-12-01T19:01:34+00:00",
   "picks": [
     {
       "time": "14:25",
@@ -117,7 +117,7 @@
     "end": 10.69,
     "next_stake": 0.11,
     "season_start": 10.0,
-    "season_end": 56.94
+    "season_end": 56.62
   },
   "by_size": {
     "1": {
