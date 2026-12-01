@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T05:45:02+00:00",
+  "generated": "2026-12-01T13:01:06+00:00",
   "picks": [
     {
       "time": "13:20",
@@ -10,7 +10,7 @@
       "stars": 5,
       "odds": "5/2",
       "dec": 3.5,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 212.94,
       "score2": 83.0,
@@ -40,7 +40,7 @@
       "stars": 3,
       "odds": "25/1",
       "dec": 26.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 247.0,
       "score2": 122.51,
@@ -57,16 +57,16 @@
           "meeting": "Clonmel",
           "horse": "Saint Tropez",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 3.5,
-      "res": "PENDING",
-      "stake": 0.08,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.82
     },
     {
       "size": 1,
@@ -95,16 +95,16 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 26.0,
-      "res": "PENDING",
-      "stake": 0.08,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.82
     },
     {
       "size": 2,
@@ -114,7 +114,7 @@
           "meeting": "Clonmel",
           "horse": "Saint Tropez",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -142,7 +142,7 @@
           "meeting": "Clonmel",
           "horse": "Saint Tropez",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -151,16 +151,16 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
       ],
       "dec": 91.0,
-      "res": "PENDING",
-      "stake": 0.08,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.82
     },
     {
       "size": 2,
@@ -179,7 +179,7 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
@@ -198,7 +198,7 @@
           "meeting": "Clonmel",
           "horse": "Saint Tropez",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -216,7 +216,7 @@
           "meeting": "Wolverhampton",
           "horse": "Bomb Squad",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J Mackie",
           "jockey": "P J McDonald"
         }
@@ -233,8 +233,8 @@
     "lines": 7,
     "won": 0,
     "lost": 0,
-    "pending": 7,
-    "nr": 0
+    "pending": 4,
+    "nr": 3
   },
   "staked": 0,
   "returned": 0,
