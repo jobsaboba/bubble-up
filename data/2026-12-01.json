@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "13:20",
+      "meeting": "Clonmel",
+      "race": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+      "horse": "Saint Tropez",
+      "stars": 5,
+      "odds": "5/2",
+      "dec": 3.5,
+      "res": null,
+      "pos": 0,
+      "score1": 212.94,
+      "score2": 83.0,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
+    },
+    {
+      "time": "17:00",
+      "meeting": "Kempton",
+      "race": "Try Unibet's New Smartview Racecards Handicap",
+      "horse": "Split Elevens",
+      "stars": 5,
+      "odds": "2/1",
+      "dec": 3.0,
+      "res": null,
+      "pos": 0,
+      "score1": 362.71,
+      "score2": 174.0,
+      "trainer": "J Butler",
+      "jockey": "Billy Loughnane"
+    },
+    {
+      "time": "18:45",
+      "meeting": "Wolverhampton",
+      "race": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
+      "horse": "Bomb Squad",
+      "stars": 3,
+      "odds": "25/1",
+      "dec": 26.0,
+      "res": null,
+      "pos": 0,
+      "score1": 247.0,
+      "score2": 122.51,
+      "trainer": "J Mackie",
+      "jockey": "P J McDonald"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Clonmel",
+          "horse": "Saint Tropez",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 3.5,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Split Elevens",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "J Butler",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 3.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:45",
+          "meeting": "Wolverhampton",
+          "horse": "Bomb Squad",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "J Mackie",
+          "jockey": "P J McDonald"
+        }
+      ],
+      "dec": 26.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Clonmel",
+          "horse": "Saint Tropez",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Split Elevens",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "J Butler",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 10.5,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Clonmel",
+          "horse": "Saint Tropez",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Wolverhampton",
+          "horse": "Bomb Squad",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "J Mackie",
+          "jockey": "P J McDonald"
+        }
+      ],
+      "dec": 91.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Split Elevens",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "J Butler",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Wolverhampton",
+          "horse": "Bomb Squad",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "J Mackie",
+          "jockey": "P J McDonald"
+        }
+      ],
+      "dec": 78.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Clonmel",
+          "horse": "Saint Tropez",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Split Elevens",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "J Butler",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Wolverhampton",
+          "horse": "Bomb Squad",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "J Mackie",
+          "jockey": "P J McDonald"
+        }
+      ],
+      "dec": 273.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "lines": 7,
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 55.82,
+    "end": 55.82,
+    "next_stake": 0.56,
+    "season_start": 10.0,
+    "season_end": 55.82
+  },
+  "by_size": {}
+}
