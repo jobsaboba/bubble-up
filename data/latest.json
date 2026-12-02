@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T05:45:01+00:00",
+  "generated": "2026-12-02T13:01:15+00:00",
   "picks": [
     {
       "time": "13:35",
@@ -10,7 +10,7 @@
       "stars": 5,
       "odds": "10/11",
       "dec": 1.9090909090909092,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 158.53,
       "score2": 54.95,
@@ -57,16 +57,16 @@
           "meeting": "Haydock",
           "horse": "Rattlin Home",
           "odds": "10/11",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 1.91,
-      "res": "PENDING",
-      "stake": 0.08,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 56.62
     },
     {
       "size": 1,
@@ -114,7 +114,7 @@
           "meeting": "Haydock",
           "horse": "Rattlin Home",
           "odds": "10/11",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -142,7 +142,7 @@
           "meeting": "Haydock",
           "horse": "Rattlin Home",
           "odds": "10/11",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -198,7 +198,7 @@
           "meeting": "Haydock",
           "horse": "Rattlin Home",
           "odds": "10/11",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -233,8 +233,8 @@
     "lines": 7,
     "won": 0,
     "lost": 0,
-    "pending": 7,
-    "nr": 0
+    "pending": 6,
+    "nr": 1
   },
   "staked": 0,
   "returned": 0,
