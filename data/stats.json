@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-02T13:01:16+00:00",
+  "generated": "2026-12-02T18:01:19+00:00",
   "season": {
     "days": 91,
     "lines": 4529,
     "won": 167,
-    "lost": 487,
-    "nr": 3869,
-    "pending": 6,
-    "staked": 19.23,
+    "lost": 488,
+    "nr": 3870,
+    "pending": 4,
+    "staked": 19.31,
     "returned": 65.85,
-    "profit": 46.62,
-    "roi": 242.4,
+    "profit": 46.54,
+    "roi": 241.0,
     "bank_start": 10.0,
-    "bank_end": 56.62
+    "bank_end": 56.54
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "n": 156,
+      "n": 157,
       "won": 80,
-      "lines": 156,
-      "staked": 10.81,
+      "lines": 157,
+      "staked": 10.89,
       "returned": 13.21,
-      "roi": 22.2
+      "roi": 21.3
     },
     {
       "size": "Doubles",
@@ -108,7 +108,7 @@
     "2026-09": 0.25,
     "2026-10": 0.86,
     "2026-11": 41.61,
-    "2026-12": 0.8
+    "2026-12": 0.72
   },
   "best_day": {
     "date": "2026-11-09",
@@ -658,10 +658,10 @@
       "bank_end": 56.62
     },
     "2026-12-02": {
-      "staked": 0,
-      "returned": 0,
+      "staked": 0.08,
+      "returned": 0.0,
       "lines": 7,
-      "bank_end": 56.62
+      "bank_end": 56.54
     }
   }
 }
