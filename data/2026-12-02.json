@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T05:45:01+00:00",
+  "picks": [
+    {
+      "time": "13:35",
+      "meeting": "Haydock",
+      "race": "FDL Packaging Group Novices' Hurdle (GBB Race)",
+      "horse": "Rattlin Home",
+      "stars": 5,
+      "odds": "10/11",
+      "dec": 1.9090909090909092,
+      "res": null,
+      "pos": 0,
+      "score1": 158.53,
+      "score2": 54.95,
+      "trainer": "D Skelton",
+      "jockey": "Harry Skelton"
+    },
+    {
+      "time": "17:30",
+      "meeting": "Southwell",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "horse": "Badri",
+      "stars": 3,
+      "odds": "10/1",
+      "dec": 11.0,
+      "res": null,
+      "pos": 0,
+      "score1": 340.26,
+      "score2": 146.0,
+      "trainer": "M Herrington",
+      "jockey": "C J Whiteley"
+    },
+    {
+      "time": "18:50",
+      "meeting": "Newcastle",
+      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "horse": "Aberama Gold",
+      "stars": 4,
+      "odds": "14/1",
+      "dec": 15.0,
+      "res": null,
+      "pos": 0,
+      "score1": 271.0,
+      "score2": 135.22,
+      "trainer": "D O'Meara",
+      "jockey": "Mark Winn"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 1.91,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
+        }
+      ],
+      "dec": 11.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 15.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
+        }
+      ],
+      "dec": 21.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 28.64,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
+        },
+        {
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 165.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
+        },
+        {
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 315.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "lines": 7,
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 56.62,
+    "end": 56.62,
+    "next_stake": 0.57,
+    "season_start": 10.0,
+    "season_end": 56.62
+  },
+  "by_size": {}
+}

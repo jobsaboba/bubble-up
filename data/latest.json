@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-12-01T19:01:34+00:00",
+  "date": "2026-12-02",
+  "generated": "2026-12-02T05:45:01+00:00",
   "picks": [
     {
-      "time": "13:20",
-      "meeting": "Clonmel",
-      "race": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
-      "horse": "Saint Tropez",
+      "time": "13:35",
+      "meeting": "Haydock",
+      "race": "FDL Packaging Group Novices' Hurdle (GBB Race)",
+      "horse": "Rattlin Home",
       "stars": 5,
-      "odds": "5/2",
-      "dec": 3.5,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 212.94,
-      "score2": 83.0,
-      "trainer": "W P Mullins",
-      "jockey": "Mr P W Mullins"
+      "odds": "10/11",
+      "dec": 1.9090909090909092,
+      "res": null,
+      "pos": 0,
+      "score1": 158.53,
+      "score2": 54.95,
+      "trainer": "D Skelton",
+      "jockey": "Harry Skelton"
     },
     {
-      "time": "17:00",
-      "meeting": "Kempton",
-      "race": "Try Unibet's New Smartview Racecards Handicap",
-      "horse": "Split Elevens",
-      "stars": 5,
-      "odds": "2/1",
-      "dec": 3.0,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 362.71,
-      "score2": 174.0,
-      "trainer": "J Butler",
-      "jockey": "Billy Loughnane"
-    },
-    {
-      "time": "18:45",
-      "meeting": "Wolverhampton",
-      "race": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
-      "horse": "Bomb Squad",
+      "time": "17:30",
+      "meeting": "Southwell",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "horse": "Badri",
       "stars": 3,
-      "odds": "25/1",
-      "dec": 26.0,
-      "res": "LOSE",
-      "pos": 4,
-      "score1": 247.0,
-      "score2": 122.51,
-      "trainer": "J Mackie",
-      "jockey": "P J McDonald"
+      "odds": "10/1",
+      "dec": 11.0,
+      "res": null,
+      "pos": 0,
+      "score1": 340.26,
+      "score2": 146.0,
+      "trainer": "M Herrington",
+      "jockey": "C J Whiteley"
+    },
+    {
+      "time": "18:50",
+      "meeting": "Newcastle",
+      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "horse": "Aberama Gold",
+      "stars": 4,
+      "odds": "14/1",
+      "dec": 15.0,
+      "res": null,
+      "pos": 0,
+      "score1": 271.0,
+      "score2": 135.22,
+      "trainer": "D O'Meara",
+      "jockey": "Mark Winn"
     }
   ],
   "combos": [
@@ -53,220 +53,198 @@
       "size": 1,
       "legs": [
         {
-          "time": "13:20",
-          "meeting": "Clonmel",
-          "horse": "Saint Tropez",
-          "odds": "5/2",
-          "res": "WIN",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
         }
       ],
-      "dec": 3.5,
-      "res": "WIN",
+      "dec": 1.91,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.28,
-      "bank": 56.02
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "17:00",
-          "meeting": "Kempton",
-          "horse": "Split Elevens",
-          "odds": "2/1",
-          "res": "WIN",
-          "trainer": "J Butler",
-          "jockey": "Billy Loughnane"
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
         }
       ],
-      "dec": 3.0,
-      "res": "WIN",
+      "dec": 11.0,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.24,
-      "bank": 56.18
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "18:45",
-          "meeting": "Wolverhampton",
-          "horse": "Bomb Squad",
-          "odds": "25/1",
-          "res": "LOSE",
-          "trainer": "J Mackie",
-          "jockey": "P J McDonald"
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         }
       ],
-      "dec": 26.0,
-      "res": "LOSE",
+      "dec": 15.0,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.86
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:20",
-          "meeting": "Clonmel",
-          "horse": "Saint Tropez",
-          "odds": "5/2",
-          "res": "WIN",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
         },
         {
-          "time": "17:00",
-          "meeting": "Kempton",
-          "horse": "Split Elevens",
-          "odds": "2/1",
-          "res": "WIN",
-          "trainer": "J Butler",
-          "jockey": "Billy Loughnane"
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
         }
       ],
-      "dec": 10.5,
-      "res": "WIN",
+      "dec": 21.0,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.84,
-      "bank": 56.94
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:20",
-          "meeting": "Clonmel",
-          "horse": "Saint Tropez",
-          "odds": "5/2",
-          "res": "WIN",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
         },
         {
-          "time": "18:45",
-          "meeting": "Wolverhampton",
-          "horse": "Bomb Squad",
-          "odds": "25/1",
-          "res": "LOSE",
-          "trainer": "J Mackie",
-          "jockey": "P J McDonald"
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         }
       ],
-      "dec": 91.0,
-      "res": "LOSE",
+      "dec": 28.64,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.78
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "17:00",
-          "meeting": "Kempton",
-          "horse": "Split Elevens",
-          "odds": "2/1",
-          "res": "WIN",
-          "trainer": "J Butler",
-          "jockey": "Billy Loughnane"
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
         },
         {
-          "time": "18:45",
-          "meeting": "Wolverhampton",
-          "horse": "Bomb Squad",
-          "odds": "25/1",
-          "res": "LOSE",
-          "trainer": "J Mackie",
-          "jockey": "P J McDonald"
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         }
       ],
-      "dec": 78.0,
-      "res": "LOSE",
+      "dec": 165.0,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.7
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "13:20",
-          "meeting": "Clonmel",
-          "horse": "Saint Tropez",
-          "odds": "5/2",
-          "res": "WIN",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "13:35",
+          "meeting": "Haydock",
+          "horse": "Rattlin Home",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
         },
         {
-          "time": "17:00",
-          "meeting": "Kempton",
-          "horse": "Split Elevens",
-          "odds": "2/1",
-          "res": "WIN",
-          "trainer": "J Butler",
-          "jockey": "Billy Loughnane"
+          "time": "17:30",
+          "meeting": "Southwell",
+          "horse": "Badri",
+          "odds": "10/1",
+          "res": "?",
+          "trainer": "M Herrington",
+          "jockey": "C J Whiteley"
         },
         {
-          "time": "18:45",
-          "meeting": "Wolverhampton",
-          "horse": "Bomb Squad",
-          "odds": "25/1",
-          "res": "LOSE",
-          "trainer": "J Mackie",
-          "jockey": "P J McDonald"
+          "time": "18:50",
+          "meeting": "Newcastle",
+          "horse": "Aberama Gold",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         }
       ],
-      "dec": 273.0,
-      "res": "LOSE",
+      "dec": 315.0,
+      "res": "PENDING",
       "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.62
+      "pay": null,
+      "bank": null
     }
   ],
   "score": {
     "picks": 3,
     "lines": 7,
-    "won": 3,
-    "lost": 4,
-    "pending": 0,
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
     "nr": 0
   },
-  "staked": 0.56,
-  "returned": 1.36,
-  "profit": 0.8,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 55.82,
+    "start": 56.62,
     "end": 56.62,
     "next_stake": 0.57,
     "season_start": 10.0,
     "season_end": 56.62
   },
-  "by_size": {
-    "1": {
-      "n": 3,
-      "won": 2,
-      "lines": 3,
-      "staked": 0.24,
-      "returned": 0.52
-    },
-    "2": {
-      "n": 3,
-      "won": 1,
-      "lines": 3,
-      "staked": 0.24,
-      "returned": 0.84
-    },
-    "3": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.08,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
