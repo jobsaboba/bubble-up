@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T05:45:02+00:00",
+  "generated": "2026-12-03T17:31:15+00:00",
   "picks": [
     {
       "time": "17:15",
@@ -10,8 +10,8 @@
       "stars": 4,
       "odds": "13/8",
       "dec": 2.625,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 7,
       "score1": 92.7,
       "score2": 38.75,
       "trainer": "A Watson",
@@ -42,16 +42,16 @@
           "meeting": "Chelmsford City",
           "horse": "Celestial Fire",
           "odds": "13/8",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "A Watson",
           "jockey": "L Morris"
         }
       ],
       "dec": 2.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.19,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 56.19
     },
     {
       "size": 1,
@@ -80,7 +80,7 @@
           "meeting": "Chelmsford City",
           "horse": "Celestial Fire",
           "odds": "13/8",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "A Watson",
           "jockey": "L Morris"
         },
@@ -105,19 +105,27 @@
     "picks": 2,
     "lines": 3,
     "won": 0,
-    "lost": 0,
-    "pending": 3,
+    "lost": 1,
+    "pending": 2,
     "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.19,
+  "returned": 0.0,
+  "profit": -0.19,
   "bank": {
     "start": 56.38,
-    "end": 56.38,
+    "end": 56.19,
     "next_stake": 0.56,
     "season_start": 10.0,
-    "season_end": 56.38
+    "season_end": 56.19
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.19,
+      "returned": 0.0
+    }
+  }
 }
