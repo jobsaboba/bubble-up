@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "17:15",
+      "meeting": "Chelmsford City",
+      "race": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race)",
+      "horse": "Celestial Fire",
+      "stars": 4,
+      "odds": "13/8",
+      "dec": 2.625,
+      "res": null,
+      "pos": 0,
+      "score1": 92.7,
+      "score2": 38.75,
+      "trainer": "A Watson",
+      "jockey": "L Morris"
+    },
+    {
+      "time": "18:00",
+      "meeting": "Southwell",
+      "race": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+      "horse": "Balmain",
+      "stars": 5,
+      "odds": "7/4",
+      "dec": 2.75,
+      "res": null,
+      "pos": 0,
+      "score1": 98.79,
+      "score2": 49.12,
+      "trainer": "C Appleby",
+      "jockey": "Connor Planas"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:15",
+          "meeting": "Chelmsford City",
+          "horse": "Celestial Fire",
+          "odds": "13/8",
+          "res": "?",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        }
+      ],
+      "dec": 2.62,
+      "res": "PENDING",
+      "stake": 0.19,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:00",
+          "meeting": "Southwell",
+          "horse": "Balmain",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Connor Planas"
+        }
+      ],
+      "dec": 2.75,
+      "res": "PENDING",
+      "stake": 0.19,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:15",
+          "meeting": "Chelmsford City",
+          "horse": "Celestial Fire",
+          "odds": "13/8",
+          "res": "?",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        },
+        {
+          "time": "18:00",
+          "meeting": "Southwell",
+          "horse": "Balmain",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Connor Planas"
+        }
+      ],
+      "dec": 7.22,
+      "res": "PENDING",
+      "stake": 0.19,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "lines": 3,
+    "won": 0,
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 56.38,
+    "end": 56.38,
+    "next_stake": 0.56,
+    "season_start": 10.0,
+    "season_end": 56.38
+  },
+  "by_size": {}
+}

@@ -1,51 +1,36 @@
 {
-  "date": "2026-12-02",
-  "generated": "2026-12-02T19:01:22+00:00",
+  "date": "2026-12-03",
+  "generated": "2026-12-03T05:45:02+00:00",
   "picks": [
     {
-      "time": "13:35",
-      "meeting": "Haydock",
-      "race": "FDL Packaging Group Novices' Hurdle (GBB Race)",
-      "horse": "Rattlin Home",
-      "stars": 5,
-      "odds": "10/11",
-      "dec": 1.9090909090909092,
-      "res": "NR",
-      "pos": 0,
-      "score1": 158.53,
-      "score2": 54.95,
-      "trainer": "D Skelton",
-      "jockey": "Harry Skelton"
-    },
-    {
-      "time": "17:30",
-      "meeting": "Southwell",
-      "race": "Midnite A Next Generation Betting App Handicap",
-      "horse": "Badri",
-      "stars": 3,
-      "odds": "10/1",
-      "dec": 11.0,
-      "res": "LOSE",
-      "pos": 8,
-      "score1": 340.26,
-      "score2": 146.0,
-      "trainer": "M Herrington",
-      "jockey": "C J Whiteley"
-    },
-    {
-      "time": "18:50",
-      "meeting": "Newcastle",
-      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
-      "horse": "Aberama Gold",
+      "time": "17:15",
+      "meeting": "Chelmsford City",
+      "race": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race)",
+      "horse": "Celestial Fire",
       "stars": 4,
-      "odds": "14/1",
-      "dec": 15.0,
-      "res": "LOSE",
-      "pos": 4,
-      "score1": 271.0,
-      "score2": 135.22,
-      "trainer": "D O'Meara",
-      "jockey": "Mark Winn"
+      "odds": "13/8",
+      "dec": 2.625,
+      "res": null,
+      "pos": 0,
+      "score1": 92.7,
+      "score2": 38.75,
+      "trainer": "A Watson",
+      "jockey": "L Morris"
+    },
+    {
+      "time": "18:00",
+      "meeting": "Southwell",
+      "race": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+      "horse": "Balmain",
+      "stars": 5,
+      "odds": "7/4",
+      "dec": 2.75,
+      "res": null,
+      "pos": 0,
+      "score1": 98.79,
+      "score2": 49.12,
+      "trainer": "C Appleby",
+      "jockey": "Connor Planas"
     }
   ],
   "combos": [
@@ -53,213 +38,86 @@
       "size": 1,
       "legs": [
         {
-          "time": "13:35",
-          "meeting": "Haydock",
-          "horse": "Rattlin Home",
-          "odds": "10/11",
-          "res": "NR",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "17:15",
+          "meeting": "Chelmsford City",
+          "horse": "Celestial Fire",
+          "odds": "13/8",
+          "res": "?",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
         }
       ],
-      "dec": 1.91,
-      "res": "NR",
-      "stake": 0.0,
+      "dec": 2.62,
+      "res": "PENDING",
+      "stake": 0.19,
       "pay": null,
-      "bank": 56.62
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "17:30",
+          "time": "18:00",
           "meeting": "Southwell",
-          "horse": "Badri",
-          "odds": "10/1",
-          "res": "LOSE",
-          "trainer": "M Herrington",
-          "jockey": "C J Whiteley"
+          "horse": "Balmain",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Connor Planas"
         }
       ],
-      "dec": 11.0,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.54
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "18:50",
-          "meeting": "Newcastle",
-          "horse": "Aberama Gold",
-          "odds": "14/1",
-          "res": "LOSE",
-          "trainer": "D O'Meara",
-          "jockey": "Mark Winn"
-        }
-      ],
-      "dec": 15.0,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.46
+      "dec": 2.75,
+      "res": "PENDING",
+      "stake": 0.19,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "13:35",
-          "meeting": "Haydock",
-          "horse": "Rattlin Home",
-          "odds": "10/11",
-          "res": "NR",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "17:15",
+          "meeting": "Chelmsford City",
+          "horse": "Celestial Fire",
+          "odds": "13/8",
+          "res": "?",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
         },
         {
-          "time": "17:30",
+          "time": "18:00",
           "meeting": "Southwell",
-          "horse": "Badri",
-          "odds": "10/1",
-          "res": "LOSE",
-          "trainer": "M Herrington",
-          "jockey": "C J Whiteley"
+          "horse": "Balmain",
+          "odds": "7/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Connor Planas"
         }
       ],
-      "dec": 21.0,
-      "res": "NR",
-      "stake": 0.0,
+      "dec": 7.22,
+      "res": "PENDING",
+      "stake": 0.19,
       "pay": null,
-      "bank": 56.54
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "13:35",
-          "meeting": "Haydock",
-          "horse": "Rattlin Home",
-          "odds": "10/11",
-          "res": "NR",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "18:50",
-          "meeting": "Newcastle",
-          "horse": "Aberama Gold",
-          "odds": "14/1",
-          "res": "LOSE",
-          "trainer": "D O'Meara",
-          "jockey": "Mark Winn"
-        }
-      ],
-      "dec": 28.64,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.46
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "17:30",
-          "meeting": "Southwell",
-          "horse": "Badri",
-          "odds": "10/1",
-          "res": "LOSE",
-          "trainer": "M Herrington",
-          "jockey": "C J Whiteley"
-        },
-        {
-          "time": "18:50",
-          "meeting": "Newcastle",
-          "horse": "Aberama Gold",
-          "odds": "14/1",
-          "res": "LOSE",
-          "trainer": "D O'Meara",
-          "jockey": "Mark Winn"
-        }
-      ],
-      "dec": 165.0,
-      "res": "LOSE",
-      "stake": 0.08,
-      "pay": 0.0,
-      "bank": 56.38
-    },
-    {
-      "size": 3,
-      "legs": [
-        {
-          "time": "13:35",
-          "meeting": "Haydock",
-          "horse": "Rattlin Home",
-          "odds": "10/11",
-          "res": "NR",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "17:30",
-          "meeting": "Southwell",
-          "horse": "Badri",
-          "odds": "10/1",
-          "res": "LOSE",
-          "trainer": "M Herrington",
-          "jockey": "C J Whiteley"
-        },
-        {
-          "time": "18:50",
-          "meeting": "Newcastle",
-          "horse": "Aberama Gold",
-          "odds": "14/1",
-          "res": "LOSE",
-          "trainer": "D O'Meara",
-          "jockey": "Mark Winn"
-        }
-      ],
-      "dec": 315.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 56.38
+      "bank": null
     }
   ],
   "score": {
-    "picks": 3,
-    "lines": 7,
+    "picks": 2,
+    "lines": 3,
     "won": 0,
-    "lost": 3,
-    "pending": 0,
-    "nr": 4
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
   },
-  "staked": 0.24,
-  "returned": 0.0,
-  "profit": -0.24,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 56.62,
+    "start": 56.38,
     "end": 56.38,
     "next_stake": 0.56,
     "season_start": 10.0,
     "season_end": 56.38
   },
-  "by_size": {
-    "1": {
-      "n": 2,
-      "won": 0,
-      "lines": 2,
-      "staked": 0.16,
-      "returned": 0.0
-    },
-    "2": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.08,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
