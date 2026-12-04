@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T05:45:01+00:00",
+  "generated": "2026-12-04T14:30:58+00:00",
   "picks": [
     {
       "time": "14:03",
@@ -10,7 +10,7 @@
       "stars": 3,
       "odds": "5/1",
       "dec": 6.0,
-      "res": null,
+      "res": "LOSE",
       "pos": 0,
       "score1": 175.87,
       "score2": 81,
@@ -27,35 +27,43 @@
           "meeting": "Uttoxeter",
           "horse": "Dancing Dame",
           "odds": "5/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "James Owen",
           "jockey": "S Bowen"
         }
       ],
       "dec": 6.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.56,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.25
     }
   ],
   "score": {
     "picks": 1,
     "lines": 1,
     "won": 0,
-    "lost": 0,
-    "pending": 1,
+    "lost": 1,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.56,
+  "returned": 0.0,
+  "profit": -0.56,
   "bank": {
     "start": 55.81,
-    "end": 55.81,
-    "next_stake": 0.56,
+    "end": 55.25,
+    "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.81
+    "season_end": 55.25
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.56,
+      "returned": 0.0
+    }
+  }
 }
