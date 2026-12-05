@@ -1,21 +1,51 @@
 {
-  "date": "2026-12-04",
-  "generated": "2026-12-04T14:30:58+00:00",
+  "date": "2026-12-05",
+  "generated": "2026-12-05T05:45:02+00:00",
   "picks": [
     {
-      "time": "14:03",
-      "meeting": "Uttoxeter",
-      "race": "Pektron Mares' Handicap Hurdle",
-      "horse": "Dancing Dame",
-      "stars": 3,
-      "odds": "5/1",
-      "dec": 6.0,
-      "res": "LOSE",
+      "time": "12:12",
+      "meeting": "Navan",
+      "race": "Mervyn Gray Construction Maiden Hurdle (Div 2)",
+      "horse": "Mustang De Mee",
+      "stars": 4,
+      "odds": "10/11",
+      "dec": 1.9090909090909092,
+      "res": null,
       "pos": 0,
-      "score1": 175.87,
-      "score2": 81,
-      "trainer": "James Owen",
-      "jockey": "S Bowen"
+      "score1": 126.09,
+      "score2": 55.54,
+      "trainer": "W P Mullins",
+      "jockey": "Daniel King"
+    },
+    {
+      "time": "15:38",
+      "meeting": "Navan",
+      "race": "Tote Always SP Or Better Flat Race",
+      "horse": "Green Venture",
+      "stars": 4,
+      "odds": "1/1",
+      "dec": 2.0,
+      "res": null,
+      "pos": 0,
+      "score1": 191.07,
+      "score2": 69.0,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
+    },
+    {
+      "time": "16:20",
+      "meeting": "Newcastle",
+      "race": "All-Weather Championship Is Back Nursery",
+      "horse": "Eagle Storm",
+      "stars": 5,
+      "odds": "7/2",
+      "dec": 4.5,
+      "res": null,
+      "pos": 0,
+      "score1": 111.33,
+      "score2": 35.28,
+      "trainer": "J Candlish",
+      "jockey": "Jason Hart"
     }
   ],
   "combos": [
@@ -23,47 +53,198 @@
       "size": 1,
       "legs": [
         {
-          "time": "14:03",
-          "meeting": "Uttoxeter",
-          "horse": "Dancing Dame",
-          "odds": "5/1",
-          "res": "LOSE",
-          "trainer": "James Owen",
-          "jockey": "S Bowen"
+          "time": "12:12",
+          "meeting": "Navan",
+          "horse": "Mustang De Mee",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Daniel King"
         }
       ],
-      "dec": 6.0,
-      "res": "LOSE",
-      "stake": 0.56,
-      "pay": 0.0,
-      "bank": 55.25
+      "dec": 1.91,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:38",
+          "meeting": "Navan",
+          "horse": "Green Venture",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 2.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "16:20",
+          "meeting": "Newcastle",
+          "horse": "Eagle Storm",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "J Candlish",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 4.5,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:12",
+          "meeting": "Navan",
+          "horse": "Mustang De Mee",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Daniel King"
+        },
+        {
+          "time": "15:38",
+          "meeting": "Navan",
+          "horse": "Green Venture",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 3.82,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:12",
+          "meeting": "Navan",
+          "horse": "Mustang De Mee",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Daniel King"
+        },
+        {
+          "time": "16:20",
+          "meeting": "Newcastle",
+          "horse": "Eagle Storm",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "J Candlish",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 8.59,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:38",
+          "meeting": "Navan",
+          "horse": "Green Venture",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "16:20",
+          "meeting": "Newcastle",
+          "horse": "Eagle Storm",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "J Candlish",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 9.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:12",
+          "meeting": "Navan",
+          "horse": "Mustang De Mee",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Daniel King"
+        },
+        {
+          "time": "15:38",
+          "meeting": "Navan",
+          "horse": "Green Venture",
+          "odds": "1/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "16:20",
+          "meeting": "Newcastle",
+          "horse": "Eagle Storm",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "J Candlish",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 17.18,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
     }
   ],
   "score": {
-    "picks": 1,
-    "lines": 1,
+    "picks": 3,
+    "lines": 7,
     "won": 0,
-    "lost": 1,
-    "pending": 0,
+    "lost": 0,
+    "pending": 7,
     "nr": 0
   },
-  "staked": 0.56,
-  "returned": 0.0,
-  "profit": -0.56,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 55.81,
+    "start": 55.25,
     "end": 55.25,
     "next_stake": 0.55,
     "season_start": 10.0,
     "season_end": 55.25
   },
-  "by_size": {
-    "1": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.56,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
