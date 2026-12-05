@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T05:45:02+00:00",
+  "generated": "2026-12-05T13:01:18+00:00",
   "picks": [
     {
       "time": "12:12",
@@ -10,8 +10,8 @@
       "stars": 4,
       "odds": "10/11",
       "dec": 1.9090909090909092,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 126.09,
       "score2": 55.54,
       "trainer": "W P Mullins",
@@ -57,16 +57,16 @@
           "meeting": "Navan",
           "horse": "Mustang De Mee",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Daniel King"
         }
       ],
       "dec": 1.91,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.08,
-      "pay": null,
-      "bank": null
+      "pay": 0.15,
+      "bank": 55.32
     },
     {
       "size": 1,
@@ -114,7 +114,7 @@
           "meeting": "Navan",
           "horse": "Mustang De Mee",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Daniel King"
         },
@@ -142,7 +142,7 @@
           "meeting": "Navan",
           "horse": "Mustang De Mee",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Daniel King"
         },
@@ -198,7 +198,7 @@
           "meeting": "Navan",
           "horse": "Mustang De Mee",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Daniel King"
         },
@@ -231,20 +231,28 @@
   "score": {
     "picks": 3,
     "lines": 7,
-    "won": 0,
+    "won": 1,
     "lost": 0,
-    "pending": 7,
+    "pending": 6,
     "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.08,
+  "returned": 0.15,
+  "profit": 0.07,
   "bank": {
     "start": 55.25,
-    "end": 55.25,
+    "end": 55.32,
     "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.25
+    "season_end": 55.32
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 1,
+      "lines": 1,
+      "staked": 0.08,
+      "returned": 0.15
+    }
+  }
 }
