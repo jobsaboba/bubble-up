@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T05:45:01+00:00",
+  "generated": "2026-12-06T13:01:06+00:00",
   "picks": [
     {
       "time": "12:05",
@@ -10,8 +10,8 @@
       "stars": 5,
       "odds": "10/11",
       "dec": 1.9090909090909092,
-      "res": null,
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 2,
       "score1": 118.19,
       "score2": 37.5,
       "trainer": "N G Richards",
@@ -25,8 +25,8 @@
       "stars": 4,
       "odds": "2/1",
       "dec": 3.0,
-      "res": null,
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 3,
       "score1": 166.82,
       "score2": 47.18,
       "trainer": "D Skelton",
@@ -40,7 +40,7 @@
       "stars": 4,
       "odds": "7/4",
       "dec": 2.75,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 188.84,
       "score2": 70.19,
@@ -55,7 +55,7 @@
       "stars": 5,
       "odds": "5/4",
       "dec": 2.25,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 230.96,
       "score2": 99.65,
@@ -70,7 +70,7 @@
       "stars": 4,
       "odds": "10/3",
       "dec": 4.333333333333334,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 212.84,
       "score2": 93.19,
@@ -87,16 +87,16 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         }
       ],
       "dec": 1.91,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.87
     },
     {
       "size": 1,
@@ -106,16 +106,16 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         }
       ],
       "dec": 3.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.85
     },
     {
       "size": 1,
@@ -125,16 +125,16 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 2.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 1,
@@ -144,16 +144,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 2.25,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 1,
@@ -163,16 +163,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 4.33,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -182,7 +182,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -191,16 +191,16 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         }
       ],
       "dec": 5.73,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -210,7 +210,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -219,16 +219,16 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 5.25,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -238,7 +238,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -247,16 +247,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 4.3,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -266,7 +266,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -275,16 +275,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 8.27,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -294,7 +294,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -303,16 +303,16 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 8.25,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -322,7 +322,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -331,16 +331,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 6.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -350,7 +350,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -359,16 +359,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 13.0,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -378,7 +378,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -387,16 +387,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 6.19,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -406,7 +406,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -415,16 +415,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 11.92,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 2,
@@ -434,7 +434,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -443,16 +443,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 9.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -462,7 +462,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -471,7 +471,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -480,16 +480,16 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 15.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -499,7 +499,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -508,7 +508,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -517,16 +517,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 12.89,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -536,7 +536,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -545,7 +545,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -554,16 +554,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 24.82,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -573,7 +573,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -582,7 +582,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -591,16 +591,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 11.81,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -610,7 +610,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -619,7 +619,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -628,16 +628,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 22.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -647,7 +647,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -656,7 +656,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -665,16 +665,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 18.61,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -684,7 +684,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -693,7 +693,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -702,16 +702,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 18.56,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -721,7 +721,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -730,7 +730,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -739,16 +739,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 35.75,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -758,7 +758,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -767,7 +767,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -776,16 +776,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 29.25,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 3,
@@ -795,7 +795,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -804,7 +804,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -813,16 +813,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 26.81,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 4,
@@ -832,7 +832,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -841,7 +841,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -850,7 +850,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -859,16 +859,16 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 35.44,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 4,
@@ -878,7 +878,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -887,7 +887,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -896,7 +896,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -905,16 +905,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 68.25,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 4,
@@ -924,7 +924,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -933,7 +933,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -942,7 +942,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -951,16 +951,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 55.84,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 4,
@@ -970,7 +970,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -979,7 +979,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -988,7 +988,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -997,16 +997,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 51.19,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 4,
@@ -1016,7 +1016,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -1025,7 +1025,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1034,7 +1034,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1043,16 +1043,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 80.44,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     },
     {
       "size": 5,
@@ -1062,7 +1062,7 @@
           "meeting": "Kelso",
           "horse": "Attin",
           "odds": "10/11",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -1071,7 +1071,7 @@
           "meeting": "Kelso",
           "horse": "Divine Diva",
           "odds": "2/1",
-          "res": "?",
+          "res": "PLACE",
           "trainer": "D Skelton",
           "jockey": "Tristan Durrell"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Cork",
           "horse": "The Wager",
           "odds": "7/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1089,7 +1089,7 @@
           "meeting": "Huntingdon",
           "horse": "Forthfactor",
           "odds": "5/4",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1098,35 +1098,50 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 153.56,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.83
     }
   ],
   "score": {
     "picks": 5,
     "lines": 31,
     "won": 0,
-    "lost": 0,
-    "pending": 31,
-    "nr": 0
+    "lost": 3,
+    "pending": 0,
+    "nr": 28
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.06,
+  "returned": 0.0,
+  "profit": -0.06,
   "bank": {
     "start": 55.89,
-    "end": 55.89,
+    "end": 55.83,
     "next_stake": 0.56,
     "season_start": 10.0,
-    "season_end": 55.89
+    "season_end": 55.83
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 2,
+      "won": 0,
+      "lines": 2,
+      "staked": 0.04,
+      "returned": 0.0
+    },
+    "2": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.02,
+      "returned": 0.0
+    }
+  }
 }
