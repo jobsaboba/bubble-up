@@ -1,59 +1,59 @@
 {
-  "generated": "2026-12-06T13:01:07+00:00",
+  "generated": "2026-12-06T13:31:17+00:00",
   "season": {
     "days": 95,
     "lines": 4571,
-    "won": 170,
-    "lost": 501,
-    "nr": 3900,
+    "won": 173,
+    "lost": 510,
+    "nr": 3888,
     "pending": 0,
-    "staked": 21.22,
-    "returned": 67.05,
-    "profit": 45.83,
-    "roi": 216.0,
+    "staked": 21.46,
+    "returned": 67.27,
+    "profit": 45.81,
+    "roi": 213.5,
     "bank_start": 10.0,
-    "bank_end": 55.83
+    "bank_end": 55.81
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "n": 166,
-      "won": 82,
-      "lines": 166,
-      "staked": 12.19,
-      "returned": 13.72,
-      "roi": 12.6
+      "n": 168,
+      "won": 84,
+      "lines": 168,
+      "staked": 12.23,
+      "returned": 13.82,
+      "roi": 13.0
     },
     {
       "size": "Doubles",
       "key": 2,
-      "n": 148,
-      "won": 41,
-      "lines": 148,
-      "staked": 4.63,
-      "returned": 7.03,
-      "roi": 51.8
+      "n": 153,
+      "won": 42,
+      "lines": 153,
+      "staked": 4.73,
+      "returned": 7.15,
+      "roi": 51.2
     },
     {
       "size": "Trebles",
       "key": 3,
-      "n": 136,
+      "n": 140,
       "won": 25,
-      "lines": 136,
-      "staked": 2.07,
+      "lines": 140,
+      "staked": 2.15,
       "returned": 8.1,
-      "roi": 291.3
+      "roi": 276.7
     },
     {
       "size": "4-folds",
       "key": 4,
-      "n": 112,
+      "n": 113,
       "won": 15,
-      "lines": 112,
-      "staked": 1.23,
+      "lines": 113,
+      "staked": 1.25,
       "returned": 14.76,
-      "roi": 1100.0
+      "roi": 1080.8
     },
     {
       "size": "5-folds",
@@ -108,7 +108,7 @@
     "2026-09": 0.25,
     "2026-10": 0.86,
     "2026-11": 41.61,
-    "2026-12": 0.01
+    "2026-12": -0.01
   },
   "best_day": {
     "date": "2026-11-09",
@@ -682,10 +682,10 @@
       "bank_end": 55.89
     },
     "2026-12-06": {
-      "staked": 0.06,
-      "returned": 0.0,
+      "staked": 0.3,
+      "returned": 0.22,
       "lines": 31,
-      "bank_end": 55.83
+      "bank_end": 55.81
     }
   }
 }
