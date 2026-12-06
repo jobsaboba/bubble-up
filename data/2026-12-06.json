@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T13:31:16+00:00",
+  "generated": "2026-12-06T14:01:08+00:00",
   "picks": [
     {
       "time": "12:05",
@@ -70,8 +70,8 @@
       "stars": 4,
       "odds": "10/3",
       "dec": 4.333333333333334,
-      "res": "NR",
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 2,
       "score1": 212.84,
       "score2": 93.19,
       "trainer": "W P Mullins",
@@ -163,16 +163,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 4.33,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.79
     },
     {
       "size": 2,
@@ -275,16 +275,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 8.27,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.77
     },
     {
       "size": 2,
@@ -359,16 +359,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 13.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.75
     },
     {
       "size": 2,
@@ -415,16 +415,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 11.92,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.73
     },
     {
       "size": 2,
@@ -443,16 +443,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 9.75,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.71
     },
     {
       "size": 3,
@@ -554,16 +554,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 24.82,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.69
     },
     {
       "size": 3,
@@ -628,16 +628,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 22.75,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.67
     },
     {
       "size": 3,
@@ -665,16 +665,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 18.61,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.65
     },
     {
       "size": 3,
@@ -739,16 +739,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 35.75,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.63
     },
     {
       "size": 3,
@@ -776,16 +776,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 29.25,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.61
     },
     {
       "size": 3,
@@ -813,16 +813,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 26.81,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.59
     },
     {
       "size": 4,
@@ -905,16 +905,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 68.25,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.57
     },
     {
       "size": 4,
@@ -951,16 +951,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 55.84,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.55
     },
     {
       "size": 4,
@@ -997,16 +997,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 51.19,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.53
     },
     {
       "size": 4,
@@ -1043,16 +1043,16 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 80.44,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.51
     },
     {
       "size": 5,
@@ -1098,59 +1098,66 @@
           "meeting": "Cork",
           "horse": "Emerald Enigma",
           "odds": "10/3",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 153.56,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.81
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 55.49
     }
   ],
   "score": {
     "picks": 5,
     "lines": 31,
     "won": 3,
-    "lost": 12,
+    "lost": 28,
     "pending": 0,
-    "nr": 16
+    "nr": 0
   },
-  "staked": 0.3,
+  "staked": 0.62,
   "returned": 0.22,
-  "profit": -0.08,
+  "profit": -0.4,
   "bank": {
     "start": 55.89,
-    "end": 55.81,
-    "next_stake": 0.56,
+    "end": 55.49,
+    "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.81
+    "season_end": 55.49
   },
   "by_size": {
     "1": {
-      "n": 4,
+      "n": 5,
       "won": 2,
-      "lines": 4,
-      "staked": 0.08,
+      "lines": 5,
+      "staked": 0.1,
       "returned": 0.1
     },
     "2": {
-      "n": 6,
+      "n": 10,
       "won": 1,
-      "lines": 6,
-      "staked": 0.12,
+      "lines": 10,
+      "staked": 0.2,
       "returned": 0.12
     },
     "3": {
-      "n": 4,
+      "n": 10,
       "won": 0,
-      "lines": 4,
-      "staked": 0.08,
+      "lines": 10,
+      "staked": 0.2,
       "returned": 0.0
     },
     "4": {
+      "n": 5,
+      "won": 0,
+      "lines": 5,
+      "staked": 0.1,
+      "returned": 0.0
+    },
+    "5": {
       "n": 1,
       "won": 0,
       "lines": 1,
