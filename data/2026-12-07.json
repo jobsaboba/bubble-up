@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T13:01:17+00:00",
+  "generated": "2026-12-07T14:01:24+00:00",
   "picks": [
     {
       "time": "12:25",
@@ -55,8 +55,8 @@
       "stars": 4,
       "odds": "7/1",
       "dec": 8.0,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 169.74,
       "score2": 78.81,
       "trainer": "D Skelton",
@@ -144,16 +144,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 8.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.47
     },
     {
       "size": 1,
@@ -172,7 +172,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 2,
@@ -247,16 +247,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 13.82,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.45
     },
     {
       "size": 2,
@@ -284,7 +284,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 2,
@@ -331,16 +331,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 15.27,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.43
     },
     {
       "size": 2,
@@ -368,7 +368,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 2,
@@ -387,16 +387,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 16.8,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.41
     },
     {
       "size": 2,
@@ -424,7 +424,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 2,
@@ -434,7 +434,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -449,10 +449,10 @@
         }
       ],
       "dec": 72.0,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -517,16 +517,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 26.38,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.39
     },
     {
       "size": 3,
@@ -563,7 +563,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -591,16 +591,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 29.02,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.37
     },
     {
       "size": 3,
@@ -637,7 +637,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -656,7 +656,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -671,10 +671,10 @@
         }
       ],
       "dec": 124.36,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -702,16 +702,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 32.07,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.35
     },
     {
       "size": 3,
@@ -748,7 +748,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -767,7 +767,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -782,10 +782,10 @@
         }
       ],
       "dec": 137.45,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 3,
@@ -804,7 +804,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -819,10 +819,10 @@
         }
       ],
       "dec": 151.2,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 4,
@@ -859,16 +859,16 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 55.4,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.33
     },
     {
       "size": 4,
@@ -914,7 +914,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.49
+      "bank": 55.33
     },
     {
       "size": 4,
@@ -942,7 +942,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -957,10 +957,10 @@
         }
       ],
       "dec": 237.42,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 4,
@@ -988,7 +988,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1003,10 +1003,10 @@
         }
       ],
       "dec": 261.16,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 4,
@@ -1034,7 +1034,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1049,10 +1049,10 @@
         }
       ],
       "dec": 288.65,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 5,
@@ -1089,7 +1089,7 @@
           "meeting": "Ffos Las",
           "horse": "Ink Black Heart",
           "odds": "7/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1104,46 +1104,53 @@
         }
       ],
       "dec": 498.59,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     }
   ],
   "score": {
     "picks": 5,
     "lines": 31,
     "won": 3,
-    "lost": 4,
-    "pending": 16,
-    "nr": 8
+    "lost": 12,
+    "pending": 0,
+    "nr": 16
   },
-  "staked": 0.14,
+  "staked": 0.3,
   "returned": 0.14,
-  "profit": 0.0,
+  "profit": -0.16,
   "bank": {
     "start": 55.49,
-    "end": 55.49,
+    "end": 55.33,
     "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.49
+    "season_end": 55.33
   },
   "by_size": {
     "1": {
-      "n": 3,
+      "n": 4,
       "won": 2,
-      "lines": 3,
-      "staked": 0.06,
+      "lines": 4,
+      "staked": 0.08,
       "returned": 0.07
     },
     "2": {
-      "n": 3,
+      "n": 6,
       "won": 1,
-      "lines": 3,
-      "staked": 0.06,
+      "lines": 6,
+      "staked": 0.12,
       "returned": 0.07
     },
     "3": {
+      "n": 4,
+      "won": 0,
+      "lines": 4,
+      "staked": 0.08,
+      "returned": 0.0
+    },
+    "4": {
       "n": 1,
       "won": 0,
       "lines": 1,
