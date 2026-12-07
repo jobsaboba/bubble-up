@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T05:45:01+00:00",
+  "generated": "2026-12-07T13:01:17+00:00",
   "picks": [
     {
       "time": "12:25",
@@ -10,8 +10,8 @@
       "stars": 5,
       "odds": "8/11",
       "dec": 1.7272727272727273,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 198.74,
       "score2": 87.75,
       "trainer": "D Skelton",
@@ -25,8 +25,8 @@
       "stars": 5,
       "odds": "10/11",
       "dec": 1.9090909090909092,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 100.46,
       "score2": 48.29,
       "trainer": "R Varian",
@@ -40,7 +40,7 @@
       "stars": 5,
       "odds": "11/10",
       "dec": 2.1,
-      "res": null,
+      "res": "LOSE",
       "pos": 0,
       "score1": 203.74,
       "score2": 74.46,
@@ -70,7 +70,7 @@
       "stars": 3,
       "odds": "8/1",
       "dec": 9.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 155.74,
       "score2": 55.4,
@@ -87,16 +87,16 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 1.73,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.03,
+      "bank": 55.5
     },
     {
       "size": 1,
@@ -106,16 +106,16 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         }
       ],
       "dec": 1.91,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.04,
+      "bank": 55.52
     },
     {
       "size": 1,
@@ -125,16 +125,16 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 2.1,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.55
     },
     {
       "size": 1,
@@ -163,16 +163,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 9.0,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 2,
@@ -182,7 +182,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -191,16 +191,16 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         }
       ],
       "dec": 3.3,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.07,
+      "bank": 55.57
     },
     {
       "size": 2,
@@ -210,7 +210,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -219,16 +219,16 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 3.63,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.53
     },
     {
       "size": 2,
@@ -238,7 +238,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -266,7 +266,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -275,16 +275,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 15.55,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 2,
@@ -294,7 +294,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -303,16 +303,16 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 4.01,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.51
     },
     {
       "size": 2,
@@ -322,7 +322,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -350,7 +350,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -359,16 +359,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 17.18,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 2,
@@ -378,7 +378,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -406,7 +406,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -415,16 +415,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 18.9,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 2,
@@ -443,7 +443,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -462,7 +462,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -471,7 +471,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -480,16 +480,16 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 6.92,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.49
     },
     {
       "size": 3,
@@ -499,7 +499,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -508,7 +508,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -536,7 +536,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -545,7 +545,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -554,16 +554,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 29.68,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 3,
@@ -573,7 +573,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -582,7 +582,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -610,7 +610,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -619,7 +619,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -628,16 +628,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 32.65,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 3,
@@ -647,7 +647,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -665,7 +665,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -684,7 +684,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -693,7 +693,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -721,7 +721,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -730,7 +730,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -739,16 +739,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 36.08,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 3,
@@ -758,7 +758,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -776,7 +776,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -795,7 +795,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -813,7 +813,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -832,7 +832,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -841,7 +841,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -850,7 +850,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -878,7 +878,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -887,7 +887,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -896,7 +896,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -905,16 +905,16 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
       ],
       "dec": 62.32,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.49
     },
     {
       "size": 4,
@@ -924,7 +924,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -933,7 +933,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -951,7 +951,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -970,7 +970,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -979,7 +979,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -997,7 +997,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -1016,7 +1016,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -1025,7 +1025,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1043,7 +1043,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -1062,7 +1062,7 @@
           "meeting": "Ffos Las",
           "horse": "Kaiser Ball",
           "odds": "8/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1071,7 +1071,7 @@
           "meeting": "Lingfield",
           "horse": "Jahami",
           "odds": "10/11",
-          "res": "?",
+          "res": "WIN",
           "trainer": "R Varian",
           "jockey": "S D Bowen"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Ffos Las",
           "horse": "Presley",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         },
@@ -1098,7 +1098,7 @@
           "meeting": "Ffos Las",
           "horse": "Gili Island",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D Skelton",
           "jockey": "Harry Skelton"
         }
@@ -1113,14 +1113,14 @@
   "score": {
     "picks": 5,
     "lines": 31,
-    "won": 0,
-    "lost": 0,
-    "pending": 31,
-    "nr": 0
+    "won": 3,
+    "lost": 4,
+    "pending": 16,
+    "nr": 8
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.14,
+  "returned": 0.14,
+  "profit": 0.0,
   "bank": {
     "start": 55.49,
     "end": 55.49,
@@ -1128,5 +1128,27 @@
     "season_start": 10.0,
     "season_end": 55.49
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 3,
+      "won": 2,
+      "lines": 3,
+      "staked": 0.06,
+      "returned": 0.07
+    },
+    "2": {
+      "n": 3,
+      "won": 1,
+      "lines": 3,
+      "staked": 0.06,
+      "returned": 0.07
+    },
+    "3": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.02,
+      "returned": 0.0
+    }
+  }
 }
