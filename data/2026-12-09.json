@@ -1,0 +1,2475 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T05:45:01+00:00",
+  "picks": [
+    {
+      "time": "14:54",
+      "meeting": "Lingfield",
+      "race": "Make The Move To Midnite Handicap",
+      "horse": "Intervention",
+      "stars": 5,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 388.69,
+      "score2": 165.0,
+      "trainer": "M Appleby",
+      "jockey": "Tom Kiely-Marshall"
+    },
+    {
+      "time": "15:35",
+      "meeting": "Dundalk",
+      "race": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 1)",
+      "horse": "Doctor Grace",
+      "stars": 3,
+      "odds": "8/1",
+      "dec": 9.0,
+      "res": null,
+      "pos": 0,
+      "score1": 147.67,
+      "score2": 56.29,
+      "trainer": "A McGuinness",
+      "jockey": "Cillian Rowan"
+    },
+    {
+      "time": "16:45",
+      "meeting": "Dundalk",
+      "race": "Dundalk Stadium Gift Vouchers Available Online Fillies Maiden",
+      "horse": "Kariata",
+      "stars": 2,
+      "odds": "14/1",
+      "dec": 15.0,
+      "res": null,
+      "pos": 0,
+      "score1": 100.0,
+      "score2": 38,
+      "trainer": "J P Murtagh",
+      "jockey": "Seamie Heffernan"
+    },
+    {
+      "time": "17:00",
+      "meeting": "Kempton",
+      "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race)",
+      "horse": "Future Role",
+      "stars": 3,
+      "odds": "11/4",
+      "dec": 3.75,
+      "res": null,
+      "pos": 0,
+      "score1": 204.58,
+      "score2": 93.0,
+      "trainer": "C Appleby",
+      "jockey": "Billy Loughnane"
+    },
+    {
+      "time": "17:45",
+      "meeting": "Dundalk",
+      "race": "Irishinjuredjockeys.com Nursery Handicap",
+      "horse": "Professor Finnegan",
+      "stars": 3,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 153.0,
+      "score2": 37.15,
+      "trainer": "J P Murtagh",
+      "jockey": "Ross Fagan"
+    },
+    {
+      "time": "18:30",
+      "meeting": "Kempton",
+      "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+      "horse": "Natural Storm",
+      "stars": 5,
+      "odds": "11/10",
+      "dec": 2.1,
+      "res": null,
+      "pos": 0,
+      "score1": 204.58,
+      "score2": 78.65,
+      "trainer": "C Appleby",
+      "jockey": "Billy Loughnane"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        }
+      ],
+      "dec": 9.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        }
+      ],
+      "dec": 15.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 3.75,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 2.1,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        }
+      ],
+      "dec": 36.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        }
+      ],
+      "dec": 60.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 15.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 16.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 8.4,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        }
+      ],
+      "dec": 135.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 33.75,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 36.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 18.9,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 56.25,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 60.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 31.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 15.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 7.88,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 8.4,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        }
+      ],
+      "dec": 540.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 135.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 144.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 75.6,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 225.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 240.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 126.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 60.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 31.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 33.6,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 506.25,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 540.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 283.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 135.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 70.88,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 75.6,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 225.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 118.12,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 126.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 31.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 2025.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 2160.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 1134.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 540.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 283.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 302.4,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 900.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 472.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 504.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 126.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 2025.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 1063.12,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 1134.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 283.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 472.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        }
+      ],
+      "dec": 8100.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 4252.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 4536.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 1134.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 1890.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 4252.5,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 6,
+      "legs": [
+        {
+          "time": "14:54",
+          "meeting": "Lingfield",
+          "horse": "Intervention",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "time": "15:35",
+          "meeting": "Dundalk",
+          "horse": "Doctor Grace",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "A McGuinness",
+          "jockey": "Cillian Rowan"
+        },
+        {
+          "time": "16:45",
+          "meeting": "Dundalk",
+          "horse": "Kariata",
+          "odds": "14/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Seamie Heffernan"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Kempton",
+          "horse": "Future Role",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Dundalk",
+          "horse": "Professor Finnegan",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "J P Murtagh",
+          "jockey": "Ross Fagan"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Kempton",
+          "horse": "Natural Storm",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 17010.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 6,
+    "lines": 63,
+    "won": 0,
+    "lost": 0,
+    "pending": 63,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 55.33,
+    "end": 55.33,
+    "next_stake": 0.55,
+    "season_start": 10.0,
+    "season_end": 55.33
+  },
+  "by_size": {}
+}
