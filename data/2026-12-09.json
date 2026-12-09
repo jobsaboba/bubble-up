@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T15:01:29+00:00",
+  "generated": "2026-12-09T16:01:27+00:00",
   "picks": [
     {
       "time": "14:54",
@@ -25,8 +25,8 @@
       "stars": 3,
       "odds": "8/1",
       "dec": 9.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 8,
       "score1": 147.67,
       "score2": 56.29,
       "trainer": "A McGuinness",
@@ -121,16 +121,16 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         }
       ],
       "dec": 9.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.32
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 55.31
     },
     {
       "size": 1,
@@ -187,7 +187,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.32
+      "bank": 55.3
     },
     {
       "size": 1,
@@ -225,16 +225,16 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         }
       ],
       "dec": 36.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 55.32
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 55.3
     },
     {
       "size": 2,
@@ -318,7 +318,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.32
+      "bank": 55.3
     },
     {
       "size": 2,
@@ -356,7 +356,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -384,7 +384,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -412,7 +412,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -430,7 +430,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.32
+      "bank": 55.3
     },
     {
       "size": 2,
@@ -440,7 +440,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -645,7 +645,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -682,7 +682,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -719,7 +719,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -737,7 +737,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 55.32
+      "bank": 55.3
     },
     {
       "size": 3,
@@ -756,7 +756,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1006,7 +1006,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1043,7 +1043,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1117,7 +1117,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1154,7 +1154,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1191,7 +1191,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1385,7 +1385,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1431,7 +1431,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1477,7 +1477,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1523,7 +1523,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1569,7 +1569,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1615,7 +1615,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1836,7 +1836,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1882,7 +1882,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1928,7 +1928,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1974,7 +1974,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2075,7 +2075,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2130,7 +2130,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2185,7 +2185,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2240,7 +2240,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2341,7 +2341,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2405,7 +2405,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2457,22 +2457,29 @@
     "picks": 6,
     "lines": 63,
     "won": 0,
-    "lost": 1,
+    "lost": 3,
     "pending": 56,
-    "nr": 6
+    "nr": 4
   },
-  "staked": 0.01,
+  "staked": 0.03,
   "returned": 0.0,
-  "profit": -0.01,
+  "profit": -0.03,
   "bank": {
     "start": 55.33,
-    "end": 55.32,
+    "end": 55.3,
     "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.32
+    "season_end": 55.3
   },
   "by_size": {
     "1": {
+      "n": 2,
+      "won": 0,
+      "lines": 2,
+      "staked": 0.02,
+      "returned": 0.0
+    },
+    "2": {
       "n": 1,
       "won": 0,
       "lines": 1,
