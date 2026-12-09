@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T18:01:52+00:00",
+  "generated": "2026-12-09T19:01:43+00:00",
   "picks": [
     {
       "time": "14:54",
@@ -85,8 +85,8 @@
       "stars": 5,
       "odds": "11/10",
       "dec": 2.1,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 204.58,
       "score2": 78.65,
       "trainer": "C Appleby",
@@ -197,16 +197,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 2.1,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.02,
+      "bank": 55.03
     },
     {
       "size": 2,
@@ -337,16 +337,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 8.4,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.02
     },
     {
       "size": 2,
@@ -449,16 +449,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 18.9,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.01
     },
     {
       "size": 2,
@@ -533,16 +533,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 31.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 55.0
     },
     {
       "size": 2,
@@ -589,16 +589,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 7.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.99
     },
     {
       "size": 2,
@@ -617,16 +617,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 8.4,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.98
     },
     {
       "size": 3,
@@ -765,16 +765,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 75.6,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.97
     },
     {
       "size": 3,
@@ -876,16 +876,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 126.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.96
     },
     {
       "size": 3,
@@ -950,16 +950,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 31.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.95
     },
     {
       "size": 3,
@@ -987,16 +987,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 33.6,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.94
     },
     {
       "size": 3,
@@ -1098,16 +1098,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 283.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.93
     },
     {
       "size": 3,
@@ -1172,16 +1172,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 70.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.92
     },
     {
       "size": 3,
@@ -1209,16 +1209,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 75.6,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.91
     },
     {
       "size": 3,
@@ -1283,16 +1283,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 118.12,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.9
     },
     {
       "size": 3,
@@ -1320,16 +1320,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 126.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.89
     },
     {
       "size": 3,
@@ -1357,16 +1357,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 31.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.88
     },
     {
       "size": 4,
@@ -1495,16 +1495,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 1134.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.87
     },
     {
       "size": 4,
@@ -1587,16 +1587,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 283.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.86
     },
     {
       "size": 4,
@@ -1633,16 +1633,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 302.4,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.85
     },
     {
       "size": 4,
@@ -1725,16 +1725,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 472.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.84
     },
     {
       "size": 4,
@@ -1771,16 +1771,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 504.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.83
     },
     {
       "size": 4,
@@ -1817,16 +1817,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 126.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.82
     },
     {
       "size": 4,
@@ -1909,16 +1909,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 1063.12,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.81
     },
     {
       "size": 4,
@@ -1955,16 +1955,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 1134.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.8
     },
     {
       "size": 4,
@@ -2001,16 +2001,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 283.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.79
     },
     {
       "size": 4,
@@ -2047,16 +2047,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 472.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.78
     },
     {
       "size": 5,
@@ -2157,16 +2157,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 4252.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.77
     },
     {
       "size": 5,
@@ -2212,16 +2212,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 4536.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.76
     },
     {
       "size": 5,
@@ -2267,16 +2267,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 1134.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.75
     },
     {
       "size": 5,
@@ -2322,16 +2322,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 1890.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.74
     },
     {
       "size": 5,
@@ -2377,16 +2377,16 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 4252.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.73
     },
     {
       "size": 6,
@@ -2441,66 +2441,73 @@
           "meeting": "Kempton",
           "horse": "Natural Storm",
           "odds": "11/10",
-          "res": "?",
+          "res": "WIN",
           "trainer": "C Appleby",
           "jockey": "Billy Loughnane"
         }
       ],
       "dec": 17010.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 54.72
     }
   ],
   "score": {
     "picks": 6,
     "lines": 63,
-    "won": 0,
-    "lost": 31,
-    "pending": 32,
+    "won": 1,
+    "lost": 62,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0.31,
-  "returned": 0.0,
-  "profit": -0.31,
+  "staked": 0.63,
+  "returned": 0.02,
+  "profit": -0.61,
   "bank": {
     "start": 55.33,
-    "end": 55.02,
+    "end": 54.72,
     "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 55.02
+    "season_end": 54.72
   },
   "by_size": {
     "1": {
-      "n": 5,
-      "won": 0,
-      "lines": 5,
-      "staked": 0.05,
-      "returned": 0.0
+      "n": 6,
+      "won": 1,
+      "lines": 6,
+      "staked": 0.06,
+      "returned": 0.02
     },
     "2": {
-      "n": 10,
+      "n": 15,
       "won": 0,
-      "lines": 10,
-      "staked": 0.1,
+      "lines": 15,
+      "staked": 0.15,
       "returned": 0.0
     },
     "3": {
-      "n": 10,
+      "n": 20,
       "won": 0,
-      "lines": 10,
-      "staked": 0.1,
+      "lines": 20,
+      "staked": 0.2,
       "returned": 0.0
     },
     "4": {
-      "n": 5,
+      "n": 15,
       "won": 0,
-      "lines": 5,
-      "staked": 0.05,
+      "lines": 15,
+      "staked": 0.15,
       "returned": 0.0
     },
     "5": {
+      "n": 6,
+      "won": 0,
+      "lines": 6,
+      "staked": 0.06,
+      "returned": 0.0
+    },
+    "6": {
       "n": 1,
       "won": 0,
       "lines": 1,
