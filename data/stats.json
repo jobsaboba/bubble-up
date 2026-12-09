@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-09T17:31:55+00:00",
+  "generated": "2026-12-09T18:01:53+00:00",
   "season": {
     "days": 97,
     "lines": 4665,
     "won": 176,
-    "lost": 553,
-    "nr": 3904,
+    "lost": 569,
+    "nr": 3888,
     "pending": 32,
-    "staked": 22.23,
+    "staked": 22.39,
     "returned": 67.41,
-    "profit": 45.18,
-    "roi": 203.2,
+    "profit": 45.02,
+    "roi": 201.1,
     "bank_start": 10.0,
-    "bank_end": 55.18
+    "bank_end": 55.02
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "n": 177,
+      "n": 178,
       "won": 86,
-      "lines": 177,
-      "staked": 12.37,
+      "lines": 178,
+      "staked": 12.38,
       "returned": 13.89,
-      "roi": 12.3
+      "roi": 12.2
     },
     {
       "size": "Doubles",
       "key": 2,
-      "n": 169,
+      "n": 173,
       "won": 43,
-      "lines": 169,
-      "staked": 4.99,
+      "lines": 173,
+      "staked": 5.03,
       "returned": 7.22,
-      "roi": 44.7
+      "roi": 43.5
     },
     {
       "size": "Trebles",
       "key": 3,
-      "n": 154,
+      "n": 160,
       "won": 25,
-      "lines": 154,
-      "staked": 2.39,
+      "lines": 160,
+      "staked": 2.45,
       "returned": 8.1,
-      "roi": 238.9
+      "roi": 230.6
     },
     {
       "size": "4-folds",
       "key": 4,
-      "n": 119,
+      "n": 123,
       "won": 15,
-      "lines": 119,
-      "staked": 1.36,
+      "lines": 123,
+      "staked": 1.4,
       "returned": 14.76,
-      "roi": 985.3
+      "roi": 954.3
     },
     {
       "size": "5-folds",
       "key": 5,
-      "n": 71,
+      "n": 72,
       "won": 6,
-      "lines": 71,
-      "staked": 0.73,
+      "lines": 72,
+      "staked": 0.74,
       "returned": 16.28,
-      "roi": 2130.1
+      "roi": 2100.0
     },
     {
       "size": "6-folds",
@@ -108,7 +108,7 @@
     "2026-09": 0.25,
     "2026-10": 0.86,
     "2026-11": 41.61,
-    "2026-12": -0.64
+    "2026-12": -0.8
   },
   "best_day": {
     "date": "2026-11-09",
@@ -694,10 +694,10 @@
       "bank_end": 55.33
     },
     "2026-12-09": {
-      "staked": 0.15,
+      "staked": 0.31,
       "returned": 0.0,
       "lines": 63,
-      "bank_end": 55.18
+      "bank_end": 55.02
     }
   }
 }
