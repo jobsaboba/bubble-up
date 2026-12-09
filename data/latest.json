@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T05:45:01+00:00",
+  "generated": "2026-12-09T13:01:25+00:00",
   "picks": [
     {
       "time": "14:54",
@@ -25,7 +25,7 @@
       "stars": 3,
       "odds": "8/1",
       "dec": 9.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 147.67,
       "score2": 56.29,
@@ -70,7 +70,7 @@
       "stars": 3,
       "odds": "3/1",
       "dec": 4.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 153.0,
       "score2": 37.15,
@@ -121,16 +121,16 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         }
       ],
       "dec": 9.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 1,
@@ -178,16 +178,16 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 1,
@@ -225,7 +225,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         }
@@ -309,7 +309,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -356,7 +356,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -384,7 +384,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -412,7 +412,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -421,16 +421,16 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
       ],
       "dec": 36.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 55.33
     },
     {
       "size": 2,
@@ -440,7 +440,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -505,7 +505,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -561,7 +561,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -608,7 +608,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -645,7 +645,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -682,7 +682,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -719,7 +719,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -728,7 +728,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -756,7 +756,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -839,7 +839,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -913,7 +913,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -978,7 +978,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1006,7 +1006,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1043,7 +1043,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1061,7 +1061,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1080,7 +1080,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1117,7 +1117,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1135,7 +1135,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1154,7 +1154,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1191,7 +1191,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1200,7 +1200,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1246,7 +1246,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1311,7 +1311,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1348,7 +1348,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1385,7 +1385,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1431,7 +1431,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1449,7 +1449,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1477,7 +1477,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1523,7 +1523,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1541,7 +1541,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1569,7 +1569,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1615,7 +1615,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1624,7 +1624,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1679,7 +1679,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1762,7 +1762,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1808,7 +1808,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1836,7 +1836,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1863,7 +1863,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -1882,7 +1882,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1928,7 +1928,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1946,7 +1946,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -1974,7 +1974,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -1992,7 +1992,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2038,7 +2038,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2075,7 +2075,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2102,7 +2102,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         }
@@ -2130,7 +2130,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2185,7 +2185,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2203,7 +2203,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2240,7 +2240,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2258,7 +2258,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2313,7 +2313,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2341,7 +2341,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2368,7 +2368,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2405,7 +2405,7 @@
           "meeting": "Dundalk",
           "horse": "Doctor Grace",
           "odds": "8/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "A McGuinness",
           "jockey": "Cillian Rowan"
         },
@@ -2432,7 +2432,7 @@
           "meeting": "Dundalk",
           "horse": "Professor Finnegan",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "J P Murtagh",
           "jockey": "Ross Fagan"
         },
@@ -2458,8 +2458,8 @@
     "lines": 63,
     "won": 0,
     "lost": 0,
-    "pending": 63,
-    "nr": 0
+    "pending": 60,
+    "nr": 3
   },
   "staked": 0,
   "returned": 0,

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-09T05:45:02+00:00",
+  "generated": "2026-12-09T13:01:26+00:00",
   "season": {
     "days": 97,
     "lines": 4665,
     "won": 176,
     "lost": 538,
-    "nr": 3888,
-    "pending": 63,
+    "nr": 3891,
+    "pending": 60,
     "staked": 22.08,
     "returned": 67.41,
     "profit": 45.33,
