@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "15:15",
+      "meeting": "Newcastle",
+      "race": "Free Bets On attheraces.com Open NH Flat Race (GBB Race)",
+      "horse": "Timberwacker",
+      "stars": 4,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 81.11,
+      "score2": 31.65,
+      "trainer": "N G Richards",
+      "jockey": "Danny McMenamin"
+    },
+    {
+      "time": "18:30",
+      "meeting": "Chelmsford City",
+      "race": "ARC 1M Bonus Restricted Novice Stakes (GBB/GBBPlus Race)",
+      "horse": "Queens Bandit",
+      "stars": 5,
+      "odds": "11/8",
+      "dec": 2.375,
+      "res": null,
+      "pos": 0,
+      "score1": 78.63,
+      "score2": 37.0,
+      "trainer": "Charlie Clover",
+      "jockey": "Billy Loughnane"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:15",
+          "meeting": "Newcastle",
+          "horse": "Timberwacker",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "N G Richards",
+          "jockey": "Danny McMenamin"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:30",
+          "meeting": "Chelmsford City",
+          "horse": "Queens Bandit",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "Charlie Clover",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 2.38,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:15",
+          "meeting": "Newcastle",
+          "horse": "Timberwacker",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "N G Richards",
+          "jockey": "Danny McMenamin"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Chelmsford City",
+          "horse": "Queens Bandit",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "Charlie Clover",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 9.5,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "lines": 3,
+    "won": 0,
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 54.72,
+    "end": 54.72,
+    "next_stake": 0.55,
+    "season_start": 10.0,
+    "season_end": 54.72
+  },
+  "by_size": {}
+}
