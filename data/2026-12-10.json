@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T05:45:02+00:00",
+  "generated": "2026-12-10T13:01:38+00:00",
   "picks": [
     {
       "time": "15:15",
@@ -10,7 +10,7 @@
       "stars": 4,
       "odds": "3/1",
       "dec": 4.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 81.11,
       "score2": 31.65,
@@ -42,16 +42,16 @@
           "meeting": "Newcastle",
           "horse": "Timberwacker",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
-      "stake": 0.18,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 54.72
     },
     {
       "size": 1,
@@ -80,7 +80,7 @@
           "meeting": "Newcastle",
           "horse": "Timberwacker",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -106,8 +106,8 @@
     "lines": 3,
     "won": 0,
     "lost": 0,
-    "pending": 3,
-    "nr": 0
+    "pending": 2,
+    "nr": 1
   },
   "staked": 0,
   "returned": 0,
