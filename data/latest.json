@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T13:01:38+00:00",
+  "generated": "2026-12-10T15:31:37+00:00",
   "picks": [
     {
       "time": "15:15",
@@ -10,8 +10,8 @@
       "stars": 4,
       "odds": "3/1",
       "dec": 4.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 81.11,
       "score2": 31.65,
       "trainer": "N G Richards",
@@ -42,16 +42,16 @@
           "meeting": "Newcastle",
           "horse": "Timberwacker",
           "odds": "3/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         }
       ],
       "dec": 4.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 54.72
+      "res": "LOSE",
+      "stake": 0.18,
+      "pay": 0.0,
+      "bank": 54.54
     },
     {
       "size": 1,
@@ -80,7 +80,7 @@
           "meeting": "Newcastle",
           "horse": "Timberwacker",
           "odds": "3/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "N G Richards",
           "jockey": "Danny McMenamin"
         },
@@ -105,19 +105,27 @@
     "picks": 2,
     "lines": 3,
     "won": 0,
-    "lost": 0,
+    "lost": 1,
     "pending": 2,
-    "nr": 1
+    "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.18,
+  "returned": 0.0,
+  "profit": -0.18,
   "bank": {
     "start": 54.72,
-    "end": 54.72,
+    "end": 54.54,
     "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 54.72
+    "season_end": 54.54
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.18,
+      "returned": 0.0
+    }
+  }
 }
