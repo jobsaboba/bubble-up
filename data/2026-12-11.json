@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T05:45:01+00:00",
+  "picks": [
+    {
+      "time": "11:50",
+      "meeting": "Bangor-on-Dee",
+      "race": "Alfa Aggregates Products Golden Spurs Novices' Hurdle (GBB Race) (Div 1)",
+      "horse": "Turbocharged",
+      "stars": 4,
+      "odds": "4/5",
+      "dec": 1.8,
+      "res": null,
+      "pos": 0,
+      "score1": 102.0,
+      "score2": 50.31,
+      "trainer": "D Skelton",
+      "jockey": "Tristan Durrell"
+    },
+    {
+      "time": "17:00",
+      "meeting": "Southwell",
+      "race": "Midnite A Next Generation Betting App Handicap",
+      "horse": "Starsong",
+      "stars": 4,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 208.0,
+      "score2": 101.75,
+      "trainer": "M Appleby",
+      "jockey": "Alistair Rawlinson"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "11:50",
+          "meeting": "Bangor-on-Dee",
+          "horse": "Turbocharged",
+          "odds": "4/5",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Tristan Durrell"
+        }
+      ],
+      "dec": 1.8,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:00",
+          "meeting": "Southwell",
+          "horse": "Starsong",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:50",
+          "meeting": "Bangor-on-Dee",
+          "horse": "Turbocharged",
+          "odds": "4/5",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Tristan Durrell"
+        },
+        {
+          "time": "17:00",
+          "meeting": "Southwell",
+          "horse": "Starsong",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
+        }
+      ],
+      "dec": 7.2,
+      "res": "PENDING",
+      "stake": 0.18,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "lines": 3,
+    "won": 0,
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 54.18,
+    "end": 54.18,
+    "next_stake": 0.54,
+    "season_start": 10.0,
+    "season_end": 54.18
+  },
+  "by_size": {}
+}
