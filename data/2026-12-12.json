@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T13:01:20+00:00",
+  "generated": "2026-12-12T15:31:21+00:00",
   "picks": [
     {
       "time": "12:30",
@@ -25,7 +25,7 @@
       "stars": 5,
       "odds": "5/4",
       "dec": 2.25,
-      "res": "NR",
+      "res": "LOSE",
       "pos": 0,
       "score1": 169.46,
       "score2": 50.0,
@@ -76,16 +76,16 @@
           "meeting": "Fairyhouse",
           "horse": "Fleur Dino",
           "odds": "5/4",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 2.25,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 53.56
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 53.48
     },
     {
       "size": 1,
@@ -104,7 +104,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 53.56
+      "bank": 53.4
     },
     {
       "size": 2,
@@ -123,16 +123,16 @@
           "meeting": "Fairyhouse",
           "horse": "Fleur Dino",
           "odds": "5/4",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 6.47,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 53.56
+      "res": "LOSE",
+      "stake": 0.08,
+      "pay": 0.0,
+      "bank": 53.4
     },
     {
       "size": 2,
@@ -160,7 +160,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 53.56
+      "bank": 53.4
     },
     {
       "size": 2,
@@ -170,7 +170,7 @@
           "meeting": "Fairyhouse",
           "horse": "Fleur Dino",
           "odds": "5/4",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -188,7 +188,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 53.56
+      "bank": 53.4
     },
     {
       "size": 3,
@@ -207,7 +207,7 @@
           "meeting": "Fairyhouse",
           "horse": "Fleur Dino",
           "odds": "5/4",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -225,29 +225,36 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 53.56
+      "bank": 53.4
     }
   ],
   "score": {
     "picks": 3,
     "lines": 7,
     "won": 0,
-    "lost": 1,
+    "lost": 3,
     "pending": 0,
-    "nr": 6
+    "nr": 4
   },
-  "staked": 0.08,
+  "staked": 0.24,
   "returned": 0.0,
-  "profit": -0.08,
+  "profit": -0.24,
   "bank": {
     "start": 53.64,
-    "end": 53.56,
-    "next_stake": 0.54,
+    "end": 53.4,
+    "next_stake": 0.53,
     "season_start": 10.0,
-    "season_end": 53.56
+    "season_end": 53.4
   },
   "by_size": {
     "1": {
+      "n": 2,
+      "won": 0,
+      "lines": 2,
+      "staked": 0.16,
+      "returned": 0.0
+    },
+    "2": {
       "n": 1,
       "won": 0,
       "lines": 1,
