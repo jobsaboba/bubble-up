@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "12:30",
+      "meeting": "Fairyhouse",
+      "race": "Sign Up To GavinLynchRacing.com 3-Y-O Maiden Hurdle",
+      "horse": "No Tears",
+      "stars": 5,
+      "odds": "15/8",
+      "dec": 2.875,
+      "res": null,
+      "pos": 0,
+      "score1": 187.0,
+      "score2": 52.88,
+      "trainer": "W P Mullins",
+      "jockey": "Paul Townend"
+    },
+    {
+      "time": "15:22",
+      "meeting": "Fairyhouse",
+      "race": "Irish Stallion Farms EBF 4-Y-O Fillies Flat Race",
+      "horse": "Fleur Dino",
+      "stars": 5,
+      "odds": "5/4",
+      "dec": 2.25,
+      "res": null,
+      "pos": 0,
+      "score1": 169.46,
+      "score2": 50.0,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
+    },
+    {
+      "time": "18:45",
+      "meeting": "Newcastle",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "horse": "Juan Les Pins",
+      "stars": 5,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 265.38,
+      "score2": 114.43,
+      "trainer": "M Appleby",
+      "jockey": "Jason Hart"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "No Tears",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 2.88,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:22",
+          "meeting": "Fairyhouse",
+          "horse": "Fleur Dino",
+          "odds": "5/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 2.25,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:45",
+          "meeting": "Newcastle",
+          "horse": "Juan Les Pins",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "No Tears",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:22",
+          "meeting": "Fairyhouse",
+          "horse": "Fleur Dino",
+          "odds": "5/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 6.47,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "No Tears",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Newcastle",
+          "horse": "Juan Les Pins",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 11.5,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:22",
+          "meeting": "Fairyhouse",
+          "horse": "Fleur Dino",
+          "odds": "5/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Newcastle",
+          "horse": "Juan Les Pins",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 9.0,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Fairyhouse",
+          "horse": "No Tears",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:22",
+          "meeting": "Fairyhouse",
+          "horse": "Fleur Dino",
+          "odds": "5/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "18:45",
+          "meeting": "Newcastle",
+          "horse": "Juan Les Pins",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "M Appleby",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "dec": 25.88,
+      "res": "PENDING",
+      "stake": 0.08,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "lines": 7,
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 53.64,
+    "end": 53.64,
+    "next_stake": 0.54,
+    "season_start": 10.0,
+    "season_end": 53.64
+  },
+  "by_size": {}
+}
