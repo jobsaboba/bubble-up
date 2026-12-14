@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-14T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "12:30",
+      "meeting": "Plumpton",
+      "race": "Weatherbys Racing Bank Novices' Hurdle (GBB Race)",
+      "horse": "Quaviste",
+      "stars": 5,
+      "odds": "10/11",
+      "dec": 1.9090909090909092,
+      "res": null,
+      "pos": 0,
+      "score1": 150.4,
+      "score2": 63.38,
+      "trainer": "D Skelton",
+      "jockey": "Harry Skelton"
+    },
+    {
+      "time": "12:50",
+      "meeting": "Naas",
+      "race": "Irish Stallion Farms EBF Academy Hurdle",
+      "horse": "Glenageary",
+      "stars": 4,
+      "odds": "15/8",
+      "dec": 2.875,
+      "res": null,
+      "pos": 0,
+      "score1": 125.27,
+      "score2": 48.26,
+      "trainer": "W P Mullins",
+      "jockey": "Danny Mullins"
+    },
+    {
+      "time": "13:20",
+      "meeting": "Naas",
+      "race": "BAR 1 Betting Bet 10 Get 50 Maiden Hurdle",
+      "horse": "Mes Chers Freres",
+      "stars": 4,
+      "odds": "11/8",
+      "dec": 2.375,
+      "res": null,
+      "pos": 0,
+      "score1": 208.48,
+      "score2": 31.81,
+      "trainer": "W P Mullins",
+      "jockey": "Paul Townend"
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "race": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "horse": "Aberama Gold",
+      "stars": 5,
+      "odds": "4/1",
+      "dec": 5.0,
+      "res": null,
+      "pos": 0,
+      "score1": 297.11,
+      "score2": 103.0,
+      "trainer": "D O'Meara",
+      "jockey": "Mark Winn"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 1.91,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        }
+      ],
+      "dec": 2.88,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 2.38,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 5.0,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        }
+      ],
+      "dec": 5.49,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 4.53,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 9.55,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 6.83,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 14.38,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 11.88,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 13.04,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 27.44,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 22.67,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 34.14,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:30",
+          "meeting": "Plumpton",
+          "horse": "Quaviste",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "12:50",
+          "meeting": "Naas",
+          "horse": "Glenageary",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Danny Mullins"
+        },
+        {
+          "time": "13:20",
+          "meeting": "Naas",
+          "horse": "Mes Chers Freres",
+          "odds": "11/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "horse": "Aberama Gold",
+          "odds": "4/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        }
+      ],
+      "dec": 65.18,
+      "res": "PENDING",
+      "stake": 0.04,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 4,
+    "lines": 15,
+    "won": 0,
+    "lost": 0,
+    "pending": 15,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 53.08,
+    "end": 53.08,
+    "next_stake": 0.53,
+    "season_start": 10.0,
+    "season_end": 53.08
+  },
+  "by_size": {}
+}
