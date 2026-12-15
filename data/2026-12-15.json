@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T05:45:02+00:00",
+  "generated": "2026-12-15T18:30:38+00:00",
   "picks": [
     {
       "time": "18:00",
@@ -10,8 +10,8 @@
       "stars": 3,
       "odds": "3/1",
       "dec": 4.0,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 241.26,
       "score2": 99.64,
       "trainer": "C Wallis",
@@ -27,35 +27,43 @@
           "meeting": "Wolverhampton",
           "horse": "Abduction",
           "odds": "3/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "C Wallis",
           "jockey": "Jason Watson"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.53,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 52.27
     }
   ],
   "score": {
     "picks": 1,
     "lines": 1,
     "won": 0,
-    "lost": 0,
-    "pending": 1,
+    "lost": 1,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.53,
+  "returned": 0.0,
+  "profit": -0.53,
   "bank": {
     "start": 52.8,
-    "end": 52.8,
-    "next_stake": 0.53,
+    "end": 52.27,
+    "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 52.8
+    "season_end": 52.27
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.53,
+      "returned": 0.0
+    }
+  }
 }
