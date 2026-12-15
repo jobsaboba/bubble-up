@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "race": "AW Trials Day - Lingfield 2nd January Handicap",
+      "horse": "Abduction",
+      "stars": 3,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 241.26,
+      "score2": 99.64,
+      "trainer": "C Wallis",
+      "jockey": "Jason Watson"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:00",
+          "meeting": "Wolverhampton",
+          "horse": "Abduction",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "C Wallis",
+          "jockey": "Jason Watson"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.53,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 1,
+    "lines": 1,
+    "won": 0,
+    "lost": 0,
+    "pending": 1,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 52.8,
+    "end": 52.8,
+    "next_stake": 0.53,
+    "season_start": 10.0,
+    "season_end": 52.8
+  },
+  "by_size": {}
+}
