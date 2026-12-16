@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T13:01:20+00:00",
+  "generated": "2026-12-16T20:02:04+00:00",
   "picks": [
     {
       "time": "17:30",
@@ -25,8 +25,8 @@
       "stars": 5,
       "odds": "3/1",
       "dec": 4.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 60.0,
       "score2": 26.71,
       "trainer": "D P Coakley",
@@ -61,16 +61,16 @@
           "meeting": "Dundalk",
           "horse": "Theorist",
           "odds": "3/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "D P Coakley",
           "jockey": "Ross Coakley"
         }
       ],
       "dec": 4.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 52.27
+      "res": "LOSE",
+      "stake": 0.17,
+      "pay": 0.0,
+      "bank": 52.1
     },
     {
       "size": 2,
@@ -89,7 +89,7 @@
           "meeting": "Dundalk",
           "horse": "Theorist",
           "odds": "3/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "D P Coakley",
           "jockey": "Ross Coakley"
         }
@@ -98,26 +98,34 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 52.27
+      "bank": 52.1
     }
   ],
   "score": {
     "picks": 2,
     "lines": 3,
     "won": 0,
-    "lost": 0,
+    "lost": 1,
     "pending": 0,
-    "nr": 3
+    "nr": 2
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.17,
+  "returned": 0.0,
+  "profit": -0.17,
   "bank": {
     "start": 52.27,
-    "end": 52.27,
+    "end": 52.1,
     "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 52.27
+    "season_end": 52.1
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.17,
+      "returned": 0.0
+    }
+  }
 }
