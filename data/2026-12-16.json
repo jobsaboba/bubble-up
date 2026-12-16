@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "17:30",
+      "meeting": "Dundalk",
+      "race": "BAR 1 Betting Best Odds Overnight Handicap",
+      "horse": "Big Gossey",
+      "stars": 4,
+      "odds": "5/2",
+      "dec": 3.5,
+      "res": null,
+      "pos": 0,
+      "score1": 267,
+      "score2": 98.0,
+      "trainer": "C O'Brien",
+      "jockey": "Billy Lee"
+    },
+    {
+      "time": "19:30",
+      "meeting": "Dundalk",
+      "race": "Floodlit Fridays At Dundalk Stadium Maiden",
+      "horse": "Theorist",
+      "stars": 5,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 60.0,
+      "score2": 26.71,
+      "trainer": "D P Coakley",
+      "jockey": "Ross Coakley"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:30",
+          "meeting": "Dundalk",
+          "horse": "Big Gossey",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "C O'Brien",
+          "jockey": "Billy Lee"
+        }
+      ],
+      "dec": 3.5,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "19:30",
+          "meeting": "Dundalk",
+          "horse": "Theorist",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "D P Coakley",
+          "jockey": "Ross Coakley"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "17:30",
+          "meeting": "Dundalk",
+          "horse": "Big Gossey",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "C O'Brien",
+          "jockey": "Billy Lee"
+        },
+        {
+          "time": "19:30",
+          "meeting": "Dundalk",
+          "horse": "Theorist",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "D P Coakley",
+          "jockey": "Ross Coakley"
+        }
+      ],
+      "dec": 14.0,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "lines": 3,
+    "won": 0,
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 52.27,
+    "end": 52.27,
+    "next_stake": 0.52,
+    "season_start": 10.0,
+    "season_end": 52.27
+  },
+  "by_size": {}
+}
