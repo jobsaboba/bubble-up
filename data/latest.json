@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T05:45:02+00:00",
+  "generated": "2026-12-16T13:01:20+00:00",
   "picks": [
     {
       "time": "17:30",
@@ -10,7 +10,7 @@
       "stars": 4,
       "odds": "5/2",
       "dec": 3.5,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 267,
       "score2": 98.0,
@@ -25,7 +25,7 @@
       "stars": 5,
       "odds": "3/1",
       "dec": 4.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 60.0,
       "score2": 26.71,
@@ -42,16 +42,16 @@
           "meeting": "Dundalk",
           "horse": "Big Gossey",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "C O'Brien",
           "jockey": "Billy Lee"
         }
       ],
       "dec": 3.5,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 52.27
     },
     {
       "size": 1,
@@ -61,16 +61,16 @@
           "meeting": "Dundalk",
           "horse": "Theorist",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D P Coakley",
           "jockey": "Ross Coakley"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 52.27
     },
     {
       "size": 2,
@@ -80,7 +80,7 @@
           "meeting": "Dundalk",
           "horse": "Big Gossey",
           "odds": "5/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "C O'Brien",
           "jockey": "Billy Lee"
         },
@@ -89,16 +89,16 @@
           "meeting": "Dundalk",
           "horse": "Theorist",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "D P Coakley",
           "jockey": "Ross Coakley"
         }
       ],
       "dec": 14.0,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 52.27
     }
   ],
   "score": {
@@ -106,8 +106,8 @@
     "lines": 3,
     "won": 0,
     "lost": 0,
-    "pending": 3,
-    "nr": 0
+    "pending": 0,
+    "nr": 3
   },
   "staked": 0,
   "returned": 0,
