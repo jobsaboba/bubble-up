@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "12:27",
+      "meeting": "Punchestown",
+      "race": "Matchbook Backing Irish Racing 3-Y-O Maiden Hurdle",
+      "horse": "Rum Tum Tiger",
+      "stars": 5,
+      "odds": "2/1",
+      "dec": 3.0,
+      "res": null,
+      "pos": 0,
+      "score1": 93.26,
+      "score2": 40.66,
+      "trainer": "W P Mullins",
+      "jockey": "Harry Cobden"
+    },
+    {
+      "time": "12:34",
+      "meeting": "Catterick",
+      "race": "Download The Raceday Ready App Now Juvenile Hurdle (GBB Race)",
+      "horse": "Central Command",
+      "stars": 5,
+      "odds": "5/6",
+      "dec": 1.8333333333333335,
+      "res": null,
+      "pos": 0,
+      "score1": 195.11,
+      "score2": 61.05,
+      "trainer": "Jamie Snowden",
+      "jockey": "B S Hughes"
+    },
+    {
+      "time": "12:57",
+      "meeting": "Punchestown",
+      "race": "Support Your On-Course Bookmakers Maiden Hurdle",
+      "horse": "Petit Secret",
+      "stars": 4,
+      "odds": "11/4",
+      "dec": 3.75,
+      "res": null,
+      "pos": 0,
+      "score1": 158.9,
+      "score2": 60.86,
+      "trainer": "W P Mullins",
+      "jockey": "Paul Townend"
+    },
+    {
+      "time": "14:04",
+      "meeting": "Catterick",
+      "race": "racingtv.com Mares' Handicap Hurdle",
+      "horse": "Lone Star",
+      "stars": 3,
+      "odds": "11/10",
+      "dec": 2.1,
+      "res": null,
+      "pos": 0,
+      "score1": 176.29,
+      "score2": 70.0,
+      "trainer": "P A Kirby",
+      "jockey": "Joe Williamson"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        }
+      ],
+      "dec": 3.0,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        }
+      ],
+      "dec": 1.83,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 3.75,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 2.1,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        }
+      ],
+      "dec": 5.5,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 11.25,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 6.3,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 6.88,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 3.85,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 7.88,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 20.62,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 11.55,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 23.62,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 14.44,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:27",
+          "meeting": "Punchestown",
+          "horse": "Rum Tum Tiger",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Harry Cobden"
+        },
+        {
+          "time": "12:34",
+          "meeting": "Catterick",
+          "horse": "Central Command",
+          "odds": "5/6",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "B S Hughes"
+        },
+        {
+          "time": "12:57",
+          "meeting": "Punchestown",
+          "horse": "Petit Secret",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:04",
+          "meeting": "Catterick",
+          "horse": "Lone Star",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "P A Kirby",
+          "jockey": "Joe Williamson"
+        }
+      ],
+      "dec": 43.31,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 4,
+    "lines": 15,
+    "won": 0,
+    "lost": 0,
+    "pending": 15,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 52.1,
+    "end": 52.1,
+    "next_stake": 0.52,
+    "season_start": 10.0,
+    "season_end": 52.1
+  },
+  "by_size": {}
+}
