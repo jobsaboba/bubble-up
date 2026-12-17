@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T13:31:17+00:00",
+  "generated": "2026-12-17T14:31:31+00:00",
   "picks": [
     {
       "time": "12:27",
@@ -55,8 +55,8 @@
       "stars": 3,
       "odds": "11/10",
       "dec": 2.1,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 5,
       "score1": 176.29,
       "score2": 70.0,
       "trainer": "P A Kirby",
@@ -129,16 +129,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 2.1,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.86
     },
     {
       "size": 2,
@@ -213,16 +213,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 6.3,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.83
     },
     {
       "size": 2,
@@ -269,16 +269,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 3.85,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.8
     },
     {
       "size": 2,
@@ -297,16 +297,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 7.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.77
     },
     {
       "size": 3,
@@ -371,16 +371,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 11.55,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.74
     },
     {
       "size": 3,
@@ -408,16 +408,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 23.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.71
     },
     {
       "size": 3,
@@ -445,16 +445,16 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 14.44,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.68
     },
     {
       "size": 4,
@@ -491,52 +491,59 @@
           "meeting": "Catterick",
           "horse": "Lone Star",
           "odds": "11/10",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P A Kirby",
           "jockey": "Joe Williamson"
         }
       ],
       "dec": 43.31,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.03,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.65
     }
   ],
   "score": {
     "picks": 4,
     "lines": 15,
     "won": 0,
-    "lost": 7,
-    "pending": 8,
+    "lost": 15,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0.21,
+  "staked": 0.45,
   "returned": 0.0,
-  "profit": -0.21,
+  "profit": -0.45,
   "bank": {
     "start": 52.1,
-    "end": 51.89,
+    "end": 51.65,
     "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 51.89
+    "season_end": 51.65
   },
   "by_size": {
     "1": {
-      "n": 3,
+      "n": 4,
       "won": 0,
-      "lines": 3,
-      "staked": 0.09,
+      "lines": 4,
+      "staked": 0.12,
       "returned": 0.0
     },
     "2": {
-      "n": 3,
+      "n": 6,
       "won": 0,
-      "lines": 3,
-      "staked": 0.09,
+      "lines": 6,
+      "staked": 0.18,
       "returned": 0.0
     },
     "3": {
+      "n": 4,
+      "won": 0,
+      "lines": 4,
+      "staked": 0.12,
+      "returned": 0.0
+    },
+    "4": {
       "n": 1,
       "won": 0,
       "lines": 1,
