@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T05:45:02+00:00",
+  "generated": "2026-12-18T13:01:14+00:00",
   "picks": [
     {
       "time": "16:20",
@@ -10,7 +10,7 @@
       "stars": 4,
       "odds": "9/2",
       "dec": 5.5,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 79.82,
       "score2": 39.67,
@@ -25,7 +25,7 @@
       "stars": 3,
       "odds": "3/1",
       "dec": 4.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 94.82,
       "score2": 40.0,
@@ -42,16 +42,16 @@
           "meeting": "Dundalk",
           "horse": "Bull Shark",
           "odds": "9/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "Robson Aguiar",
           "jockey": "Donagh O'Connor"
         }
       ],
       "dec": 5.5,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.65
     },
     {
       "size": 1,
@@ -61,16 +61,16 @@
           "meeting": "Dundalk",
           "horse": "Poker",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "Robson Aguiar",
           "jockey": "Donagh O'Connor"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.65
     },
     {
       "size": 2,
@@ -80,7 +80,7 @@
           "meeting": "Dundalk",
           "horse": "Bull Shark",
           "odds": "9/2",
-          "res": "?",
+          "res": "NR",
           "trainer": "Robson Aguiar",
           "jockey": "Donagh O'Connor"
         },
@@ -89,16 +89,16 @@
           "meeting": "Dundalk",
           "horse": "Poker",
           "odds": "3/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "Robson Aguiar",
           "jockey": "Donagh O'Connor"
         }
       ],
       "dec": 22.0,
-      "res": "PENDING",
-      "stake": 0.17,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.65
     }
   ],
   "score": {
@@ -106,8 +106,8 @@
     "lines": 3,
     "won": 0,
     "lost": 0,
-    "pending": 3,
-    "nr": 0
+    "pending": 0,
+    "nr": 3
   },
   "staked": 0,
   "returned": 0,
