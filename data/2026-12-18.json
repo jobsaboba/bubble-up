@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-18T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "16:20",
+      "meeting": "Dundalk",
+      "race": "BAR 1 Betting Merry Christmas Maiden",
+      "horse": "Bull Shark",
+      "stars": 4,
+      "odds": "9/2",
+      "dec": 5.5,
+      "res": null,
+      "pos": 0,
+      "score1": 79.82,
+      "score2": 39.67,
+      "trainer": "Robson Aguiar",
+      "jockey": "Donagh O'Connor"
+    },
+    {
+      "time": "18:20",
+      "meeting": "Dundalk",
+      "race": "EIS - Equine International Shipping Maiden",
+      "horse": "Poker",
+      "stars": 3,
+      "odds": "3/1",
+      "dec": 4.0,
+      "res": null,
+      "pos": 0,
+      "score1": 94.82,
+      "score2": 40.0,
+      "trainer": "Robson Aguiar",
+      "jockey": "Donagh O'Connor"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "16:20",
+          "meeting": "Dundalk",
+          "horse": "Bull Shark",
+          "odds": "9/2",
+          "res": "?",
+          "trainer": "Robson Aguiar",
+          "jockey": "Donagh O'Connor"
+        }
+      ],
+      "dec": 5.5,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "18:20",
+          "meeting": "Dundalk",
+          "horse": "Poker",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "Robson Aguiar",
+          "jockey": "Donagh O'Connor"
+        }
+      ],
+      "dec": 4.0,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "16:20",
+          "meeting": "Dundalk",
+          "horse": "Bull Shark",
+          "odds": "9/2",
+          "res": "?",
+          "trainer": "Robson Aguiar",
+          "jockey": "Donagh O'Connor"
+        },
+        {
+          "time": "18:20",
+          "meeting": "Dundalk",
+          "horse": "Poker",
+          "odds": "3/1",
+          "res": "?",
+          "trainer": "Robson Aguiar",
+          "jockey": "Donagh O'Connor"
+        }
+      ],
+      "dec": 22.0,
+      "res": "PENDING",
+      "stake": 0.17,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "lines": 3,
+    "won": 0,
+    "lost": 0,
+    "pending": 3,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 51.65,
+    "end": 51.65,
+    "next_stake": 0.52,
+    "season_start": 10.0,
+    "season_end": 51.65
+  },
+  "by_size": {}
+}
