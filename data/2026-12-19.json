@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T14:31:17+00:00",
+  "generated": "2026-12-19T15:01:13+00:00",
   "picks": [
     {
       "time": "12:50",
@@ -40,8 +40,8 @@
       "stars": 5,
       "odds": "11/10",
       "dec": 2.1,
-      "res": "NR",
-      "pos": 0,
+      "res": "PLACE",
+      "pos": 2,
       "score1": 177.5,
       "score2": 64.5,
       "trainer": "W P Mullins",
@@ -55,8 +55,8 @@
       "stars": 4,
       "odds": "11/4",
       "dec": 3.75,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 275.43,
       "score2": 107.0,
       "trainer": "M Walford",
@@ -125,16 +125,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 2.1,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.42
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 51.4
     },
     {
       "size": 1,
@@ -144,16 +144,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 3.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.32
     },
     {
       "size": 1,
@@ -219,16 +219,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 54.6,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.42
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 51.38
     },
     {
       "size": 2,
@@ -247,16 +247,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 97.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.3
     },
     {
       "size": 2,
@@ -303,16 +303,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 7.88,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.42
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 51.36
     },
     {
       "size": 2,
@@ -331,16 +331,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 14.06,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.28
     },
     {
       "size": 2,
@@ -378,7 +378,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -387,16 +387,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 7.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.26
     },
     {
       "size": 2,
@@ -406,7 +406,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -434,7 +434,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -480,16 +480,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 204.75,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.42
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 51.34
     },
     {
       "size": 3,
@@ -517,16 +517,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 365.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.24
     },
     {
       "size": 3,
@@ -582,7 +582,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -591,16 +591,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 204.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.22
     },
     {
       "size": 3,
@@ -619,7 +619,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -656,7 +656,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -693,7 +693,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -702,16 +702,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 29.53,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.2
     },
     {
       "size": 3,
@@ -730,7 +730,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -767,7 +767,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -795,7 +795,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -804,7 +804,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -850,7 +850,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -859,16 +859,16 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         }
       ],
       "dec": 767.81,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.02,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.18
     },
     {
       "size": 4,
@@ -896,7 +896,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -942,7 +942,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -979,7 +979,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -988,7 +988,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -1025,7 +1025,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1034,7 +1034,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "NR",
+          "res": "PLACE",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1089,7 +1089,7 @@
           "meeting": "Haydock",
           "horse": "Chasingouttheblues",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "M Walford",
           "jockey": "Jamie Hamilton"
         },
@@ -1114,29 +1114,43 @@
     "picks": 5,
     "lines": 31,
     "won": 0,
-    "lost": 3,
-    "pending": 24,
-    "nr": 4
+    "lost": 15,
+    "pending": 16,
+    "nr": 0
   },
-  "staked": 0.06,
+  "staked": 0.3,
   "returned": 0.0,
-  "profit": -0.06,
+  "profit": -0.3,
   "bank": {
     "start": 51.48,
-    "end": 51.42,
+    "end": 51.18,
     "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 51.42
+    "season_end": 51.18
   },
   "by_size": {
     "1": {
-      "n": 2,
+      "n": 4,
       "won": 0,
-      "lines": 2,
-      "staked": 0.04,
+      "lines": 4,
+      "staked": 0.08,
       "returned": 0.0
     },
     "2": {
+      "n": 6,
+      "won": 0,
+      "lines": 6,
+      "staked": 0.12,
+      "returned": 0.0
+    },
+    "3": {
+      "n": 4,
+      "won": 0,
+      "lines": 4,
+      "staked": 0.08,
+      "returned": 0.0
+    },
+    "4": {
       "n": 1,
       "won": 0,
       "lines": 1,
