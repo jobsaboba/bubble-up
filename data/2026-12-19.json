@@ -1,0 +1,1132 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "12:50",
+      "meeting": "Haydock",
+      "race": "Read Paul Townend's Betway Blog Handicap Hurdle",
+      "horse": "Saligo Bay",
+      "stars": 2,
+      "odds": "25/1",
+      "dec": 26.0,
+      "res": null,
+      "pos": 0,
+      "score1": 290.27,
+      "score2": 136.18,
+      "trainer": "S England",
+      "jockey": "Jonathan England"
+    },
+    {
+      "time": "14:09",
+      "meeting": "Wolverhampton",
+      "race": "AWC Season 14 Has Begun EBF Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+      "horse": "Enchanted Lily",
+      "stars": 5,
+      "odds": "11/4",
+      "dec": 3.75,
+      "res": null,
+      "pos": 0,
+      "score1": 115.31,
+      "score2": 47.0,
+      "trainer": "C Appleby",
+      "jockey": "Billy Loughnane"
+    },
+    {
+      "time": "14:27",
+      "meeting": "Thurles",
+      "race": "William Hill Challenge Series Maiden Hurdle (Div 2)",
+      "horse": "Pelican Hill",
+      "stars": 5,
+      "odds": "11/10",
+      "dec": 2.1,
+      "res": null,
+      "pos": 0,
+      "score1": 177.5,
+      "score2": 64.5,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
+    },
+    {
+      "time": "14:38",
+      "meeting": "Haydock",
+      "race": "Betway Tommy Whittle Handicap Chase (GBB Race)",
+      "horse": "Chasingouttheblues",
+      "stars": 4,
+      "odds": "11/4",
+      "dec": 3.75,
+      "res": null,
+      "pos": 0,
+      "score1": 275.43,
+      "score2": 107.0,
+      "trainer": "M Walford",
+      "jockey": "Jamie Hamilton"
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "race": "All-Weather Championship Season 14 Has Begun Handicap",
+      "horse": "Chapman's Peak",
+      "stars": 5,
+      "odds": "7/2",
+      "dec": 4.5,
+      "res": null,
+      "pos": 0,
+      "score1": 116.33,
+      "score2": 49.0,
+      "trainer": "E A L Dunlop",
+      "jockey": "Rowan Scott"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        }
+      ],
+      "dec": 26.0,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 3.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 2.1,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 3.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 4.5,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 97.5,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 54.6,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 97.5,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 117.0,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 7.88,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 14.06,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 16.88,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 7.88,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 9.45,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 16.88,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 204.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 365.62,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 438.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 204.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 245.7,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 438.75,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 29.53,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 35.44,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 63.28,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 35.44,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        }
+      ],
+      "dec": 767.81,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 921.38,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 1645.31,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 921.38,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 132.89,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:50",
+          "meeting": "Haydock",
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "res": "?",
+          "trainer": "S England",
+          "jockey": "Jonathan England"
+        },
+        {
+          "time": "14:09",
+          "meeting": "Wolverhampton",
+          "horse": "Enchanted Lily",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "C Appleby",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "14:27",
+          "meeting": "Thurles",
+          "horse": "Pelican Hill",
+          "odds": "11/10",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        },
+        {
+          "time": "14:38",
+          "meeting": "Haydock",
+          "horse": "Chasingouttheblues",
+          "odds": "11/4",
+          "res": "?",
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
+        },
+        {
+          "time": "17:45",
+          "meeting": "Newcastle",
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        }
+      ],
+      "dec": 3455.16,
+      "res": "PENDING",
+      "stake": 0.02,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 5,
+    "lines": 31,
+    "won": 0,
+    "lost": 0,
+    "pending": 31,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 51.48,
+    "end": 51.48,
+    "next_stake": 0.51,
+    "season_start": 10.0,
+    "season_end": 51.48
+  },
+  "by_size": {}
+}
