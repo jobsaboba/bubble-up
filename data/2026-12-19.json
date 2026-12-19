@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T13:01:14+00:00",
+  "generated": "2026-12-19T13:31:17+00:00",
   "picks": [
     {
       "time": "12:50",
@@ -10,8 +10,8 @@
       "stars": 2,
       "odds": "25/1",
       "dec": 26.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 7,
       "score1": 290.27,
       "score2": 136.18,
       "trainer": "S England",
@@ -87,16 +87,16 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         }
       ],
       "dec": 26.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.48
+      "res": "LOSE",
+      "stake": 0.02,
+      "pay": 0.0,
+      "bank": 51.46
     },
     {
       "size": 1,
@@ -134,7 +134,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 51.48
+      "bank": 51.46
     },
     {
       "size": 1,
@@ -182,7 +182,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -210,7 +210,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -228,7 +228,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 51.48
+      "bank": 51.46
     },
     {
       "size": 2,
@@ -238,7 +238,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -266,7 +266,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -462,7 +462,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -499,7 +499,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -536,7 +536,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -573,7 +573,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -610,7 +610,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -647,7 +647,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -832,7 +832,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -878,7 +878,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -924,7 +924,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -970,7 +970,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -1062,7 +1062,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -1114,19 +1114,27 @@
     "picks": 5,
     "lines": 31,
     "won": 0,
-    "lost": 0,
+    "lost": 1,
     "pending": 28,
-    "nr": 3
+    "nr": 2
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.02,
+  "returned": 0.0,
+  "profit": -0.02,
   "bank": {
     "start": 51.48,
-    "end": 51.48,
+    "end": 51.46,
     "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 51.48
+    "season_end": 51.46
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.02,
+      "returned": 0.0
+    }
+  }
 }
