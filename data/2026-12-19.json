@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T05:45:02+00:00",
+  "generated": "2026-12-19T13:01:14+00:00",
   "picks": [
     {
       "time": "12:50",
@@ -10,7 +10,7 @@
       "stars": 2,
       "odds": "25/1",
       "dec": 26.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 290.27,
       "score2": 136.18,
@@ -40,7 +40,7 @@
       "stars": 5,
       "odds": "11/10",
       "dec": 2.1,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 177.5,
       "score2": 64.5,
@@ -87,16 +87,16 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         }
       ],
       "dec": 26.0,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.48
     },
     {
       "size": 1,
@@ -125,16 +125,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 2.1,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.48
     },
     {
       "size": 1,
@@ -182,7 +182,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -210,7 +210,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -219,16 +219,16 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 54.6,
-      "res": "PENDING",
-      "stake": 0.02,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 51.48
     },
     {
       "size": 2,
@@ -238,7 +238,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -266,7 +266,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -303,7 +303,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -378,7 +378,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -406,7 +406,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -462,7 +462,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -480,7 +480,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
@@ -499,7 +499,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -536,7 +536,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -573,7 +573,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -582,7 +582,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -610,7 +610,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -619,7 +619,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -647,7 +647,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -693,7 +693,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -730,7 +730,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -795,7 +795,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -832,7 +832,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -850,7 +850,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -878,7 +878,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -896,7 +896,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -924,7 +924,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -970,7 +970,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -979,7 +979,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1025,7 +1025,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1062,7 +1062,7 @@
           "meeting": "Haydock",
           "horse": "Saligo Bay",
           "odds": "25/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "S England",
           "jockey": "Jonathan England"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Thurles",
           "horse": "Pelican Hill",
           "odds": "11/10",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1115,8 +1115,8 @@
     "lines": 31,
     "won": 0,
     "lost": 0,
-    "pending": 31,
-    "nr": 0
+    "pending": 28,
+    "nr": 3
   },
   "staked": 0,
   "returned": 0,
