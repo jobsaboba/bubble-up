@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T05:45:02+00:00",
+  "generated": "2026-12-22T15:00:46+00:00",
   "picks": [
     {
       "time": "14:45",
@@ -10,8 +10,8 @@
       "stars": 5,
       "odds": "6/4",
       "dec": 2.5,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 172.0,
       "score2": 82.67,
       "trainer": "N G Richards",
@@ -27,35 +27,43 @@
           "meeting": "Sedgefield",
           "horse": "Luckie Devil",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "N G Richards",
           "jockey": "Ella McGarry"
         }
       ],
       "dec": 2.5,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.51,
-      "pay": null,
-      "bank": null
+      "pay": 1.27,
+      "bank": 51.71
     }
   ],
   "score": {
     "picks": 1,
     "lines": 1,
-    "won": 0,
+    "won": 1,
     "lost": 0,
-    "pending": 1,
+    "pending": 0,
     "nr": 0
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.51,
+  "returned": 1.27,
+  "profit": 0.76,
   "bank": {
     "start": 50.95,
-    "end": 50.95,
-    "next_stake": 0.51,
+    "end": 51.71,
+    "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 50.95
+    "season_end": 51.71
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 1,
+      "lines": 1,
+      "staked": 0.51,
+      "returned": 1.27
+    }
+  }
 }
