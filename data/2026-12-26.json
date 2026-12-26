@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T15:31:54+00:00",
+  "generated": "2026-12-26T16:01:51+00:00",
   "picks": [
     {
       "time": "11:52",
@@ -85,8 +85,8 @@
       "stars": 5,
       "odds": "6/4",
       "dec": 2.5,
-      "res": null,
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 98.83,
       "score2": 35.0,
       "trainer": "W P Mullins",
@@ -100,7 +100,7 @@
       "stars": 4,
       "odds": "10/11",
       "dec": 1.9090909090909092,
-      "res": null,
+      "res": "LOSE",
       "pos": 0,
       "score1": 105.5,
       "score2": 25.0,
@@ -227,16 +227,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 2.5,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.03,
+      "bank": 51.5
     },
     {
       "size": 1,
@@ -246,16 +246,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 1.91,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.38
     },
     {
       "size": 1,
@@ -405,16 +405,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 5.5,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.06,
+      "bank": 51.55
     },
     {
       "size": 2,
@@ -433,16 +433,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 4.2,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.37
     },
     {
       "size": 2,
@@ -573,16 +573,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 6.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.54
     },
     {
       "size": 2,
@@ -601,16 +601,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 5.25,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.36
     },
     {
       "size": 2,
@@ -713,16 +713,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 5.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.53
     },
     {
       "size": 2,
@@ -741,16 +741,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 4.3,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.35
     },
     {
       "size": 2,
@@ -825,16 +825,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 4.5,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.04,
+      "bank": 51.56
     },
     {
       "size": 2,
@@ -853,16 +853,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 3.44,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.34
     },
     {
       "size": 2,
@@ -909,16 +909,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 9.38,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.55
     },
     {
       "size": 2,
@@ -937,16 +937,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 7.16,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.33
     },
     {
       "size": 2,
@@ -984,7 +984,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -993,16 +993,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 4.77,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.32
     },
     {
       "size": 2,
@@ -1012,7 +1012,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1040,7 +1040,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -1197,16 +1197,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 15.13,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.54
     },
     {
       "size": 3,
@@ -1234,16 +1234,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 11.55,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.31
     },
     {
       "size": 3,
@@ -1382,16 +1382,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 12.38,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.53
     },
     {
       "size": 3,
@@ -1419,16 +1419,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 9.45,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.3
     },
     {
       "size": 3,
@@ -1530,16 +1530,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 9.9,
-      "res": "PENDING",
+      "res": "WIN",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.1,
+      "bank": 51.62
     },
     {
       "size": 3,
@@ -1567,16 +1567,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 7.56,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.29
     },
     {
       "size": 3,
@@ -1641,16 +1641,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 20.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.61
     },
     {
       "size": 3,
@@ -1678,16 +1678,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 15.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.28
     },
     {
       "size": 3,
@@ -1743,7 +1743,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1752,16 +1752,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 10.5,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.27
     },
     {
       "size": 3,
@@ -1780,7 +1780,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -1817,7 +1817,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -1937,16 +1937,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 15.47,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.6
     },
     {
       "size": 3,
@@ -1974,16 +1974,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 11.81,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.26
     },
     {
       "size": 3,
@@ -2085,16 +2085,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 12.38,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.59
     },
     {
       "size": 3,
@@ -2122,16 +2122,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 9.45,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.25
     },
     {
       "size": 3,
@@ -2196,16 +2196,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 25.78,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.58
     },
     {
       "size": 3,
@@ -2233,16 +2233,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 19.69,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.24
     },
     {
       "size": 3,
@@ -2298,7 +2298,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2307,16 +2307,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 13.12,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.23
     },
     {
       "size": 3,
@@ -2335,7 +2335,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2372,7 +2372,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -2455,16 +2455,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 10.12,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.57
     },
     {
       "size": 3,
@@ -2492,16 +2492,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 7.73,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.22
     },
     {
       "size": 3,
@@ -2566,16 +2566,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 21.09,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.56
     },
     {
       "size": 3,
@@ -2603,16 +2603,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 16.11,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.21
     },
     {
       "size": 3,
@@ -2668,7 +2668,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2677,16 +2677,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 10.74,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.2
     },
     {
       "size": 3,
@@ -2705,7 +2705,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2742,7 +2742,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -2788,16 +2788,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 16.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.55
     },
     {
       "size": 3,
@@ -2825,16 +2825,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 12.89,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.19
     },
     {
       "size": 3,
@@ -2890,7 +2890,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2899,16 +2899,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 8.59,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.18
     },
     {
       "size": 3,
@@ -2927,7 +2927,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -2964,7 +2964,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -3001,7 +3001,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -3010,16 +3010,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 17.9,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.17
     },
     {
       "size": 3,
@@ -3038,7 +3038,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -3075,7 +3075,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -3103,7 +3103,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -3112,7 +3112,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -3259,16 +3259,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 34.03,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.54
     },
     {
       "size": 4,
@@ -3305,16 +3305,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 25.99,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.16
     },
     {
       "size": 4,
@@ -3443,16 +3443,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 27.23,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.53
     },
     {
       "size": 4,
@@ -3489,16 +3489,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 20.79,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.15
     },
     {
       "size": 4,
@@ -3581,16 +3581,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 56.72,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.52
     },
     {
       "size": 4,
@@ -3627,16 +3627,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 43.31,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.14
     },
     {
       "size": 4,
@@ -3710,7 +3710,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -3719,16 +3719,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 28.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.13
     },
     {
       "size": 4,
@@ -3756,7 +3756,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -3802,7 +3802,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -3903,16 +3903,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 22.27,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.51
     },
     {
       "size": 4,
@@ -3949,16 +3949,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 17.01,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.12
     },
     {
       "size": 4,
@@ -4041,16 +4041,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 46.41,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.5
     },
     {
       "size": 4,
@@ -4087,16 +4087,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 35.44,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.11
     },
     {
       "size": 4,
@@ -4170,7 +4170,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4179,16 +4179,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 23.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.1
     },
     {
       "size": 4,
@@ -4216,7 +4216,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4262,7 +4262,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -4317,16 +4317,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 37.12,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.49
     },
     {
       "size": 4,
@@ -4363,16 +4363,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 28.35,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.09
     },
     {
       "size": 4,
@@ -4446,7 +4446,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4455,16 +4455,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 18.9,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.08
     },
     {
       "size": 4,
@@ -4492,7 +4492,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4538,7 +4538,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -4584,7 +4584,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4593,16 +4593,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 39.38,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.07
     },
     {
       "size": 4,
@@ -4630,7 +4630,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4676,7 +4676,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -4713,7 +4713,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -4722,7 +4722,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -4823,16 +4823,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 27.84,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.48
     },
     {
       "size": 4,
@@ -4869,16 +4869,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 21.26,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.06
     },
     {
       "size": 4,
@@ -4961,16 +4961,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 58.01,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.47
     },
     {
       "size": 4,
@@ -5007,16 +5007,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 44.3,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.05
     },
     {
       "size": 4,
@@ -5090,7 +5090,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5099,16 +5099,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 29.53,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.04
     },
     {
       "size": 4,
@@ -5136,7 +5136,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5182,7 +5182,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -5237,16 +5237,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 46.41,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.46
     },
     {
       "size": 4,
@@ -5283,16 +5283,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 35.44,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.03
     },
     {
       "size": 4,
@@ -5366,7 +5366,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5375,16 +5375,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 23.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.02
     },
     {
       "size": 4,
@@ -5412,7 +5412,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5458,7 +5458,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -5504,7 +5504,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5513,16 +5513,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 49.22,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.01
     },
     {
       "size": 4,
@@ -5550,7 +5550,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5596,7 +5596,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -5633,7 +5633,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5642,7 +5642,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -5697,16 +5697,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 37.97,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.45
     },
     {
       "size": 4,
@@ -5743,16 +5743,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 28.99,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.0
     },
     {
       "size": 4,
@@ -5826,7 +5826,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5835,16 +5835,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 19.33,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.99
     },
     {
       "size": 4,
@@ -5872,7 +5872,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5918,7 +5918,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -5964,7 +5964,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -5973,16 +5973,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 40.27,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.98
     },
     {
       "size": 4,
@@ -6010,7 +6010,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6056,7 +6056,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6093,7 +6093,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6102,7 +6102,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6148,7 +6148,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6157,16 +6157,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 32.22,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.97
     },
     {
       "size": 4,
@@ -6194,7 +6194,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6240,7 +6240,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6277,7 +6277,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6286,7 +6286,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6323,7 +6323,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6332,7 +6332,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6451,16 +6451,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 61.26,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.44
     },
     {
       "size": 5,
@@ -6506,16 +6506,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 46.78,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.96
     },
     {
       "size": 5,
@@ -6616,16 +6616,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 127.62,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.43
     },
     {
       "size": 5,
@@ -6671,16 +6671,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 97.45,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.95
     },
     {
       "size": 5,
@@ -6772,7 +6772,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6781,16 +6781,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 64.97,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.94
     },
     {
       "size": 5,
@@ -6827,7 +6827,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -6882,7 +6882,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -6946,16 +6946,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 102.09,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.42
     },
     {
       "size": 5,
@@ -7001,16 +7001,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 77.96,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.93
     },
     {
       "size": 5,
@@ -7102,7 +7102,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7111,16 +7111,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 51.98,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.92
     },
     {
       "size": 5,
@@ -7157,7 +7157,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7212,7 +7212,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -7267,7 +7267,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7276,16 +7276,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 108.28,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.91
     },
     {
       "size": 5,
@@ -7322,7 +7322,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7377,7 +7377,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -7423,7 +7423,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7432,7 +7432,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -7496,16 +7496,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 83.53,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.41
     },
     {
       "size": 5,
@@ -7551,16 +7551,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 63.79,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.9
     },
     {
       "size": 5,
@@ -7652,7 +7652,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7661,16 +7661,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 42.52,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.89
     },
     {
       "size": 5,
@@ -7707,7 +7707,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7762,7 +7762,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -7817,7 +7817,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7826,16 +7826,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 88.59,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.88
     },
     {
       "size": 5,
@@ -7872,7 +7872,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7927,7 +7927,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -7973,7 +7973,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -7982,7 +7982,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8037,7 +8037,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8046,16 +8046,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 70.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.87
     },
     {
       "size": 5,
@@ -8092,7 +8092,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8147,7 +8147,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8193,7 +8193,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8202,7 +8202,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8248,7 +8248,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8257,7 +8257,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8321,16 +8321,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 104.41,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.4
     },
     {
       "size": 5,
@@ -8376,16 +8376,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 79.73,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.86
     },
     {
       "size": 5,
@@ -8477,7 +8477,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8486,16 +8486,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 53.16,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.85
     },
     {
       "size": 5,
@@ -8532,7 +8532,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8587,7 +8587,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8642,7 +8642,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8651,16 +8651,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 110.74,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.84
     },
     {
       "size": 5,
@@ -8697,7 +8697,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8752,7 +8752,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8798,7 +8798,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8807,7 +8807,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -8862,7 +8862,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8871,16 +8871,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 88.59,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.83
     },
     {
       "size": 5,
@@ -8917,7 +8917,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -8972,7 +8972,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9018,7 +9018,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9027,7 +9027,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9073,7 +9073,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9082,7 +9082,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9137,7 +9137,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9146,16 +9146,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 72.49,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.82
     },
     {
       "size": 5,
@@ -9192,7 +9192,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9247,7 +9247,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9293,7 +9293,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9302,7 +9302,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9348,7 +9348,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9357,7 +9357,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9403,7 +9403,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9412,7 +9412,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9485,16 +9485,16 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         }
       ],
       "dec": 229.71,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.39
     },
     {
       "size": 6,
@@ -9549,16 +9549,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 175.42,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.81
     },
     {
       "size": 6,
@@ -9668,7 +9668,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9677,16 +9677,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 116.94,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.8
     },
     {
       "size": 6,
@@ -9732,7 +9732,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9796,7 +9796,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -9860,7 +9860,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9869,16 +9869,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 243.63,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.79
     },
     {
       "size": 6,
@@ -9924,7 +9924,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -9988,7 +9988,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10043,7 +10043,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10052,7 +10052,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10116,7 +10116,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10125,16 +10125,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 194.91,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.78
     },
     {
       "size": 6,
@@ -10180,7 +10180,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10244,7 +10244,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10299,7 +10299,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10308,7 +10308,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10363,7 +10363,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10372,7 +10372,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10436,7 +10436,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10445,16 +10445,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 159.47,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.77
     },
     {
       "size": 6,
@@ -10500,7 +10500,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10564,7 +10564,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10619,7 +10619,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10628,7 +10628,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10683,7 +10683,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10692,7 +10692,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10747,7 +10747,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10756,7 +10756,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -10820,7 +10820,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10829,16 +10829,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 199.34,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.76
     },
     {
       "size": 6,
@@ -10884,7 +10884,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -10948,7 +10948,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11003,7 +11003,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11012,7 +11012,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11067,7 +11067,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11076,7 +11076,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11131,7 +11131,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11140,7 +11140,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11195,7 +11195,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11204,7 +11204,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11277,7 +11277,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11286,16 +11286,16 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         }
       ],
       "dec": 438.54,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 50.75
     },
     {
       "size": 7,
@@ -11350,7 +11350,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11423,7 +11423,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11487,7 +11487,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11496,7 +11496,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11560,7 +11560,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11569,7 +11569,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11633,7 +11633,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11642,7 +11642,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11706,7 +11706,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11715,7 +11715,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11779,7 +11779,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11788,7 +11788,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11861,7 +11861,7 @@
           "meeting": "Leopardstown",
           "horse": "Cleverfox",
           "odds": "6/4",
-          "res": "?",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Mr P W Mullins"
         },
@@ -11870,7 +11870,7 @@
           "meeting": "Limerick",
           "horse": "Easygoingone",
           "odds": "10/11",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "W P Mullins",
           "jockey": "Miss J Townend"
         },
@@ -11894,51 +11894,65 @@
   "score": {
     "picks": 8,
     "lines": 255,
-    "won": 3,
-    "lost": 28,
-    "pending": 224,
+    "won": 7,
+    "lost": 120,
+    "pending": 128,
     "nr": 0
   },
-  "staked": 0.31,
-  "returned": 0.08,
-  "profit": -0.23,
+  "staked": 1.27,
+  "returned": 0.31,
+  "profit": -0.96,
   "bank": {
     "start": 51.71,
-    "end": 51.48,
+    "end": 50.75,
     "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 51.48
+    "season_end": 50.75
   },
   "by_size": {
     "1": {
-      "n": 5,
-      "won": 2,
-      "lines": 5,
-      "staked": 0.05,
-      "returned": 0.04
+      "n": 7,
+      "won": 3,
+      "lines": 7,
+      "staked": 0.07,
+      "returned": 0.07
     },
     "2": {
-      "n": 10,
-      "won": 1,
-      "lines": 10,
-      "staked": 0.1,
-      "returned": 0.04
+      "n": 21,
+      "won": 3,
+      "lines": 21,
+      "staked": 0.21,
+      "returned": 0.14
     },
     "3": {
-      "n": 10,
-      "won": 0,
-      "lines": 10,
-      "staked": 0.1,
-      "returned": 0.0
+      "n": 35,
+      "won": 1,
+      "lines": 35,
+      "staked": 0.35,
+      "returned": 0.1
     },
     "4": {
-      "n": 5,
+      "n": 35,
       "won": 0,
-      "lines": 5,
-      "staked": 0.05,
+      "lines": 35,
+      "staked": 0.35,
       "returned": 0.0
     },
     "5": {
+      "n": 21,
+      "won": 0,
+      "lines": 21,
+      "staked": 0.21,
+      "returned": 0.0
+    },
+    "6": {
+      "n": 7,
+      "won": 0,
+      "lines": 7,
+      "staked": 0.07,
+      "returned": 0.0
+    },
+    "7": {
       "n": 1,
       "won": 0,
       "lines": 1,
