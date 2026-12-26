@@ -1,59 +1,59 @@
 {
-  "generated": "2026-12-26T13:01:39+00:00",
+  "generated": "2026-12-26T13:31:43+00:00",
   "season": {
     "days": 108,
     "lines": 5002,
-    "won": 180,
-    "lost": 674,
-    "nr": 3908,
+    "won": 182,
+    "lost": 680,
+    "nr": 3900,
     "pending": 240,
-    "staked": 27.15,
-    "returned": 68.81,
-    "profit": 41.66,
-    "roi": 153.4,
+    "staked": 27.23,
+    "returned": 68.87,
+    "profit": 41.64,
+    "roi": 152.9,
     "bank_start": 10.0,
-    "bank_end": 51.66
+    "bank_end": 51.64
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "n": 205,
-      "won": 90,
-      "lines": 205,
-      "staked": 15.1,
-      "returned": 15.29,
+      "n": 206,
+      "won": 91,
+      "lines": 206,
+      "staked": 15.11,
+      "returned": 15.31,
       "roi": 1.3
     },
     {
       "size": "Doubles",
       "key": 2,
-      "n": 205,
-      "won": 43,
-      "lines": 205,
-      "staked": 6.21,
-      "returned": 7.22,
+      "n": 208,
+      "won": 44,
+      "lines": 208,
+      "staked": 6.24,
+      "returned": 7.26,
       "roi": 16.3
     },
     {
       "size": "Trebles",
       "key": 3,
-      "n": 187,
+      "n": 190,
       "won": 25,
-      "lines": 187,
-      "staked": 3.0,
+      "lines": 190,
+      "staked": 3.03,
       "returned": 8.1,
-      "roi": 170.0
+      "roi": 167.3
     },
     {
       "size": "4-folds",
       "key": 4,
-      "n": 139,
+      "n": 140,
       "won": 15,
-      "lines": 139,
-      "staked": 1.63,
+      "lines": 140,
+      "staked": 1.64,
       "returned": 14.76,
-      "roi": 805.5
+      "roi": 800.0
     },
     {
       "size": "5-folds",
@@ -108,7 +108,7 @@
     "2026-09": 0.25,
     "2026-10": 0.86,
     "2026-11": 41.61,
-    "2026-12": -4.16
+    "2026-12": -4.18
   },
   "best_day": {
     "date": "2026-11-09",
@@ -760,10 +760,10 @@
       "bank_end": 51.71
     },
     "2026-12-26": {
-      "staked": 0.07,
-      "returned": 0.02,
+      "staked": 0.15,
+      "returned": 0.08,
       "lines": 255,
-      "bank_end": 51.66
+      "bank_end": 51.64
     }
   }
 }

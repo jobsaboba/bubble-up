@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T13:01:38+00:00",
+  "generated": "2026-12-26T13:31:42+00:00",
   "picks": [
     {
       "time": "11:52",
@@ -55,8 +55,8 @@
       "stars": 5,
       "odds": "4/5",
       "dec": 1.8,
-      "res": "NR",
-      "pos": 0,
+      "res": "WIN",
+      "pos": 1,
       "score1": 94.64,
       "score2": 44.0,
       "trainer": "W P Mullins",
@@ -189,16 +189,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 1.8,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "WIN",
+      "stake": 0.01,
+      "pay": 0.02,
+      "bank": 51.67
     },
     {
       "size": 1,
@@ -349,16 +349,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 3.96,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "WIN",
+      "stake": 0.01,
+      "pay": 0.04,
+      "bank": 51.7
     },
     {
       "size": 2,
@@ -517,16 +517,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 4.95,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 51.69
     },
     {
       "size": 2,
@@ -657,16 +657,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 4.05,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 51.68
     },
     {
       "size": 2,
@@ -788,7 +788,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -816,7 +816,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -844,7 +844,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -872,7 +872,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -1123,16 +1123,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 10.89,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 51.67
     },
     {
       "size": 3,
@@ -1308,15 +1308,15 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 8.91,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
       "bank": 51.66
     },
     {
@@ -1484,7 +1484,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -1521,7 +1521,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -1558,7 +1558,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -1595,7 +1595,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -1863,16 +1863,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 11.14,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 51.65
     },
     {
       "size": 3,
@@ -2039,7 +2039,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2076,7 +2076,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2113,7 +2113,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2150,7 +2150,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2409,7 +2409,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2446,7 +2446,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2483,7 +2483,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2520,7 +2520,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2770,7 +2770,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2807,7 +2807,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2844,7 +2844,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2881,7 +2881,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2918,7 +2918,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -2955,7 +2955,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3167,16 +3167,16 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         }
       ],
       "dec": 24.5,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 51.66
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 51.64
     },
     {
       "size": 4,
@@ -3388,7 +3388,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3434,7 +3434,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3480,7 +3480,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3526,7 +3526,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3848,7 +3848,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3894,7 +3894,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3940,7 +3940,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -3986,7 +3986,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4299,7 +4299,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4345,7 +4345,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4391,7 +4391,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4437,7 +4437,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4483,7 +4483,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4529,7 +4529,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4768,7 +4768,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4814,7 +4814,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4860,7 +4860,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -4906,7 +4906,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5219,7 +5219,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5265,7 +5265,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5311,7 +5311,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5357,7 +5357,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5403,7 +5403,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5449,7 +5449,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5679,7 +5679,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5725,7 +5725,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5771,7 +5771,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5817,7 +5817,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5863,7 +5863,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -5909,7 +5909,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6130,7 +6130,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6176,7 +6176,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6222,7 +6222,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6268,7 +6268,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6387,7 +6387,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6442,7 +6442,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6497,7 +6497,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6552,7 +6552,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6928,7 +6928,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -6983,7 +6983,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7038,7 +7038,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7093,7 +7093,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7148,7 +7148,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7203,7 +7203,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7478,7 +7478,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7533,7 +7533,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7588,7 +7588,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7643,7 +7643,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7698,7 +7698,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -7753,7 +7753,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8019,7 +8019,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8074,7 +8074,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8129,7 +8129,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8184,7 +8184,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8303,7 +8303,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8358,7 +8358,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8413,7 +8413,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8468,7 +8468,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8523,7 +8523,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8578,7 +8578,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8844,7 +8844,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8899,7 +8899,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -8954,7 +8954,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9009,7 +9009,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9119,7 +9119,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9174,7 +9174,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9229,7 +9229,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9284,7 +9284,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9385,7 +9385,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9467,7 +9467,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9531,7 +9531,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9595,7 +9595,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9659,7 +9659,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9723,7 +9723,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -9787,7 +9787,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10098,7 +10098,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10162,7 +10162,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10226,7 +10226,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10290,7 +10290,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10418,7 +10418,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10482,7 +10482,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10546,7 +10546,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10610,7 +10610,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10729,7 +10729,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10802,7 +10802,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10866,7 +10866,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10930,7 +10930,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -10994,7 +10994,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11113,7 +11113,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11177,7 +11177,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11259,7 +11259,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11332,7 +11332,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11405,7 +11405,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11478,7 +11478,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11615,7 +11615,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11688,7 +11688,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11761,7 +11761,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11843,7 +11843,7 @@
           "meeting": "Limerick",
           "horse": "M'as Tu Vu Lord",
           "odds": "4/5",
-          "res": "NR",
+          "res": "WIN",
           "trainer": "W P Mullins",
           "jockey": "Simon Torrens"
         },
@@ -11894,37 +11894,44 @@
   "score": {
     "picks": 8,
     "lines": 255,
-    "won": 1,
-    "lost": 6,
+    "won": 3,
+    "lost": 12,
     "pending": 240,
-    "nr": 8
+    "nr": 0
   },
-  "staked": 0.07,
-  "returned": 0.02,
-  "profit": -0.05,
+  "staked": 0.15,
+  "returned": 0.08,
+  "profit": -0.07,
   "bank": {
     "start": 51.71,
-    "end": 51.66,
+    "end": 51.64,
     "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 51.66
+    "season_end": 51.64
   },
   "by_size": {
     "1": {
-      "n": 3,
-      "won": 1,
-      "lines": 3,
-      "staked": 0.03,
-      "returned": 0.02
+      "n": 4,
+      "won": 2,
+      "lines": 4,
+      "staked": 0.04,
+      "returned": 0.04
     },
     "2": {
-      "n": 3,
-      "won": 0,
-      "lines": 3,
-      "staked": 0.03,
-      "returned": 0.0
+      "n": 6,
+      "won": 1,
+      "lines": 6,
+      "staked": 0.06,
+      "returned": 0.04
     },
     "3": {
+      "n": 4,
+      "won": 0,
+      "lines": 4,
+      "staked": 0.04,
+      "returned": 0.0
+    },
+    "4": {
       "n": 1,
       "won": 0,
       "lines": 1,
