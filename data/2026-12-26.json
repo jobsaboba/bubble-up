@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T13:31:42+00:00",
+  "generated": "2026-12-26T15:31:54+00:00",
   "picks": [
     {
       "time": "11:52",
@@ -70,7 +70,7 @@
       "stars": 4,
       "odds": "11/4",
       "dec": 3.75,
-      "res": null,
+      "res": "LOSE",
       "pos": 0,
       "score1": 99.0,
       "score2": 35.15,
@@ -208,16 +208,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 3.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.63
     },
     {
       "size": 1,
@@ -377,16 +377,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 8.25,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.62
     },
     {
       "size": 2,
@@ -545,16 +545,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 10.31,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.61
     },
     {
       "size": 2,
@@ -685,16 +685,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 8.44,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.6
     },
     {
       "size": 2,
@@ -797,16 +797,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 6.75,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.59
     },
     {
       "size": 2,
@@ -900,7 +900,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -928,7 +928,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -956,7 +956,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -1160,16 +1160,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 22.69,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.58
     },
     {
       "size": 3,
@@ -1345,16 +1345,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 18.56,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.57
     },
     {
       "size": 3,
@@ -1493,16 +1493,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 14.85,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.56
     },
     {
       "size": 3,
@@ -1632,7 +1632,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -1669,7 +1669,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -1706,7 +1706,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -1900,16 +1900,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 23.2,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.55
     },
     {
       "size": 3,
@@ -2048,16 +2048,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 18.56,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.54
     },
     {
       "size": 3,
@@ -2187,7 +2187,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2224,7 +2224,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2261,7 +2261,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2418,16 +2418,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 15.19,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.53
     },
     {
       "size": 3,
@@ -2557,7 +2557,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2594,7 +2594,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2631,7 +2631,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2779,7 +2779,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2816,7 +2816,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2853,7 +2853,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -2992,7 +2992,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3029,7 +3029,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3066,7 +3066,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3213,16 +3213,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 51.05,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.52
     },
     {
       "size": 4,
@@ -3397,16 +3397,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 40.84,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.51
     },
     {
       "size": 4,
@@ -3572,7 +3572,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3618,7 +3618,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3664,7 +3664,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -3857,16 +3857,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 33.41,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.5
     },
     {
       "size": 4,
@@ -4032,7 +4032,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4078,7 +4078,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4124,7 +4124,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4308,7 +4308,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4354,7 +4354,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4400,7 +4400,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4575,7 +4575,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4621,7 +4621,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4667,7 +4667,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4777,16 +4777,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 41.77,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.49
     },
     {
       "size": 4,
@@ -4952,7 +4952,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -4998,7 +4998,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5044,7 +5044,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5228,7 +5228,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5274,7 +5274,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5320,7 +5320,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5495,7 +5495,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5541,7 +5541,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5587,7 +5587,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5688,7 +5688,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5734,7 +5734,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5780,7 +5780,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -5955,7 +5955,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6001,7 +6001,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6047,7 +6047,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6139,7 +6139,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6185,7 +6185,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6231,7 +6231,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6314,7 +6314,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6396,16 +6396,16 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         }
       ],
       "dec": 91.88,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 51.48
     },
     {
       "size": 5,
@@ -6607,7 +6607,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6662,7 +6662,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6717,7 +6717,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6937,7 +6937,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -6992,7 +6992,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7047,7 +7047,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7258,7 +7258,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7313,7 +7313,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7368,7 +7368,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7487,7 +7487,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7542,7 +7542,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7597,7 +7597,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7808,7 +7808,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7863,7 +7863,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -7918,7 +7918,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8028,7 +8028,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8083,7 +8083,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8138,7 +8138,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8239,7 +8239,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8312,7 +8312,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8367,7 +8367,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8422,7 +8422,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8633,7 +8633,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8688,7 +8688,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8743,7 +8743,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8853,7 +8853,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8908,7 +8908,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -8963,7 +8963,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9064,7 +9064,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9128,7 +9128,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9183,7 +9183,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9238,7 +9238,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9339,7 +9339,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9394,7 +9394,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9476,7 +9476,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9540,7 +9540,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9604,7 +9604,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9851,7 +9851,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9915,7 +9915,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -9979,7 +9979,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10107,7 +10107,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10171,7 +10171,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10235,7 +10235,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10354,7 +10354,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10427,7 +10427,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10491,7 +10491,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10555,7 +10555,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10674,7 +10674,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10738,7 +10738,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10811,7 +10811,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10875,7 +10875,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -10939,7 +10939,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11058,7 +11058,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11122,7 +11122,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11186,7 +11186,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11268,7 +11268,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11341,7 +11341,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11414,7 +11414,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11551,7 +11551,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11624,7 +11624,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11697,7 +11697,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11770,7 +11770,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11852,7 +11852,7 @@
           "meeting": "Aintree",
           "horse": "Miretix Du Moulin",
           "odds": "11/4",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "R Hobson",
           "jockey": "Charlie Maggs"
         },
@@ -11895,43 +11895,50 @@
     "picks": 8,
     "lines": 255,
     "won": 3,
-    "lost": 12,
-    "pending": 240,
+    "lost": 28,
+    "pending": 224,
     "nr": 0
   },
-  "staked": 0.15,
+  "staked": 0.31,
   "returned": 0.08,
-  "profit": -0.07,
+  "profit": -0.23,
   "bank": {
     "start": 51.71,
-    "end": 51.64,
-    "next_stake": 0.52,
+    "end": 51.48,
+    "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 51.64
+    "season_end": 51.48
   },
   "by_size": {
     "1": {
-      "n": 4,
+      "n": 5,
       "won": 2,
-      "lines": 4,
-      "staked": 0.04,
+      "lines": 5,
+      "staked": 0.05,
       "returned": 0.04
     },
     "2": {
-      "n": 6,
+      "n": 10,
       "won": 1,
-      "lines": 6,
-      "staked": 0.06,
+      "lines": 10,
+      "staked": 0.1,
       "returned": 0.04
     },
     "3": {
-      "n": 4,
+      "n": 10,
       "won": 0,
-      "lines": 4,
-      "staked": 0.04,
+      "lines": 10,
+      "staked": 0.1,
       "returned": 0.0
     },
     "4": {
+      "n": 5,
+      "won": 0,
+      "lines": 5,
+      "staked": 0.05,
+      "returned": 0.0
+    },
+    "5": {
       "n": 1,
       "won": 0,
       "lines": 1,
