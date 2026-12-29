@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "11:40",
+      "meeting": "Limerick",
+      "race": "Ballyduane Stud Maiden Hunters Chase",
+      "horse": "Hunt Away",
+      "stars": 5,
+      "odds": "5/2",
+      "dec": 3.5,
+      "res": null,
+      "pos": 0,
+      "score1": 43,
+      "score2": 20.0,
+      "trainer": "Miss M Harding",
+      "jockey": "Mr A Burke-Ott"
+    },
+    {
+      "time": "12:00",
+      "meeting": "Leopardstown",
+      "race": "Irish Stallion Farms EBF Academy Hurdle",
+      "horse": "Quatre Saison",
+      "stars": 4,
+      "odds": "7/2",
+      "dec": 4.5,
+      "res": null,
+      "pos": 0,
+      "score1": 76.33,
+      "score2": 28.06,
+      "trainer": "G Elliott",
+      "jockey": "Jack Kennedy"
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "horse": "Cosmos Raj",
+      "stars": 3,
+      "odds": "12/1",
+      "dec": 13.0,
+      "res": null,
+      "pos": 0,
+      "score1": 259.0,
+      "score2": 129.2,
+      "trainer": "D O'Meara",
+      "jockey": "Conor Whiteley"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
+        }
+      ],
+      "dec": 3.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        }
+      ],
+      "dec": 4.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 13.0,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
+        },
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        }
+      ],
+      "dec": 15.75,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
+        },
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 45.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        },
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 58.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
+        },
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        },
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 204.75,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "lines": 7,
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 49.07,
+    "end": 49.07,
+    "next_stake": 0.49,
+    "season_start": 10.0,
+    "season_end": 49.07
+  },
+  "by_size": {}
+}

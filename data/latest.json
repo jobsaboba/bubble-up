@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28T13:01:15+00:00",
+  "date": "2026-12-29",
+  "generated": "2026-12-29T05:45:02+00:00",
   "picks": [
     {
       "time": "11:40",
-      "meeting": "Leopardstown",
-      "race": "Savills Maiden Hurdle",
-      "horse": "Our Trigger",
-      "stars": 3,
-      "odds": "2/1",
-      "dec": 3.0,
-      "res": "LOSE",
-      "pos": 6,
-      "score1": 124.98,
-      "score2": 54.5,
-      "trainer": "W P Mullins",
-      "jockey": "Paul Townend"
-    },
-    {
-      "time": "12:10",
-      "meeting": "Catterick",
-      "race": "Sky Bet For The Fans Maiden Hurdle (GBB Race)",
-      "horse": "A Real Banter",
-      "stars": 5,
-      "odds": "8/11",
-      "dec": 1.7272727272727273,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 230.83,
-      "score2": 65.07,
-      "trainer": "Jamie Snowden",
-      "jockey": "G Sheehan"
-    },
-    {
-      "time": "18:00",
-      "meeting": "Southwell",
-      "race": "Midnite A Next Generation Betting App Handicap (Div 2)",
-      "horse": "Delagate This Lord",
+      "meeting": "Limerick",
+      "race": "Ballyduane Stud Maiden Hunters Chase",
+      "horse": "Hunt Away",
       "stars": 5,
       "odds": "5/2",
       "dec": 3.5,
-      "res": "NR",
+      "res": null,
       "pos": 0,
-      "score1": 223.11,
-      "score2": 107.0,
-      "trainer": "S Hanlon",
+      "score1": 43,
+      "score2": 20.0,
+      "trainer": "Miss M Harding",
+      "jockey": "Mr A Burke-Ott"
+    },
+    {
+      "time": "12:00",
+      "meeting": "Leopardstown",
+      "race": "Irish Stallion Farms EBF Academy Hurdle",
+      "horse": "Quatre Saison",
+      "stars": 4,
+      "odds": "7/2",
+      "dec": 4.5,
+      "res": null,
+      "pos": 0,
+      "score1": 76.33,
+      "score2": 28.06,
+      "trainer": "G Elliott",
+      "jockey": "Jack Kennedy"
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "race": "Midnite: Built For 2026 Not 2006 Handicap",
+      "horse": "Cosmos Raj",
+      "stars": 3,
+      "odds": "12/1",
+      "dec": 13.0,
+      "res": null,
+      "pos": 0,
+      "score1": 259.0,
+      "score2": 129.2,
+      "trainer": "D O'Meara",
       "jockey": "Conor Whiteley"
     }
   ],
@@ -54,212 +54,197 @@
       "legs": [
         {
           "time": "11:40",
-          "meeting": "Leopardstown",
-          "horse": "Our Trigger",
-          "odds": "2/1",
-          "res": "LOSE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        }
-      ],
-      "dec": 3.0,
-      "res": "LOSE",
-      "stake": 0.07,
-      "pay": 0.0,
-      "bank": 49.09
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "12:10",
-          "meeting": "Catterick",
-          "horse": "A Real Banter",
-          "odds": "8/11",
-          "res": "WIN",
-          "trainer": "Jamie Snowden",
-          "jockey": "G Sheehan"
-        }
-      ],
-      "dec": 1.73,
-      "res": "WIN",
-      "stake": 0.07,
-      "pay": 0.12,
-      "bank": 49.14
-    },
-    {
-      "size": 1,
-      "legs": [
-        {
-          "time": "18:00",
-          "meeting": "Southwell",
-          "horse": "Delagate This Lord",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
           "odds": "5/2",
-          "res": "NR",
-          "trainer": "S Hanlon",
-          "jockey": "Conor Whiteley"
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
         }
       ],
       "dec": 3.5,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 49.07
-    },
-    {
-      "size": 2,
-      "legs": [
-        {
-          "time": "11:40",
-          "meeting": "Leopardstown",
-          "horse": "Our Trigger",
-          "odds": "2/1",
-          "res": "LOSE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "12:10",
-          "meeting": "Catterick",
-          "horse": "A Real Banter",
-          "odds": "8/11",
-          "res": "WIN",
-          "trainer": "Jamie Snowden",
-          "jockey": "G Sheehan"
-        }
-      ],
-      "dec": 5.18,
-      "res": "LOSE",
+      "res": "PENDING",
       "stake": 0.07,
-      "pay": 0.0,
-      "bank": 49.07
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        }
+      ],
+      "dec": 4.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 13.0,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
           "time": "11:40",
-          "meeting": "Leopardstown",
-          "horse": "Our Trigger",
-          "odds": "2/1",
-          "res": "LOSE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
         },
         {
-          "time": "18:00",
-          "meeting": "Southwell",
-          "horse": "Delagate This Lord",
-          "odds": "5/2",
-          "res": "NR",
-          "trainer": "S Hanlon",
-          "jockey": "Conor Whiteley"
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
         }
       ],
-      "dec": 10.5,
-      "res": "NR",
-      "stake": 0.0,
+      "dec": 15.75,
+      "res": "PENDING",
+      "stake": 0.07,
       "pay": null,
-      "bank": 49.07
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "12:10",
-          "meeting": "Catterick",
-          "horse": "A Real Banter",
-          "odds": "8/11",
-          "res": "WIN",
-          "trainer": "Jamie Snowden",
-          "jockey": "G Sheehan"
+          "time": "11:40",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
+          "odds": "5/2",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
         },
         {
-          "time": "18:00",
-          "meeting": "Southwell",
-          "horse": "Delagate This Lord",
-          "odds": "5/2",
-          "res": "NR",
-          "trainer": "S Hanlon",
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
           "jockey": "Conor Whiteley"
         }
       ],
-      "dec": 6.05,
-      "res": "NR",
-      "stake": 0.0,
+      "dec": 45.5,
+      "res": "PENDING",
+      "stake": 0.07,
       "pay": null,
-      "bank": 49.07
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        },
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        }
+      ],
+      "dec": 58.5,
+      "res": "PENDING",
+      "stake": 0.07,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
           "time": "11:40",
-          "meeting": "Leopardstown",
-          "horse": "Our Trigger",
-          "odds": "2/1",
-          "res": "LOSE",
-          "trainer": "W P Mullins",
-          "jockey": "Paul Townend"
-        },
-        {
-          "time": "12:10",
-          "meeting": "Catterick",
-          "horse": "A Real Banter",
-          "odds": "8/11",
-          "res": "WIN",
-          "trainer": "Jamie Snowden",
-          "jockey": "G Sheehan"
-        },
-        {
-          "time": "18:00",
-          "meeting": "Southwell",
-          "horse": "Delagate This Lord",
+          "meeting": "Limerick",
+          "horse": "Hunt Away",
           "odds": "5/2",
-          "res": "NR",
-          "trainer": "S Hanlon",
+          "res": "?",
+          "trainer": "Miss M Harding",
+          "jockey": "Mr A Burke-Ott"
+        },
+        {
+          "time": "12:00",
+          "meeting": "Leopardstown",
+          "horse": "Quatre Saison",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "G Elliott",
+          "jockey": "Jack Kennedy"
+        },
+        {
+          "time": "20:30",
+          "meeting": "Wolverhampton",
+          "horse": "Cosmos Raj",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "D O'Meara",
           "jockey": "Conor Whiteley"
         }
       ],
-      "dec": 18.14,
-      "res": "NR",
-      "stake": 0.0,
+      "dec": 204.75,
+      "res": "PENDING",
+      "stake": 0.07,
       "pay": null,
-      "bank": 49.07
+      "bank": null
     }
   ],
   "score": {
     "picks": 3,
     "lines": 7,
-    "won": 1,
-    "lost": 2,
-    "pending": 0,
-    "nr": 4
+    "won": 0,
+    "lost": 0,
+    "pending": 7,
+    "nr": 0
   },
-  "staked": 0.21,
-  "returned": 0.12,
-  "profit": -0.09,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 49.16,
+    "start": 49.07,
     "end": 49.07,
     "next_stake": 0.49,
     "season_start": 10.0,
     "season_end": 49.07
   },
-  "by_size": {
-    "1": {
-      "n": 2,
-      "won": 1,
-      "lines": 2,
-      "staked": 0.14,
-      "returned": 0.12
-    },
-    "2": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.07,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
