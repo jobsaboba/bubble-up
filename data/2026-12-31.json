@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T05:45:02+00:00",
+  "picks": [
+    {
+      "time": "11:40",
+      "meeting": "Lingfield",
+      "race": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
+      "horse": "Tribe",
+      "stars": 4,
+      "odds": "9/4",
+      "dec": 3.25,
+      "res": null,
+      "pos": 0,
+      "score1": 125.82,
+      "score2": 46.29,
+      "trainer": "G Boughey",
+      "jockey": "Billy Loughnane"
+    },
+    {
+      "time": "12:21",
+      "meeting": "Punchestown",
+      "race": "Tote's Cheers To 2027 Beginners Chase",
+      "horse": "Largy Hill",
+      "stars": 4,
+      "odds": "7/2",
+      "dec": 4.5,
+      "res": null,
+      "pos": 0,
+      "score1": 187.63,
+      "score2": 88.11,
+      "trainer": "W P Mullins",
+      "jockey": "Paul Townend"
+    },
+    {
+      "time": "15:25",
+      "meeting": "Uttoxeter",
+      "race": "QuinnBet Mares' Open Maiden NH Flat Race (GBB Race)",
+      "horse": "Mifa D'airy",
+      "stars": 5,
+      "odds": "10/11",
+      "dec": 1.9090909090909092,
+      "res": null,
+      "pos": 0,
+      "score1": 114.56,
+      "score2": 30.41,
+      "trainer": "D Skelton",
+      "jockey": "Harry Skelton"
+    },
+    {
+      "time": "15:46",
+      "meeting": "Punchestown",
+      "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
+      "horse": "Wordsmith",
+      "stars": 5,
+      "odds": "15/8",
+      "dec": 2.875,
+      "res": null,
+      "pos": 0,
+      "score1": 133.63,
+      "score2": 43.29,
+      "trainer": "W P Mullins",
+      "jockey": "Mr P W Mullins"
+    }
+  ],
+  "combos": [
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "dec": 3.25,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 4.5,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 1.91,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 2.88,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        }
+      ],
+      "dec": 14.62,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 6.2,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 9.34,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 8.59,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 12.94,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 5.49,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        }
+      ],
+      "dec": 27.92,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 42.05,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 17.84,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 24.7,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "11:40",
+          "meeting": "Lingfield",
+          "horse": "Tribe",
+          "odds": "9/4",
+          "res": "?",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "time": "12:21",
+          "meeting": "Punchestown",
+          "horse": "Largy Hill",
+          "odds": "7/2",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:25",
+          "meeting": "Uttoxeter",
+          "horse": "Mifa D'airy",
+          "odds": "10/11",
+          "res": "?",
+          "trainer": "D Skelton",
+          "jockey": "Harry Skelton"
+        },
+        {
+          "time": "15:46",
+          "meeting": "Punchestown",
+          "horse": "Wordsmith",
+          "odds": "15/8",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Mr P W Mullins"
+        }
+      ],
+      "dec": 80.27,
+      "res": "PENDING",
+      "stake": 0.03,
+      "pay": null,
+      "bank": null
+    }
+  ],
+  "score": {
+    "picks": 4,
+    "lines": 15,
+    "won": 0,
+    "lost": 0,
+    "pending": 15,
+    "nr": 0
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": 48.58,
+    "end": 48.58,
+    "next_stake": 0.49,
+    "season_start": 10.0,
+    "season_end": 48.58
+  },
+  "by_size": {}
+}
