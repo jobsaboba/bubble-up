@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-31T05:45:03+00:00",
+  "generated": "2026-12-31T13:00:59+00:00",
   "season": {
     "days": 112,
     "lines": 5038,
-    "won": 188,
-    "lost": 931,
-    "nr": 3904,
-    "pending": 15,
-    "staked": 30.82,
-    "returned": 69.4,
-    "profit": 38.58,
-    "roi": 125.2,
+    "won": 189,
+    "lost": 933,
+    "nr": 3916,
+    "pending": 0,
+    "staked": 30.91,
+    "returned": 69.5,
+    "profit": 38.59,
+    "roi": 124.8,
     "bank_start": 10.0,
-    "bank_end": 48.58
+    "bank_end": 48.59
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "n": 218,
-      "won": 94,
-      "lines": 218,
-      "staked": 15.71,
-      "returned": 15.64,
-      "roi": -0.4
+      "n": 220,
+      "won": 95,
+      "lines": 220,
+      "staked": 15.77,
+      "returned": 15.74,
+      "roi": -0.2
     },
     {
       "size": "Doubles",
       "key": 2,
-      "n": 237,
+      "n": 238,
       "won": 46,
-      "lines": 237,
-      "staked": 6.95,
+      "lines": 238,
+      "staked": 6.98,
       "returned": 7.36,
-      "roi": 5.9
+      "roi": 5.4
     },
     {
       "size": "Trebles",
@@ -108,7 +108,7 @@
     "2026-09": 0.25,
     "2026-10": 0.86,
     "2026-11": 41.61,
-    "2026-12": -7.24
+    "2026-12": -7.23
   },
   "best_day": {
     "date": "2026-11-09",
@@ -784,10 +784,10 @@
       "bank_end": 48.58
     },
     "2026-12-31": {
-      "staked": 0,
-      "returned": 0,
+      "staked": 0.09,
+      "returned": 0.1,
       "lines": 15,
-      "bank_end": 48.58
+      "bank_end": 48.59
     }
   }
 }
