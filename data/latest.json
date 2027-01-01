@@ -1,66 +1,96 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-31T16:01:01+00:00",
+  "date": "2027-01-01",
+  "generated": "2027-01-01T05:45:02+00:00",
   "picks": [
     {
-      "time": "11:40",
-      "meeting": "Lingfield",
-      "race": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
-      "horse": "Tribe",
-      "stars": 4,
-      "odds": "9/4",
-      "dec": 3.25,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 125.82,
-      "score2": 46.29,
-      "trainer": "G Boughey",
-      "jockey": "Billy Loughnane"
+      "time": "12:20",
+      "meeting": "Exeter",
+      "race": "Bet Direct At Oddschecker Mares' Maiden Hurdle (GBB Race)",
+      "horse": "La Dame Ecarlate",
+      "stars": 3,
+      "odds": "8/1",
+      "dec": 9.0,
+      "res": null,
+      "pos": 0,
+      "score1": 134.05,
+      "score2": 58.14,
+      "trainer": "Jamie Snowden",
+      "jockey": "Isabelle Ryder"
     },
     {
-      "time": "12:21",
-      "meeting": "Punchestown",
-      "race": "Tote's Cheers To 2027 Beginners Chase",
-      "horse": "Largy Hill",
+      "time": "13:10",
+      "meeting": "Tramore",
+      "race": "Ryans Cleaning Services Maiden Hurdle",
+      "horse": "Manuscrit",
       "stars": 4,
-      "odds": "7/2",
-      "dec": 4.5,
-      "res": "PLACE",
-      "pos": 2,
-      "score1": 187.63,
-      "score2": 88.11,
+      "odds": "2/1",
+      "dec": 3.0,
+      "res": null,
+      "pos": 0,
+      "score1": 166.58,
+      "score2": 45.18,
       "trainer": "W P Mullins",
       "jockey": "Paul Townend"
     },
     {
-      "time": "15:25",
-      "meeting": "Uttoxeter",
-      "race": "QuinnBet Mares' Open Maiden NH Flat Race (GBB Race)",
-      "horse": "Mifa D'airy",
-      "stars": 5,
-      "odds": "10/11",
-      "dec": 1.9090909090909092,
-      "res": "WIN",
-      "pos": 1,
-      "score1": 114.56,
-      "score2": 30.41,
-      "trainer": "D Skelton",
-      "jockey": "Harry Skelton"
+      "time": "13:38",
+      "meeting": "Windsor",
+      "race": "Hollywoodbets First Past The Post Novices' Limited Handicap Hurdle",
+      "horse": "Talap",
+      "stars": 3,
+      "odds": "7/1",
+      "dec": 8.0,
+      "res": null,
+      "pos": 0,
+      "score1": 184.3,
+      "score2": 92,
+      "trainer": "G F Edwards",
+      "jockey": "Bryan Carver"
     },
     {
-      "time": "15:46",
-      "meeting": "Punchestown",
-      "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
-      "horse": "Wordsmith",
-      "stars": 5,
-      "odds": "15/8",
-      "dec": 2.875,
-      "res": "PLACE",
-      "pos": 2,
-      "score1": 133.63,
-      "score2": 43.29,
-      "trainer": "W P Mullins",
-      "jockey": "Mr P W Mullins"
+      "time": "14:00",
+      "meeting": "Catterick",
+      "race": "Download The Raceday Ready App Handicap Hurdle",
+      "horse": "Bollin Neil",
+      "stars": 2,
+      "odds": "12/1",
+      "dec": 13.0,
+      "res": null,
+      "pos": 0,
+      "score1": 245.0,
+      "score2": 106.12,
+      "trainer": "T D Easterby",
+      "jockey": "Mr Thomas Easterby"
+    },
+    {
+      "time": "15:15",
+      "meeting": "Exeter",
+      "race": "Oddschecker Open Maiden NH Flat Race",
+      "horse": "Too Many Acres",
+      "stars": 4,
+      "odds": "12/1",
+      "dec": 13.0,
+      "res": null,
+      "pos": 0,
+      "score1": 98.51,
+      "score2": 45.5,
+      "trainer": "P F Nicholls",
+      "jockey": "Lorcan Williams"
+    },
+    {
+      "time": "15:23",
+      "meeting": "Windsor",
+      "race": "Hollywoodbets Mega Treble Handicap Chase",
+      "horse": "Felton Bellevue",
+      "stars": 2,
+      "odds": "16/1",
+      "dec": 17.0,
+      "res": null,
+      "pos": 0,
+      "score1": 120.0,
+      "score2": 54.76,
+      "trainer": "B I Case",
+      "jockey": "Harry Bannister"
     }
   ],
   "combos": [
@@ -68,487 +98,2378 @@
       "size": 1,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         }
       ],
-      "dec": 3.25,
-      "res": "WIN",
-      "stake": 0.03,
-      "pay": 0.1,
-      "bank": 48.65
+      "dec": 9.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
-      "dec": 4.5,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.62
+      "dec": 3.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
         }
       ],
-      "dec": 1.91,
-      "res": "WIN",
-      "stake": 0.03,
-      "pay": 0.06,
-      "bank": 48.62
+      "dec": 8.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 1,
       "legs": [
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
         }
       ],
-      "dec": 2.88,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.69
+      "dec": 13.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 13.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 1,
+      "legs": [
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 17.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
-      "dec": 14.62,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.59
+      "dec": 27.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
         }
       ],
-      "dec": 6.2,
-      "res": "WIN",
-      "stake": 0.03,
-      "pay": 0.19,
-      "bank": 48.78
+      "dec": 72.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
         }
       ],
-      "dec": 9.34,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.66
+      "dec": 117.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 117.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 153.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
         }
       ],
-      "dec": 8.59,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.75
+      "dec": 24.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
         }
       ],
-      "dec": 12.94,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.63
+      "dec": 39.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 2,
       "legs": [
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
         },
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
         }
       ],
-      "dec": 5.49,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.6
+      "dec": 39.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 51.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        }
+      ],
+      "dec": 104.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 104.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 136.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 169.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 221.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 2,
+      "legs": [
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 221.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
         }
       ],
-      "dec": 27.92,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.72
+      "dec": 216.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
         }
       ],
-      "dec": 42.05,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.57
+      "dec": 351.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
         }
       ],
-      "dec": 17.84,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.54
+      "dec": 351.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 3,
       "legs": [
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
-        },
-        {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
         }
       ],
-      "dec": 24.7,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.51
+      "dec": 459.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        }
+      ],
+      "dec": 936.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 936.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 1224.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 1521.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 1989.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 1989.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        }
+      ],
+      "dec": 312.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 312.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 408.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 507.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 663.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 663.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 1352.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 1768.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 1768.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 3,
+      "legs": [
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 2873.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     },
     {
       "size": 4,
       "legs": [
         {
-          "time": "11:40",
-          "meeting": "Lingfield",
-          "horse": "Tribe",
-          "odds": "9/4",
-          "res": "WIN",
-          "trainer": "G Boughey",
-          "jockey": "Billy Loughnane"
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
         },
         {
-          "time": "12:21",
-          "meeting": "Punchestown",
-          "horse": "Largy Hill",
-          "odds": "7/2",
-          "res": "PLACE",
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
         {
-          "time": "15:25",
-          "meeting": "Uttoxeter",
-          "horse": "Mifa D'airy",
-          "odds": "10/11",
-          "res": "WIN",
-          "trainer": "D Skelton",
-          "jockey": "Harry Skelton"
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
         },
         {
-          "time": "15:46",
-          "meeting": "Punchestown",
-          "horse": "Wordsmith",
-          "odds": "15/8",
-          "res": "PLACE",
-          "trainer": "W P Mullins",
-          "jockey": "Mr P W Mullins"
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
         }
       ],
-      "dec": 80.27,
-      "res": "LOSE",
-      "stake": 0.03,
-      "pay": 0.0,
-      "bank": 48.48
+      "dec": 2808.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 2808.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 3672.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 4563.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 5967.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 5967.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 12168.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 15912.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 15912.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 25857.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 4056.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 5304.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 5304.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 8619.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 4,
+      "legs": [
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 22984.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        }
+      ],
+      "dec": 36504.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 47736.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 47736.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 77571.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 206856.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 5,
+      "legs": [
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 68952.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
+    },
+    {
+      "size": 6,
+      "legs": [
+        {
+          "time": "12:20",
+          "meeting": "Exeter",
+          "horse": "La Dame Ecarlate",
+          "odds": "8/1",
+          "res": "?",
+          "trainer": "Jamie Snowden",
+          "jockey": "Isabelle Ryder"
+        },
+        {
+          "time": "13:10",
+          "meeting": "Tramore",
+          "horse": "Manuscrit",
+          "odds": "2/1",
+          "res": "?",
+          "trainer": "W P Mullins",
+          "jockey": "Paul Townend"
+        },
+        {
+          "time": "13:38",
+          "meeting": "Windsor",
+          "horse": "Talap",
+          "odds": "7/1",
+          "res": "?",
+          "trainer": "G F Edwards",
+          "jockey": "Bryan Carver"
+        },
+        {
+          "time": "14:00",
+          "meeting": "Catterick",
+          "horse": "Bollin Neil",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "T D Easterby",
+          "jockey": "Mr Thomas Easterby"
+        },
+        {
+          "time": "15:15",
+          "meeting": "Exeter",
+          "horse": "Too Many Acres",
+          "odds": "12/1",
+          "res": "?",
+          "trainer": "P F Nicholls",
+          "jockey": "Lorcan Williams"
+        },
+        {
+          "time": "15:23",
+          "meeting": "Windsor",
+          "horse": "Felton Bellevue",
+          "odds": "16/1",
+          "res": "?",
+          "trainer": "B I Case",
+          "jockey": "Harry Bannister"
+        }
+      ],
+      "dec": 620568.0,
+      "res": "PENDING",
+      "stake": 0.01,
+      "pay": null,
+      "bank": null
     }
   ],
   "score": {
-    "picks": 4,
-    "lines": 15,
-    "won": 3,
-    "lost": 12,
-    "pending": 0,
+    "picks": 6,
+    "lines": 63,
+    "won": 0,
+    "lost": 0,
+    "pending": 63,
     "nr": 0
   },
-  "staked": 0.45,
-  "returned": 0.35,
-  "profit": -0.1,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": 48.58,
+    "start": 48.48,
     "end": 48.48,
     "next_stake": 0.48,
     "season_start": 10.0,
     "season_end": 48.48
   },
-  "by_size": {
-    "1": {
-      "n": 4,
-      "won": 2,
-      "lines": 4,
-      "staked": 0.12,
-      "returned": 0.16
-    },
-    "2": {
-      "n": 6,
-      "won": 1,
-      "lines": 6,
-      "staked": 0.18,
-      "returned": 0.19
-    },
-    "3": {
-      "n": 4,
-      "won": 0,
-      "lines": 4,
-      "staked": 0.12,
-      "returned": 0.0
-    },
-    "4": {
-      "n": 1,
-      "won": 0,
-      "lines": 1,
-      "staked": 0.03,
-      "returned": 0.0
-    }
-  }
+  "by_size": {}
 }
