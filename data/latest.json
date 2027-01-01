@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T05:45:02+00:00",
+  "generated": "2027-01-01T13:01:18+00:00",
   "picks": [
     {
       "time": "12:20",
@@ -10,8 +10,8 @@
       "stars": 3,
       "odds": "8/1",
       "dec": 9.0,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 4,
       "score1": 134.05,
       "score2": 58.14,
       "trainer": "Jamie Snowden",
@@ -25,7 +25,7 @@
       "stars": 4,
       "odds": "2/1",
       "dec": 3.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 166.58,
       "score2": 45.18,
@@ -40,7 +40,7 @@
       "stars": 3,
       "odds": "7/1",
       "dec": 8.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 184.3,
       "score2": 92,
@@ -55,7 +55,7 @@
       "stars": 2,
       "odds": "12/1",
       "dec": 13.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 245.0,
       "score2": 106.12,
@@ -102,16 +102,16 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         }
       ],
       "dec": 9.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.47
     },
     {
       "size": 1,
@@ -121,16 +121,16 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 3.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 1,
@@ -140,16 +140,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 8.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 1,
@@ -159,16 +159,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 13.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 1,
@@ -216,7 +216,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -225,16 +225,16 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         }
       ],
       "dec": 27.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -244,7 +244,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -253,16 +253,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 72.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -272,7 +272,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -281,16 +281,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 117.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -300,7 +300,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -328,7 +328,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -356,7 +356,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -365,16 +365,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 24.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -384,7 +384,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -393,16 +393,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 39.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -412,7 +412,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -440,7 +440,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -468,7 +468,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -477,16 +477,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 104.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 2,
@@ -496,7 +496,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -524,7 +524,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -552,7 +552,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -580,7 +580,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -636,7 +636,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -645,7 +645,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -654,16 +654,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 216.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 3,
@@ -673,7 +673,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -682,7 +682,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -691,16 +691,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 351.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 3,
@@ -710,7 +710,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -719,7 +719,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -747,7 +747,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -756,7 +756,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -784,7 +784,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -793,7 +793,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -802,16 +802,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 936.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 3,
@@ -821,7 +821,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -830,7 +830,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -858,7 +858,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -867,7 +867,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -895,7 +895,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -904,7 +904,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -932,7 +932,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -941,7 +941,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -969,7 +969,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1006,7 +1006,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1015,7 +1015,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1024,16 +1024,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 312.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 3,
@@ -1043,7 +1043,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1052,7 +1052,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1080,7 +1080,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1089,7 +1089,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1117,7 +1117,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1126,7 +1126,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1154,7 +1154,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1163,7 +1163,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1191,7 +1191,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1228,7 +1228,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1237,7 +1237,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1265,7 +1265,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1274,7 +1274,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1302,7 +1302,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1339,7 +1339,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1376,7 +1376,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1385,7 +1385,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1394,7 +1394,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1403,16 +1403,16 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         }
       ],
       "dec": 2808.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.47
     },
     {
       "size": 4,
@@ -1422,7 +1422,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1431,7 +1431,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1440,7 +1440,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1468,7 +1468,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1477,7 +1477,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1486,7 +1486,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1514,7 +1514,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1523,7 +1523,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1532,7 +1532,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1560,7 +1560,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1569,7 +1569,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1578,7 +1578,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1606,7 +1606,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1615,7 +1615,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1652,7 +1652,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1661,7 +1661,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1670,7 +1670,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1698,7 +1698,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1707,7 +1707,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1716,7 +1716,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1744,7 +1744,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1753,7 +1753,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1790,7 +1790,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -1799,7 +1799,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1836,7 +1836,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1845,7 +1845,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1854,7 +1854,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1882,7 +1882,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1891,7 +1891,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1900,7 +1900,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -1928,7 +1928,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1937,7 +1937,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1974,7 +1974,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -1983,7 +1983,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2020,7 +2020,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2029,7 +2029,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2066,7 +2066,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2075,7 +2075,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2084,7 +2084,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2093,7 +2093,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2121,7 +2121,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2130,7 +2130,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2139,7 +2139,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2148,7 +2148,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2176,7 +2176,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2185,7 +2185,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2194,7 +2194,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2231,7 +2231,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2240,7 +2240,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2249,7 +2249,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2286,7 +2286,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2295,7 +2295,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2304,7 +2304,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2341,7 +2341,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2350,7 +2350,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2359,7 +2359,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2396,7 +2396,7 @@
           "meeting": "Exeter",
           "horse": "La Dame Ecarlate",
           "odds": "8/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "Jamie Snowden",
           "jockey": "Isabelle Ryder"
         },
@@ -2405,7 +2405,7 @@
           "meeting": "Tramore",
           "horse": "Manuscrit",
           "odds": "2/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "W P Mullins",
           "jockey": "Paul Townend"
         },
@@ -2414,7 +2414,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2423,7 +2423,7 @@
           "meeting": "Catterick",
           "horse": "Bollin Neil",
           "odds": "12/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "T D Easterby",
           "jockey": "Mr Thomas Easterby"
         },
@@ -2457,19 +2457,27 @@
     "picks": 6,
     "lines": 63,
     "won": 0,
-    "lost": 0,
-    "pending": 63,
-    "nr": 0
+    "lost": 1,
+    "pending": 48,
+    "nr": 14
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.01,
+  "returned": 0.0,
+  "profit": -0.01,
   "bank": {
     "start": 48.48,
-    "end": 48.48,
+    "end": 48.47,
     "next_stake": 0.48,
     "season_start": 10.0,
-    "season_end": 48.48
+    "season_end": 48.47
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "won": 0,
+      "lines": 1,
+      "staked": 0.01,
+      "returned": 0.0
+    }
+  }
 }
