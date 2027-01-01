@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T15:31:29+00:00",
+  "generated": "2027-01-01T16:01:24+00:00",
   "picks": [
     {
       "time": "12:20",
@@ -85,8 +85,8 @@
       "stars": 2,
       "odds": "16/1",
       "dec": 17.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 3,
       "score1": 120.0,
       "score2": 54.76,
       "trainer": "B I Case",
@@ -197,16 +197,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 17.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.35
     },
     {
       "size": 2,
@@ -337,16 +337,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 153.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.34
     },
     {
       "size": 2,
@@ -449,16 +449,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 51.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.33
     },
     {
       "size": 2,
@@ -533,16 +533,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 136.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.32
     },
     {
       "size": 2,
@@ -589,7 +589,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -598,7 +598,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.32
     },
     {
       "size": 2,
@@ -617,16 +617,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 221.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.31
     },
     {
       "size": 3,
@@ -765,16 +765,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 459.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.3
     },
     {
       "size": 3,
@@ -876,16 +876,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1224.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.29
     },
     {
       "size": 3,
@@ -950,7 +950,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -959,7 +959,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.29
     },
     {
       "size": 3,
@@ -987,16 +987,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1989.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.28
     },
     {
       "size": 3,
@@ -1098,16 +1098,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 408.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.27
     },
     {
       "size": 3,
@@ -1172,7 +1172,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1181,7 +1181,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.27
     },
     {
       "size": 3,
@@ -1209,16 +1209,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 663.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.26
     },
     {
       "size": 3,
@@ -1283,7 +1283,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1292,7 +1292,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.26
     },
     {
       "size": 3,
@@ -1320,16 +1320,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1768.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.25
     },
     {
       "size": 3,
@@ -1357,7 +1357,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1366,7 +1366,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.25
     },
     {
       "size": 4,
@@ -1495,16 +1495,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 3672.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.24
     },
     {
       "size": 4,
@@ -1587,7 +1587,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1596,7 +1596,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.24
     },
     {
       "size": 4,
@@ -1633,16 +1633,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 5967.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.23
     },
     {
       "size": 4,
@@ -1725,7 +1725,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1734,7 +1734,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.23
     },
     {
       "size": 4,
@@ -1771,16 +1771,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 15912.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.22
     },
     {
       "size": 4,
@@ -1817,7 +1817,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1826,7 +1826,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.22
     },
     {
       "size": 4,
@@ -1909,7 +1909,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1918,7 +1918,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.22
     },
     {
       "size": 4,
@@ -1955,16 +1955,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 5304.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.21
     },
     {
       "size": 4,
@@ -2001,7 +2001,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2010,7 +2010,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.21
     },
     {
       "size": 4,
@@ -2047,7 +2047,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2056,7 +2056,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.21
     },
     {
       "size": 5,
@@ -2157,7 +2157,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2166,7 +2166,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.21
     },
     {
       "size": 5,
@@ -2212,16 +2212,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 47736.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.36
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.2
     },
     {
       "size": 5,
@@ -2267,7 +2267,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2276,7 +2276,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.2
     },
     {
       "size": 5,
@@ -2322,7 +2322,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2331,7 +2331,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.2
     },
     {
       "size": 5,
@@ -2377,7 +2377,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2386,7 +2386,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.2
     },
     {
       "size": 6,
@@ -2441,7 +2441,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2450,50 +2450,57 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.36
+      "bank": 48.2
     }
   ],
   "score": {
     "picks": 6,
     "lines": 63,
     "won": 1,
-    "lost": 14,
+    "lost": 30,
     "pending": 0,
-    "nr": 48
+    "nr": 32
   },
-  "staked": 0.15,
+  "staked": 0.31,
   "returned": 0.03,
-  "profit": -0.12,
+  "profit": -0.28,
   "bank": {
     "start": 48.48,
-    "end": 48.36,
+    "end": 48.2,
     "next_stake": 0.48,
     "season_start": 10.0,
-    "season_end": 48.36
+    "season_end": 48.2
   },
   "by_size": {
     "1": {
-      "n": 4,
+      "n": 5,
       "won": 1,
-      "lines": 4,
-      "staked": 0.04,
+      "lines": 5,
+      "staked": 0.05,
       "returned": 0.03
     },
     "2": {
-      "n": 6,
+      "n": 10,
       "won": 0,
-      "lines": 6,
-      "staked": 0.06,
+      "lines": 10,
+      "staked": 0.1,
       "returned": 0.0
     },
     "3": {
-      "n": 4,
+      "n": 10,
       "won": 0,
-      "lines": 4,
-      "staked": 0.04,
+      "lines": 10,
+      "staked": 0.1,
       "returned": 0.0
     },
     "4": {
+      "n": 5,
+      "won": 0,
+      "lines": 5,
+      "staked": 0.05,
+      "returned": 0.0
+    },
+    "5": {
       "n": 1,
       "won": 0,
       "lines": 1,
