@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T14:31:29+00:00",
+  "generated": "2027-01-01T15:31:29+00:00",
   "picks": [
     {
       "time": "12:20",
@@ -70,8 +70,8 @@
       "stars": 4,
       "odds": "12/1",
       "dec": 13.0,
-      "res": null,
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 6,
       "score1": 98.51,
       "score2": 45.5,
       "trainer": "P F Nicholls",
@@ -178,16 +178,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 13.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.43
     },
     {
       "size": 1,
@@ -206,7 +206,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 2,
@@ -309,16 +309,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 117.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.42
     },
     {
       "size": 2,
@@ -346,7 +346,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 2,
@@ -421,16 +421,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 39.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.41
     },
     {
       "size": 2,
@@ -458,7 +458,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 2,
@@ -505,16 +505,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 104.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.4
     },
     {
       "size": 2,
@@ -542,7 +542,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 2,
@@ -561,16 +561,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 169.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.4
     },
     {
       "size": 2,
@@ -598,7 +598,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 2,
@@ -608,7 +608,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -623,10 +623,10 @@
         }
       ],
       "dec": 221.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -728,16 +728,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 351.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.39
     },
     {
       "size": 3,
@@ -774,7 +774,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -839,16 +839,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 936.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.38
     },
     {
       "size": 3,
@@ -885,7 +885,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -913,16 +913,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 1521.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.38
     },
     {
       "size": 3,
@@ -959,7 +959,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -978,7 +978,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -993,10 +993,10 @@
         }
       ],
       "dec": 1989.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1061,16 +1061,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 312.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.37
     },
     {
       "size": 3,
@@ -1107,7 +1107,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1135,16 +1135,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 507.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.37
     },
     {
       "size": 3,
@@ -1181,7 +1181,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1200,7 +1200,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1215,10 +1215,10 @@
         }
       ],
       "dec": 663.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1246,16 +1246,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 1352.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.37
     },
     {
       "size": 3,
@@ -1292,7 +1292,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1311,7 +1311,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1326,10 +1326,10 @@
         }
       ],
       "dec": 1768.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 3,
@@ -1348,7 +1348,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1363,10 +1363,10 @@
         }
       ],
       "dec": 2873.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1449,16 +1449,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 2808.0,
-      "res": "PENDING",
+      "res": "LOSE",
       "stake": 0.01,
-      "pay": null,
-      "bank": null
+      "pay": 0.0,
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1504,7 +1504,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1541,16 +1541,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 4563.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1596,7 +1596,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1624,7 +1624,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1639,10 +1639,10 @@
         }
       ],
       "dec": 5967.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1679,16 +1679,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 12168.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1734,7 +1734,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1762,7 +1762,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1777,10 +1777,10 @@
         }
       ],
       "dec": 15912.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1808,7 +1808,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1823,10 +1823,10 @@
         }
       ],
       "dec": 25857.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1863,16 +1863,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 4056.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1918,7 +1918,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1946,7 +1946,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -1961,10 +1961,10 @@
         }
       ],
       "dec": 5304.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -1992,7 +1992,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2007,10 +2007,10 @@
         }
       ],
       "dec": 8619.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 4,
@@ -2038,7 +2038,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2053,10 +2053,10 @@
         }
       ],
       "dec": 22984.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2102,16 +2102,16 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         }
       ],
       "dec": 36504.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2166,7 +2166,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.44
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2203,7 +2203,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2218,10 +2218,10 @@
         }
       ],
       "dec": 47736.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2258,7 +2258,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2273,10 +2273,10 @@
         }
       ],
       "dec": 77571.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2313,7 +2313,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2328,10 +2328,10 @@
         }
       ],
       "dec": 206856.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 5,
@@ -2368,7 +2368,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2383,10 +2383,10 @@
         }
       ],
       "dec": 68952.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     },
     {
       "size": 6,
@@ -2432,7 +2432,7 @@
           "meeting": "Exeter",
           "horse": "Too Many Acres",
           "odds": "12/1",
-          "res": "?",
+          "res": "LOSE",
           "trainer": "P F Nicholls",
           "jockey": "Lorcan Williams"
         },
@@ -2447,46 +2447,53 @@
         }
       ],
       "dec": 620568.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.36
     }
   ],
   "score": {
     "picks": 6,
     "lines": 63,
     "won": 1,
-    "lost": 6,
-    "pending": 32,
-    "nr": 24
+    "lost": 14,
+    "pending": 0,
+    "nr": 48
   },
-  "staked": 0.07,
+  "staked": 0.15,
   "returned": 0.03,
-  "profit": -0.04,
+  "profit": -0.12,
   "bank": {
     "start": 48.48,
-    "end": 48.44,
+    "end": 48.36,
     "next_stake": 0.48,
     "season_start": 10.0,
-    "season_end": 48.44
+    "season_end": 48.36
   },
   "by_size": {
     "1": {
-      "n": 3,
+      "n": 4,
       "won": 1,
-      "lines": 3,
-      "staked": 0.03,
+      "lines": 4,
+      "staked": 0.04,
       "returned": 0.03
     },
     "2": {
-      "n": 3,
+      "n": 6,
       "won": 0,
-      "lines": 3,
-      "staked": 0.03,
+      "lines": 6,
+      "staked": 0.06,
       "returned": 0.0
     },
     "3": {
+      "n": 4,
+      "won": 0,
+      "lines": 4,
+      "staked": 0.04,
+      "returned": 0.0
+    },
+    "4": {
       "n": 1,
       "won": 0,
       "lines": 1,
