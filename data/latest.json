@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T13:31:27+00:00",
+  "generated": "2027-01-01T14:31:29+00:00",
   "picks": [
     {
       "time": "12:20",
@@ -40,8 +40,8 @@
       "stars": 3,
       "odds": "7/1",
       "dec": 8.0,
-      "res": "NR",
-      "pos": 0,
+      "res": "LOSE",
+      "pos": 5,
       "score1": 184.3,
       "score2": 92,
       "trainer": "G F Edwards",
@@ -85,7 +85,7 @@
       "stars": 2,
       "odds": "16/1",
       "dec": 17.0,
-      "res": null,
+      "res": "NR",
       "pos": 0,
       "score1": 120.0,
       "score2": 54.76,
@@ -140,16 +140,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 8.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.48
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.47
     },
     {
       "size": 1,
@@ -168,7 +168,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 1,
@@ -197,16 +197,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 17.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -253,16 +253,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 72.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.48
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.46
     },
     {
       "size": 2,
@@ -290,7 +290,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -337,16 +337,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 153.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -365,16 +365,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 24.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.48
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.45
     },
     {
       "size": 2,
@@ -402,7 +402,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -449,16 +449,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 51.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -468,7 +468,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -486,7 +486,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -496,7 +496,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -524,7 +524,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -533,16 +533,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 136.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -589,16 +589,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 221.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 2,
@@ -617,7 +617,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -654,16 +654,16 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         }
       ],
       "dec": 216.0,
-      "res": "NR",
-      "stake": 0.0,
-      "pay": null,
-      "bank": 48.48
+      "res": "LOSE",
+      "stake": 0.01,
+      "pay": 0.0,
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -700,7 +700,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -765,16 +765,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 459.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -793,7 +793,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -811,7 +811,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -830,7 +830,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -867,7 +867,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -876,16 +876,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1224.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -950,16 +950,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1989.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -987,7 +987,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1015,7 +1015,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1033,7 +1033,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -1052,7 +1052,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1089,7 +1089,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1098,16 +1098,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 408.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -1172,16 +1172,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 663.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -1209,7 +1209,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1228,7 +1228,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1265,7 +1265,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1283,16 +1283,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 1768.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 3,
@@ -1302,7 +1302,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1320,7 +1320,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1357,7 +1357,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1394,7 +1394,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1412,7 +1412,7 @@
       "res": "NR",
       "stake": 0.0,
       "pay": null,
-      "bank": 48.48
+      "bank": 48.44
     },
     {
       "size": 4,
@@ -1440,7 +1440,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1486,7 +1486,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1495,16 +1495,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 3672.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 4,
@@ -1587,16 +1587,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 5967.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 4,
@@ -1633,7 +1633,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1661,7 +1661,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1707,7 +1707,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1725,16 +1725,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 15912.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 4,
@@ -1753,7 +1753,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1771,7 +1771,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1817,7 +1817,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -1845,7 +1845,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1891,7 +1891,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1909,16 +1909,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 5304.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 4,
@@ -1937,7 +1937,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -1955,7 +1955,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2001,7 +2001,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2020,7 +2020,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2047,7 +2047,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2084,7 +2084,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2139,7 +2139,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2157,16 +2157,16 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
       ],
       "dec": 47736.0,
-      "res": "PENDING",
-      "stake": 0.01,
+      "res": "NR",
+      "stake": 0.0,
       "pay": null,
-      "bank": null
+      "bank": 48.44
     },
     {
       "size": 5,
@@ -2194,7 +2194,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2212,7 +2212,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2267,7 +2267,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2295,7 +2295,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2322,7 +2322,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2350,7 +2350,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2377,7 +2377,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2414,7 +2414,7 @@
           "meeting": "Windsor",
           "horse": "Talap",
           "odds": "7/1",
-          "res": "NR",
+          "res": "LOSE",
           "trainer": "G F Edwards",
           "jockey": "Bryan Carver"
         },
@@ -2441,7 +2441,7 @@
           "meeting": "Windsor",
           "horse": "Felton Bellevue",
           "odds": "16/1",
-          "res": "?",
+          "res": "NR",
           "trainer": "B I Case",
           "jockey": "Harry Bannister"
         }
@@ -2457,29 +2457,36 @@
     "picks": 6,
     "lines": 63,
     "won": 1,
-    "lost": 2,
-    "pending": 48,
-    "nr": 12
+    "lost": 6,
+    "pending": 32,
+    "nr": 24
   },
-  "staked": 0.03,
+  "staked": 0.07,
   "returned": 0.03,
-  "profit": 0.0,
+  "profit": -0.04,
   "bank": {
     "start": 48.48,
-    "end": 48.48,
+    "end": 48.44,
     "next_stake": 0.48,
     "season_start": 10.0,
-    "season_end": 48.48
+    "season_end": 48.44
   },
   "by_size": {
     "1": {
-      "n": 2,
+      "n": 3,
       "won": 1,
-      "lines": 2,
-      "staked": 0.02,
+      "lines": 3,
+      "staked": 0.03,
       "returned": 0.03
     },
     "2": {
+      "n": 3,
+      "won": 0,
+      "lines": 3,
+      "staked": 0.03,
+      "returned": 0.0
+    },
+    "3": {
       "n": 1,
       "won": 0,
       "lines": 1,
